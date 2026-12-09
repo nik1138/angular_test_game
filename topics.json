@@ -3,252 +3,504 @@
     "slug": "components",
     "label": "Components",
     "group": "Core",
-    "docUrl": "https://angular.dev/guide/components"
+    "docUrl": "https://angular.dev/guide/components",
+    "labels": {
+      "en": "Components",
+      "fr": "Composants",
+      "ru": "Компоненты",
+      "zh": "组件"
+    }
   },
   {
     "slug": "templates",
     "label": "Templates",
     "group": "Core",
-    "docUrl": "https://angular.dev/guide/templates"
+    "docUrl": "https://angular.dev/guide/templates",
+    "labels": {
+      "en": "Templates",
+      "fr": "Modèles",
+      "ru": "Шаблоны",
+      "zh": "模板"
+    }
   },
   {
     "slug": "data-binding",
     "label": "Data Binding",
     "group": "Core",
-    "docUrl": "https://angular.dev/tutorials/learn-angular/3-data-binding"
+    "docUrl": "https://angular.dev/tutorials/learn-angular/3-data-binding",
+    "labels": {
+      "en": "Data Binding",
+      "fr": "Liaison de données",
+      "ru": "Привязка данных",
+      "zh": "数据绑定"
+    }
   },
   {
     "slug": "directives",
     "label": "Directives",
     "group": "Core",
-    "docUrl": "https://angular.dev/guide/directives"
+    "docUrl": "https://angular.dev/guide/directives",
+    "labels": {
+      "en": "Directives",
+      "fr": "Directives",
+      "ru": "Директивы",
+      "zh": "指令"
+    }
   },
   {
     "slug": "structural-directives",
     "label": "Structural Directives",
     "group": "Core",
-    "docUrl": "https://angular.dev/guide/structural-directives"
+    "docUrl": "https://angular.dev/guide/structural-directives",
+    "labels": {
+      "en": "Structural Directives",
+      "fr": "Directives structurelles",
+      "ru": "Структурные директивы",
+      "zh": "结构型指令"
+    }
   },
   {
     "slug": "attribute-directives",
     "label": "Attribute Directives",
     "group": "Core",
-    "docUrl": "https://angular.dev/guide/attribute-directives"
+    "docUrl": "https://angular.dev/guide/attribute-directives",
+    "labels": {
+      "en": "Attribute Directives",
+      "fr": "Directives d'attribut",
+      "ru": "Атрибутивные директивы",
+      "zh": "属性指令"
+    }
   },
   {
     "slug": "pipes",
     "label": "Pipes",
     "group": "Core",
-    "docUrl": "https://angular.dev/guide/pipes"
+    "docUrl": "https://angular.dev/guide/pipes",
+    "labels": {
+      "en": "Pipes",
+      "fr": "Pipes",
+      "ru": "Пайпы",
+      "zh": "管道"
+    }
   },
   {
     "slug": "services",
     "label": "Services",
     "group": "Core",
-    "docUrl": "https://angular.dev/guide/services"
+    "docUrl": "https://angular.dev/guide/services",
+    "labels": {
+      "en": "Services",
+      "fr": "Services",
+      "ru": "Сервисы",
+      "zh": "服务"
+    }
   },
   {
     "slug": "dependency-injection",
     "label": "Dependency Injection",
     "group": "Core",
-    "docUrl": "https://angular.dev/guide/di"
+    "docUrl": "https://angular.dev/guide/di",
+    "labels": {
+      "en": "Dependency Injection",
+      "fr": "Injection de dépendances",
+      "ru": "Внедрение зависимостей",
+      "zh": "依赖注入"
+    }
   },
   {
     "slug": "decorators",
     "label": "Decorators",
     "group": "Core",
-    "docUrl": "https://angular.dev/guide/decorators"
+    "docUrl": "https://angular.dev/guide/decorators",
+    "labels": {
+      "en": "Decorators",
+      "fr": "Décorateurs",
+      "ru": "Декораторы",
+      "zh": "装饰器"
+    }
   },
   {
     "slug": "standalone",
     "label": "Standalone Components",
     "group": "Core",
-    "docUrl": "https://angular.dev/guide/standalone"
+    "docUrl": "https://angular.dev/guide/standalone",
+    "labels": {
+      "en": "Standalone Components",
+      "fr": "Composants autonomes",
+      "ru": "Самостоятельные компоненты",
+      "zh": "独立组件"
+    }
   },
   {
     "slug": "modules",
     "label": "NgModules",
     "group": "Core",
-    "docUrl": "https://angular.dev/guide/modules"
+    "docUrl": "https://angular.dev/guide/modules",
+    "labels": {
+      "en": "NgModules",
+      "fr": "NgModules",
+      "ru": "NgModules",
+      "zh": "NgModules"
+    }
   },
   {
     "slug": "lifecycle-hooks",
     "label": "Lifecycle Hooks",
     "group": "Core",
-    "docUrl": "https://angular.dev/guide/lifecycle-hooks"
+    "docUrl": "https://angular.dev/guide/lifecycle-hooks",
+    "labels": {
+      "en": "Lifecycle Hooks",
+      "fr": "Hooks de cycle de vie",
+      "ru": "Хуки жизненного цикла",
+      "zh": "生命周期 Hooks"
+    }
   },
   {
     "slug": "inputs-outputs",
     "label": "Inputs and Outputs",
     "group": "Core",
-    "docUrl": "https://angular.dev/tutorials/learn-angular/7-inputs-and-outputs"
+    "docUrl": "https://angular.dev/tutorials/learn-angular/7-inputs-and-outputs",
+    "labels": {
+      "en": "Inputs and Outputs",
+      "fr": "Entrées et sorties",
+      "ru": "Входы и выходы",
+      "zh": "输入与输出"
+    }
   },
   {
     "slug": "content-projection",
     "label": "Content Projection",
     "group": "Core",
-    "docUrl": "https://angular.dev/guide/components/content-projection"
+    "docUrl": "https://angular.dev/guide/components/content-projection",
+    "labels": {
+      "en": "Content Projection",
+      "fr": "Projection de contenu",
+      "ru": "Проецирование контента",
+      "zh": "内容投影"
+    }
   },
   {
     "slug": "viewchild",
     "label": "ViewChild",
     "group": "Core",
-    "docUrl": "https://angular.dev/guide/components/viewchild"
+    "docUrl": "https://angular.dev/guide/components/viewchild",
+    "labels": {
+      "en": "ViewChild",
+      "fr": "ViewChild",
+      "ru": "ViewChild",
+      "zh": "ViewChild"
+    }
   },
   {
     "slug": "host-binding",
     "label": "Host Binding",
     "group": "Core",
-    "docUrl": "https://angular.dev/guide/components/host-elements"
+    "docUrl": "https://angular.dev/guide/components/host-elements",
+    "labels": {
+      "en": "Host Binding",
+      "fr": "Liaison hôte",
+      "ru": "Привязка хоста",
+      "zh": "主机绑定"
+    }
   },
   {
     "slug": "change-detection",
     "label": "Change Detection",
     "group": "Reactivity",
-    "docUrl": "https://angular.dev/guide/change-detection"
+    "docUrl": "https://angular.dev/guide/change-detection",
+    "labels": {
+      "en": "Change Detection",
+      "fr": "Détection des changements",
+      "ru": "Обнаружение изменений",
+      "zh": "变更检测"
+    }
   },
   {
     "slug": "zone-js",
     "label": "Zone.js",
     "group": "Reactivity",
-    "docUrl": "https://angular.dev/guide/zone"
+    "docUrl": "https://angular.dev/guide/zone",
+    "labels": {
+      "en": "Zone.js",
+      "fr": "Zone.js",
+      "ru": "Zone.js",
+      "zh": "Zone.js"
+    }
   },
   {
     "slug": "signals",
     "label": "Signals",
     "group": "Reactivity",
-    "docUrl": "https://angular.dev/guide/signals"
+    "docUrl": "https://angular.dev/guide/signals",
+    "labels": {
+      "en": "Signals",
+      "fr": "Signaux",
+      "ru": "Сигналы",
+      "zh": "信号"
+    }
   },
   {
     "slug": "computed-signals",
     "label": "Computed Signals",
     "group": "Reactivity",
-    "docUrl": "https://angular.dev/guide/signals/computed"
+    "docUrl": "https://angular.dev/guide/signals/computed",
+    "labels": {
+      "en": "Computed Signals",
+      "fr": "Signaux calculés",
+      "ru": "Вычисляемые сигналы",
+      "zh": "计算信号"
+    }
   },
   {
     "slug": "effects",
     "label": "Effects",
     "group": "Reactivity",
-    "docUrl": "https://angular.dev/guide/effects"
+    "docUrl": "https://angular.dev/guide/effects",
+    "labels": {
+      "en": "Effects",
+      "fr": "Effets",
+      "ru": "Эффекты",
+      "zh": "副作用"
+    }
   },
   {
     "slug": "observables",
     "label": "Observables",
     "group": "Reactivity",
-    "docUrl": "https://angular.dev/guide/observables"
+    "docUrl": "https://angular.dev/guide/observables",
+    "labels": {
+      "en": "Observables",
+      "fr": "Observables",
+      "ru": "Наблюдаемые потоки",
+      "zh": "可观察对象"
+    }
   },
   {
     "slug": "rxjs",
     "label": "RxJS",
     "group": "Reactivity",
-    "docUrl": "https://angular.dev/guide/rx-library"
+    "docUrl": "https://angular.dev/guide/rx-library",
+    "labels": {
+      "en": "RxJS",
+      "fr": "RxJS",
+      "ru": "RxJS",
+      "zh": "RxJS"
+    }
   },
   {
     "slug": "subjects",
     "label": "Subjects",
     "group": "Reactivity",
-    "docUrl": "https://angular.dev/guide/rx-library"
+    "docUrl": "https://angular.dev/guide/rx-library",
+    "labels": {
+      "en": "Subjects",
+      "fr": "Subjects",
+      "ru": "Subjects",
+      "zh": "Subject"
+    }
   },
   {
     "slug": "forms",
     "label": "Forms",
     "group": "Forms and routing",
-    "docUrl": "https://angular.dev/guide/forms-overview"
+    "docUrl": "https://angular.dev/guide/forms-overview",
+    "labels": {
+      "en": "Forms",
+      "fr": "Formulaires",
+      "ru": "Формы",
+      "zh": "表单"
+    }
   },
   {
     "slug": "template-driven-forms",
     "label": "Template-Driven Forms",
     "group": "Forms and routing",
-    "docUrl": "https://angular.dev/guide/forms"
+    "docUrl": "https://angular.dev/guide/forms",
+    "labels": {
+      "en": "Template-Driven Forms",
+      "fr": "Formulaires pilotés par template",
+      "ru": "Шаблонные формы",
+      "zh": "模板驱动表单"
+    }
   },
   {
     "slug": "reactive-forms",
     "label": "Reactive Forms",
     "group": "Forms and routing",
-    "docUrl": "https://angular.dev/guide/reactive-forms"
+    "docUrl": "https://angular.dev/guide/reactive-forms",
+    "labels": {
+      "en": "Reactive Forms",
+      "fr": "Formulaires réactifs",
+      "ru": "Реактивные формы",
+      "zh": "响应式表单"
+    }
   },
   {
     "slug": "validators",
     "label": "Validators",
     "group": "Forms and routing",
-    "docUrl": "https://angular.dev/guide/forms/validation"
+    "docUrl": "https://angular.dev/guide/forms/validation",
+    "labels": {
+      "en": "Validators",
+      "fr": "Validateurs",
+      "ru": "Валидаторы",
+      "zh": "验证器"
+    }
   },
   {
     "slug": "routing",
     "label": "Routing",
     "group": "Forms and routing",
-    "docUrl": "https://angular.dev/guide/routing"
+    "docUrl": "https://angular.dev/guide/routing",
+    "labels": {
+      "en": "Routing",
+      "fr": "Routage",
+      "ru": "Маршрутизация",
+      "zh": "路由"
+    }
   },
   {
     "slug": "guards",
     "label": "Route Guards",
     "group": "Forms and routing",
-    "docUrl": "https://angular.dev/guide/routing/route-guards"
+    "docUrl": "https://angular.dev/guide/routing/route-guards",
+    "labels": {
+      "en": "Route Guards",
+      "fr": "Guards de route",
+      "ru": "Гарды маршрутов",
+      "zh": "路由守卫"
+    }
   },
   {
     "slug": "lazy-loading",
     "label": "Lazy Loading",
     "group": "Forms and routing",
-    "docUrl": "https://angular.dev/guide/lazy-loading"
+    "docUrl": "https://angular.dev/guide/lazy-loading",
+    "labels": {
+      "en": "Lazy Loading",
+      "fr": "Chargement différé",
+      "ru": "Ленивая загрузка",
+      "zh": "懒加载"
+    }
   },
   {
     "slug": "interceptors",
     "label": "HTTP Interceptors",
     "group": "Forms and routing",
-    "docUrl": "https://angular.dev/guide/http/interceptors"
+    "docUrl": "https://angular.dev/guide/http/interceptors",
+    "labels": {
+      "en": "HTTP Interceptors",
+      "fr": "Intercepteurs HTTP",
+      "ru": "Интерцепторы HTTP",
+      "zh": "HTTP 拦截器"
+    }
   },
   {
     "slug": "http-client",
     "label": "HttpClient",
     "group": "Forms and routing",
-    "docUrl": "https://angular.dev/guide/http"
+    "docUrl": "https://angular.dev/guide/http",
+    "labels": {
+      "en": "HttpClient",
+      "fr": "HttpClient",
+      "ru": "HttpClient",
+      "zh": "HttpClient"
+    }
   },
   {
     "slug": "angular-cli",
     "label": "Angular CLI",
     "group": "Tooling",
-    "docUrl": "https://angular.dev/tools/cli"
+    "docUrl": "https://angular.dev/tools/cli",
+    "labels": {
+      "en": "Angular CLI",
+      "fr": "Angular CLI",
+      "ru": "Angular CLI",
+      "zh": "Angular CLI"
+    }
   },
   {
     "slug": "testing",
     "label": "Testing",
     "group": "Tooling",
-    "docUrl": "https://angular.dev/guide/testing"
+    "docUrl": "https://angular.dev/guide/testing",
+    "labels": {
+      "en": "Testing",
+      "fr": "Tests",
+      "ru": "Тестирование",
+      "zh": "测试"
+    }
   },
   {
     "slug": "state-management",
     "label": "State Management",
     "group": "Tooling",
-    "docUrl": "https://angular.dev/guide/state-management"
+    "docUrl": "https://angular.dev/guide/state-management",
+    "labels": {
+      "en": "State Management",
+      "fr": "Gestion d'état",
+      "ru": "Управление состоянием",
+      "zh": "状态管理"
+    }
   },
   {
     "slug": "ngrx",
     "label": "NgRx",
     "group": "Tooling",
-    "docUrl": "https://ngrx.io/"
+    "docUrl": "https://ngrx.io/",
+    "labels": {
+      "en": "NgRx",
+      "fr": "NgRx",
+      "ru": "NgRx",
+      "zh": "NgRx"
+    }
   },
   {
     "slug": "animations",
     "label": "Animations",
     "group": "Tooling",
-    "docUrl": "https://angular.dev/guide/animations"
+    "docUrl": "https://angular.dev/guide/animations",
+    "labels": {
+      "en": "Animations",
+      "fr": "Animations",
+      "ru": "Анимации",
+      "zh": "动画"
+    }
   },
   {
     "slug": "ssr",
     "label": "Server-Side Rendering",
     "group": "Tooling",
-    "docUrl": "https://angular.dev/guide/ssr"
+    "docUrl": "https://angular.dev/guide/ssr",
+    "labels": {
+      "en": "Server-Side Rendering",
+      "fr": "Rendu côté serveur",
+      "ru": "Рендеринг на стороне сервера",
+      "zh": "服务器端渲染"
+    }
   },
   {
     "slug": "control-flow",
     "label": "Control Flow",
     "group": "Tooling",
-    "docUrl": "https://angular.dev/guide/templates/control-flow"
+    "docUrl": "https://angular.dev/guide/templates/control-flow",
+    "labels": {
+      "en": "Control Flow",
+      "fr": "Flux de contrôle",
+      "ru": "Управление потоком",
+      "zh": "控制流"
+    }
   },
   {
     "slug": "devtools",
     "label": "Angular DevTools",
     "group": "Tooling",
-    "docUrl": "https://angular.dev/tools/devtools"
+    "docUrl": "https://angular.dev/tools/devtools",
+    "labels": {
+      "en": "Angular DevTools",
+      "fr": "Angular DevTools",
+      "ru": "Angular DevTools",
+      "zh": "Angular DevTools"
+    }
   }
 ]
