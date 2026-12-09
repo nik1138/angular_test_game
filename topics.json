@@ -1,17 +1,254 @@
 [
   {
-    "slug": "fundamentals",
-    "label": "Fundamentals",
-    "group": "Core"
+    "slug": "components",
+    "label": "Components",
+    "group": "Core",
+    "docUrl": "https://angular.dev/guide/components"
   },
   {
-    "slug": "async",
-    "label": "Async Patterns",
-    "group": "Core"
+    "slug": "templates",
+    "label": "Templates",
+    "group": "Core",
+    "docUrl": "https://angular.dev/guide/templates"
   },
   {
-    "slug": "tooling",
-    "label": "Tooling",
-    "group": "Ecosystem"
+    "slug": "data-binding",
+    "label": "Data Binding",
+    "group": "Core",
+    "docUrl": "https://angular.dev/tutorials/learn-angular/3-data-binding"
+  },
+  {
+    "slug": "directives",
+    "label": "Directives",
+    "group": "Core",
+    "docUrl": "https://angular.dev/guide/directives"
+  },
+  {
+    "slug": "structural-directives",
+    "label": "Structural Directives",
+    "group": "Core",
+    "docUrl": "https://angular.dev/guide/structural-directives"
+  },
+  {
+    "slug": "attribute-directives",
+    "label": "Attribute Directives",
+    "group": "Core",
+    "docUrl": "https://angular.dev/guide/attribute-directives"
+  },
+  {
+    "slug": "pipes",
+    "label": "Pipes",
+    "group": "Core",
+    "docUrl": "https://angular.dev/guide/pipes"
+  },
+  {
+    "slug": "services",
+    "label": "Services",
+    "group": "Core",
+    "docUrl": "https://angular.dev/guide/services"
+  },
+  {
+    "slug": "dependency-injection",
+    "label": "Dependency Injection",
+    "group": "Core",
+    "docUrl": "https://angular.dev/guide/di"
+  },
+  {
+    "slug": "decorators",
+    "label": "Decorators",
+    "group": "Core",
+    "docUrl": "https://angular.dev/guide/decorators"
+  },
+  {
+    "slug": "standalone",
+    "label": "Standalone Components",
+    "group": "Core",
+    "docUrl": "https://angular.dev/guide/standalone"
+  },
+  {
+    "slug": "modules",
+    "label": "NgModules",
+    "group": "Core",
+    "docUrl": "https://angular.dev/guide/modules"
+  },
+  {
+    "slug": "lifecycle-hooks",
+    "label": "Lifecycle Hooks",
+    "group": "Core",
+    "docUrl": "https://angular.dev/guide/lifecycle-hooks"
+  },
+  {
+    "slug": "inputs-outputs",
+    "label": "Inputs and Outputs",
+    "group": "Core",
+    "docUrl": "https://angular.dev/tutorials/learn-angular/7-inputs-and-outputs"
+  },
+  {
+    "slug": "content-projection",
+    "label": "Content Projection",
+    "group": "Core",
+    "docUrl": "https://angular.dev/guide/components/content-projection"
+  },
+  {
+    "slug": "viewchild",
+    "label": "ViewChild",
+    "group": "Core",
+    "docUrl": "https://angular.dev/guide/components/viewchild"
+  },
+  {
+    "slug": "host-binding",
+    "label": "Host Binding",
+    "group": "Core",
+    "docUrl": "https://angular.dev/guide/components/host-elements"
+  },
+  {
+    "slug": "change-detection",
+    "label": "Change Detection",
+    "group": "Reactivity",
+    "docUrl": "https://angular.dev/guide/change-detection"
+  },
+  {
+    "slug": "zone-js",
+    "label": "Zone.js",
+    "group": "Reactivity",
+    "docUrl": "https://angular.dev/guide/zone"
+  },
+  {
+    "slug": "signals",
+    "label": "Signals",
+    "group": "Reactivity",
+    "docUrl": "https://angular.dev/guide/signals"
+  },
+  {
+    "slug": "computed-signals",
+    "label": "Computed Signals",
+    "group": "Reactivity",
+    "docUrl": "https://angular.dev/guide/signals/computed"
+  },
+  {
+    "slug": "effects",
+    "label": "Effects",
+    "group": "Reactivity",
+    "docUrl": "https://angular.dev/guide/effects"
+  },
+  {
+    "slug": "observables",
+    "label": "Observables",
+    "group": "Reactivity",
+    "docUrl": "https://angular.dev/guide/observables"
+  },
+  {
+    "slug": "rxjs",
+    "label": "RxJS",
+    "group": "Reactivity",
+    "docUrl": "https://angular.dev/guide/rx-library"
+  },
+  {
+    "slug": "subjects",
+    "label": "Subjects",
+    "group": "Reactivity",
+    "docUrl": "https://angular.dev/guide/rx-library"
+  },
+  {
+    "slug": "forms",
+    "label": "Forms",
+    "group": "Forms and routing",
+    "docUrl": "https://angular.dev/guide/forms-overview"
+  },
+  {
+    "slug": "template-driven-forms",
+    "label": "Template-Driven Forms",
+    "group": "Forms and routing",
+    "docUrl": "https://angular.dev/guide/forms"
+  },
+  {
+    "slug": "reactive-forms",
+    "label": "Reactive Forms",
+    "group": "Forms and routing",
+    "docUrl": "https://angular.dev/guide/reactive-forms"
+  },
+  {
+    "slug": "validators",
+    "label": "Validators",
+    "group": "Forms and routing",
+    "docUrl": "https://angular.dev/guide/forms/validation"
+  },
+  {
+    "slug": "routing",
+    "label": "Routing",
+    "group": "Forms and routing",
+    "docUrl": "https://angular.dev/guide/routing"
+  },
+  {
+    "slug": "guards",
+    "label": "Route Guards",
+    "group": "Forms and routing",
+    "docUrl": "https://angular.dev/guide/routing/route-guards"
+  },
+  {
+    "slug": "lazy-loading",
+    "label": "Lazy Loading",
+    "group": "Forms and routing",
+    "docUrl": "https://angular.dev/guide/lazy-loading"
+  },
+  {
+    "slug": "interceptors",
+    "label": "HTTP Interceptors",
+    "group": "Forms and routing",
+    "docUrl": "https://angular.dev/guide/http/interceptors"
+  },
+  {
+    "slug": "http-client",
+    "label": "HttpClient",
+    "group": "Forms and routing",
+    "docUrl": "https://angular.dev/guide/http"
+  },
+  {
+    "slug": "angular-cli",
+    "label": "Angular CLI",
+    "group": "Tooling",
+    "docUrl": "https://angular.dev/tools/cli"
+  },
+  {
+    "slug": "testing",
+    "label": "Testing",
+    "group": "Tooling",
+    "docUrl": "https://angular.dev/guide/testing"
+  },
+  {
+    "slug": "state-management",
+    "label": "State Management",
+    "group": "Tooling",
+    "docUrl": "https://angular.dev/guide/state-management"
+  },
+  {
+    "slug": "ngrx",
+    "label": "NgRx",
+    "group": "Tooling",
+    "docUrl": "https://ngrx.io/"
+  },
+  {
+    "slug": "animations",
+    "label": "Animations",
+    "group": "Tooling",
+    "docUrl": "https://angular.dev/guide/animations"
+  },
+  {
+    "slug": "ssr",
+    "label": "Server-Side Rendering",
+    "group": "Tooling",
+    "docUrl": "https://angular.dev/guide/ssr"
+  },
+  {
+    "slug": "control-flow",
+    "label": "Control Flow",
+    "group": "Tooling",
+    "docUrl": "https://angular.dev/guide/templates/control-flow"
+  },
+  {
+    "slug": "devtools",
+    "label": "Angular DevTools",
+    "group": "Tooling",
+    "docUrl": "https://angular.dev/tools/devtools"
   }
 ]
