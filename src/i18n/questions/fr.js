@@ -329,7 +329,7 @@ export const questions = [
     "question": "Quel rôle joue Zone.js dans une application Angular classique ?",
     "options": [
       "Il compile les templates en bundles JavaScript",
-      "Il corrige les API asynchrones pour qu'Angular soit notifié et lance la détection des changements",
+      "Il intercepte (patche) les API asynchrones pour qu'Angular soit notifié et lance la détection des changements",
       "Il remplace le routeur par des signaux",
       "Il stocke les styles des composants dans le stockage local"
     ],
@@ -903,7 +903,7 @@ export const questions = [
     "question": "Que rend ce template lorsque show est false ?\n@if (show) {\n  <p>Visible</p>\n} @else {\n  <p>Hidden</p>\n}",
     "options": [
       "Visible",
-      "Nothing",
+      "Rien",
       "Hidden",
       "Une erreur de compilation car @else exige une condition"
     ],
@@ -1563,7 +1563,7 @@ export const questions = [
       "Un élément hôte et une règle de style"
     ],
     "correctIndex": 1,
-    "explanation": "Input marque label comme liables depuis un template parent. Output marque changed comme un émetteur d'événement que les parents peuvent écouter.",
+    "explanation": "Input marque label comme pouvant être lié depuis un template parent. Output marque changed comme un émetteur d'événement que les parents peuvent écouter.",
     "docUrl": "https://angular.dev/guide/decorators",
     "topics": [
       "decorators",
@@ -1663,7 +1663,7 @@ export const questions = [
   {
     "id": 93,
     "type": "practical",
-    "question": "Quel élément ce sélecteur de directive correspond-il ?\n@Directive({ selector: 'button[appSave]', standalone: true })\nexport class SaveDirective {}",
+    "question": "À quel élément ce sélecteur de directive correspond-il ?\n@Directive({ selector: 'button[appSave]', standalone: true })\nexport class SaveDirective {}",
     "options": [
       "Tout élément avec une classe appSave",
       "Tout button avec un attribut appSave",
@@ -1904,7 +1904,7 @@ export const questions = [
       "Il compile les templates en JavaScript.",
       "Il implémente le chargement paresseux des routes.",
       "Il stocke l'état des composants dans des signaux.",
-      "Il corrige les API asynchrones pour qu'Angular puisse lancer la détection des changements une fois les tâches terminées."
+      "Il intercepte (patche) les API asynchrones pour qu'Angular puisse lancer la détection des changements une fois les tâches terminées."
     ],
     "correctIndex": 3,
     "explanation": "Zone.js suit le travail asynchrone comme les temporisations et les promesses et notifie Angular lorsque la zone se stabilise. Angular peut alors lancer automatiquement la détection des changements.",
@@ -2145,7 +2145,7 @@ export const questions = [
       "Il diffère la création du template jusqu'au moment où le navigateur est inactif."
     ],
     "correctIndex": 1,
-    "explanation": "Les fonctions de nettoyage disposent des ressources de l'exécution précédente de l'effect, comme les temporisations ou les abonnements. Angular exécute le nettoyage avant de réexécuter l'effect et lorsque l'injecteur propriétaire est détruit.",
+    "explanation": "Les fonctions de nettoyage libèrent les ressources de l'exécution précédente de l'effect, comme les temporisations ou les abonnements. Angular exécute le nettoyage avant de réexécuter l'effect et lorsque l'injecteur propriétaire est détruit.",
     "docUrl": "https://angular.dev/guide/effects",
     "topics": [
       "effects",
@@ -2249,7 +2249,7 @@ export const questions = [
     "question": "Qu'est-ce que takeUntilDestroyed de @angular/core/rxjs-interop aide à éviter ?",
     "options": [
       "Les déclarations de template en double.",
-      "Les abonnements qui fuient lorsque un contexte d'injection est détruit.",
+      "Les abonnements qui fuient lorsqu'un contexte d'injection est détruit.",
       "Les imports de NgModule manquants pour les composants autonomes.",
       "Le recalcul inutile de signaux computed."
     ],
@@ -4482,7 +4482,7 @@ export const questions = [
       "Un alias de l’index de l’élément basé sur zéro."
     ],
     "correctIndex": 3,
-    "explanation": "La locale index peut être aliasée pour être utilisée dans le template. Sa valeur est la position basée sur zéro de l’élément actuel.",
+    "explanation": "La variable locale index peut être aliasée pour être utilisée dans le template. Sa valeur est la position basée sur zéro de l'élément actuel.",
     "docUrl": "https://angular.dev/guide/structural-directives",
     "topics": [
       "structural-directives",
@@ -5347,7 +5347,7 @@ export const questions = [
   {
     "id": 295,
     "type": "practical",
-    "question": "Étant donné ce NgModule :\n@NgModule({\n  imports: [CommonModule],\n  exports: [CommonModule, CardComponent],\n  declarations: [CardComponent]\n})\nexport class SharedModule {}\nQu’est-ce qu’un module important SharedModule peut utiliser ?",
+    "question": "Étant donné ce NgModule :\n@NgModule({\n  imports: [CommonModule],\n  exports: [CommonModule, CardComponent],\n  declarations: [CardComponent]\n})\nexport class SharedModule {}\nQu’est-ce qu’un module qui importe SharedModule peut utiliser ?",
     "options": [
       "Uniquement CardComponent, pas les directives de CommonModule",
       "Rien tant qu’il n’importe pas aussi CommonModule",

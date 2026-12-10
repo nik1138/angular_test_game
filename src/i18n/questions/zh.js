@@ -903,7 +903,7 @@ export const questions = [
     "question": "当 show 为 false 时，此模板渲染什么？\n@if (show) {\n  <p>Visible</p>\n} @else {\n  <p>Hidden</p>\n}",
     "options": [
       "Visible",
-      "Nothing",
+      "什么都不渲染",
       "Hidden",
       "编译错误，因为 @else 需要条件"
     ],
@@ -1775,7 +1775,7 @@ export const questions = [
     "options": [
       "禁用所有客户端渲染",
       "把组件转换为 NgModule",
-      "在客户端注水服务器渲染的 HTML",
+      "在客户端水合服务器渲染的 HTML",
       "强制每个请求走 SSR"
     ],
     "correctIndex": 2,
@@ -1936,7 +1936,7 @@ export const questions = [
   {
     "id": 108,
     "type": "theoretical",
-    "question": "组件模板中无选的 ng-content 元素做什么？",
+    "question": "组件模板中不带 select 的 ng-content 元素做什么？",
     "options": [
       "为每个文本节点创建新子组件。",
       "把子级样式复制到父文档。",
@@ -2523,7 +2523,7 @@ export const questions = [
   {
     "id": 140,
     "type": "theoretical",
-    "question": "Angular 注水在服务器端渲染期间解决什么问题？",
+    "question": "Angular 水合在服务器端渲染期间解决什么问题？",
     "options": [
       "更快把 TypeScript 编译为 JavaScript。",
       "复用服务器渲染的 DOM，而不是丢弃并在客户端重建。",
@@ -2531,7 +2531,7 @@ export const questions = [
       "让 HTTP 请求变同步。"
     ],
     "correctIndex": 1,
-    "explanation": "注水把 Angular 运行时状态附加到服务器生成的 DOM。这保留初始标记，避免可见的重渲染闪烁。",
+    "explanation": "水合把 Angular 运行时状态附加到服务器生成的 DOM。这保留初始标记，避免可见的重渲染闪烁。",
     "docUrl": "https://angular.dev/guide/ssr",
     "topics": [
       "ssr",
@@ -2601,7 +2601,7 @@ export const questions = [
       "HttpClient 被注入时。",
       "返回的 Observable 被订阅时。",
       "服务类声明时。",
-      "仅应用完成注水时。"
+      "仅应用完成水合时。"
     ],
     "correctIndex": 1,
     "explanation": "HttpClient 方法返回冷 Observable。请求在订阅时启动，每次新订阅创建新请求。",
@@ -3763,7 +3763,7 @@ export const questions = [
       "canLoad"
     ],
     "correctIndex": 0,
-    "explanation": "canActivateChild 守卫检查父路由下每个子路由的激活。它适用于适用于整个路由区域的权限检查。",
+    "explanation": "canActivateChild 守卫检查父路由下每个子路由的激活。它适用于整个路由区域的权限检查。",
     "docUrl": "https://angular.dev/guide/routing/route-guards",
     "topics": [
       "guards",
