@@ -1,4 +1,5 @@
-// Angular questions (en), from the standalone question bank.
+// Text sourced verbatim from this bank's question chunks.
+// type, topics and docUrl metadata are identical across locales.
 export const questions = [
   {
     "id": 1,
@@ -900,7 +901,7 @@ export const questions = [
   {
     "id": 51,
     "type": "practical",
-    "question": "What does this template render when show is false?\n@if (show) {\n  <p>Visible</p>\n} @else {\n  <p>Hidden</p>\n}",
+    "question": "What does this template render when show is false?\n\n```\n@if (show) {\n  <p>Visible</p>\n} @else {\n  <p>Hidden</p>\n}\n```",
     "options": [
       "Visible",
       "Nothing",
@@ -918,7 +919,7 @@ export const questions = [
   {
     "id": 52,
     "type": "practical",
-    "question": "What does this template render when items is an empty array?\n@for (item of items; track item) {\n  <li>{{ item }}</li>\n} @empty {\n  <li>None</li>\n}",
+    "question": "What does this template render when items is an empty array?\n\n```\n@for (item of items; track item) {\n  <li>{{ item }}</li>\n} @empty {\n  <li>None</li>\n}\n```",
     "options": [
       "No list items at all",
       "A list item with text None",
@@ -936,7 +937,7 @@ export const questions = [
   {
     "id": 53,
     "type": "practical",
-    "question": "What is logged after this code runs?\nconst count = signal(2);\nconst doubled = computed(() => count() * 2);\ncount.set(3);\nconsole.log(doubled());",
+    "question": "What is logged after this code runs?\n\n```\nconst count = signal(2);\nconst doubled = computed(() => count() * 2);\ncount.set(3);\nconsole.log(doubled());\n```",
     "options": [
       "4",
       "6",
@@ -954,7 +955,7 @@ export const questions = [
   {
     "id": 54,
     "type": "practical",
-    "question": "Which values can this effect log after name changes to Grace?\nconst name = signal('Ada');\neffect(() => console.log(name()));\nname.set('Grace');",
+    "question": "Which values can this effect log after name changes to Grace?\n\n```\nconst name = signal('Ada');\neffect(() => console.log(name()));\nname.set('Grace');\n```",
     "options": [
       "Only Grace",
       "Only Ada",
@@ -972,7 +973,7 @@ export const questions = [
   {
     "id": 55,
     "type": "practical",
-    "question": "What does this template render in the default en US locale?\n{{ '2026-01-02T12:00:00Z' | date : 'yyyy-MM-dd' : 'UTC' }}",
+    "question": "What does this template render in the default en US locale?\n\n```\n{{ '2026-01-02T12:00:00Z' | date : 'yyyy-MM-dd' : 'UTC' }}\n```",
     "options": [
       "2026-01-02",
       "Jan 2, 2026",
@@ -990,7 +991,7 @@ export const questions = [
   {
     "id": 56,
     "type": "practical",
-    "question": "What does this template render in the default en US locale?\n{{ 1234.5 | currency : 'USD' }}",
+    "question": "What does this template render in the default en US locale?\n\n```\n{{ 1234.5 | currency : 'USD' }}\n```",
     "options": [
       "1234.5 USD",
       "$1,234.5",
@@ -1008,7 +1009,7 @@ export const questions = [
   {
     "id": 57,
     "type": "practical",
-    "question": "What must the parent provide for this component?\n@Component({ selector: 'app-child', standalone: true, template: '<p>{{ label() }}</p>' })\nexport class ChildComponent {\n  label = input.required<string>();\n}",
+    "question": "What must the parent provide for this component?\n\n```\n@Component({ selector: 'app-child', standalone: true, template: '<p>{{ label() }}</p>' })\nexport class ChildComponent {\n  label = input.required<string>();\n}\n```",
     "options": [
       "A required service provider named label",
       "A required [label] input binding",
@@ -1027,7 +1028,7 @@ export const questions = [
   {
     "id": 58,
     "type": "practical",
-    "question": "Which parent template binding receives the emitted value?\n@Component({ selector: 'app-child', standalone: true, template: '' })\nexport class ChildComponent {\n  saved = output<string>();\n  save() { this.saved.emit('ok'); }\n}",
+    "question": "Which parent template binding receives the emitted value?\n\n```\n@Component({ selector: 'app-child', standalone: true, template: '' })\nexport class ChildComponent {\n  saved = output<string>();\n  save() { this.saved.emit('ok'); }\n}\n```",
     "options": [
       "[saved]=onSaved($event)",
       "(saved)=onSaved($event)",
@@ -1045,7 +1046,7 @@ export const questions = [
   {
     "id": 59,
     "type": "practical",
-    "question": "What is rendered when isActive is true?\n<div [class.active]='isActive'>Panel</div>",
+    "question": "What is rendered when isActive is true?\n\n```\n<div [class.active]='isActive'>Panel</div>\n```",
     "options": [
       "<div class='active'>Panel</div>",
       "<div active>Panel</div>",
@@ -1063,7 +1064,7 @@ export const questions = [
   {
     "id": 60,
     "type": "practical",
-    "question": "What style does the paragraph have when color is red?\n<p [style.color]='color'>Hi</p>",
+    "question": "What style does the paragraph have when color is red?\n\n```\n<p [style.color]='color'>Hi</p>\n```",
     "options": [
       "color: blue",
       "color: red",
@@ -1081,7 +1082,7 @@ export const questions = [
   {
     "id": 61,
     "type": "practical",
-    "question": "What is the button text after one click when count starts at 0?\n<button (click)='count = count + 1'>{{ count }}</button>",
+    "question": "What is the button text after one click when count starts at 0?\n\n```\n<button (click)='count = count + 1'>{{ count }}</button>\n```",
     "options": [
       "0",
       "The expression source count = count + 1",
@@ -1099,7 +1100,7 @@ export const questions = [
   {
     "id": 62,
     "type": "practical",
-    "question": "What does this repeated template render for items equal to a and b?\n@for (item of items; track $index) {\n  <span>{{ item }}</span>\n}",
+    "question": "What does this repeated template render for items equal to a and b?\n\n```\n@for (item of items; track $index) {\n  <span>{{ item }}</span>\n}\n```",
     "options": [
       "One span containing a,b",
       "Two spans containing a and b",
@@ -1117,7 +1118,7 @@ export const questions = [
   {
     "id": 63,
     "type": "practical",
-    "question": "Which classes are applied to the paragraph?\n<p [ngClass]='{ warm: true, cool: false }'>Hi</p>",
+    "question": "Which classes are applied to the paragraph?\n\n```\n<p [ngClass]='{ warm: true, cool: false }'>Hi</p>\n```",
     "options": [
       "warm",
       "cool",
@@ -1135,7 +1136,7 @@ export const questions = [
   {
     "id": 64,
     "type": "practical",
-    "question": "What does this directive do when applied to an element?\n@Directive({ selector: '[appHighlight]', standalone: true, host: { '[style.background]': 'background' } })\nexport class HighlightDirective {\n  background = 'yellow';\n}",
+    "question": "What does this directive do when applied to an element?\n\n```\n@Directive({ selector: '[appHighlight]', standalone: true, host: { '[style.background]': 'background' } })\nexport class HighlightDirective {\n  background = 'yellow';\n}\n```",
     "options": [
       "Adds a yellow background to the host element",
       "Creates a yellow child div",
@@ -1153,7 +1154,7 @@ export const questions = [
   {
     "id": 65,
     "type": "practical",
-    "question": "What does this component render?\n@Injectable({ providedIn: 'root' })\nexport class CounterService { value = 0; }\n@Component({ selector: 'app-demo', standalone: true, template: '{{ counter.value }}' })\nexport class DemoComponent {\n  constructor(public counter: CounterService) {}\n}",
+    "question": "What does this component render?\n\n```\n@Injectable({ providedIn: 'root' })\nexport class CounterService { value = 0; }\n@Component({ selector: 'app-demo', standalone: true, template: '{{ counter.value }}' })\nexport class DemoComponent {\n  constructor(public counter: CounterService) {}\n}\n```",
     "options": [
       "undefined",
       "0",
@@ -1172,7 +1173,7 @@ export const questions = [
   {
     "id": 66,
     "type": "practical",
-    "question": "What is logged when this component initializes if DataService.load returns data?\nexport class DemoComponent implements OnInit {\n  private service = inject(DataService);\n  ngOnInit() { console.log(this.service.load()); }\n}",
+    "question": "What is logged when this component initializes if DataService.load returns data?\n\n```\nexport class DemoComponent implements OnInit {\n  private service = inject(DataService);\n  ngOnInit() { console.log(this.service.load()); }\n}\n```",
     "options": [
       "undefined",
       "DataService",
@@ -1191,7 +1192,7 @@ export const questions = [
   {
     "id": 67,
     "type": "practical",
-    "question": "When is init logged in this component?\nexport class DemoComponent implements OnInit {\n  ngOnInit() { console.log('init'); }\n}",
+    "question": "When is init logged in this component?\n\n```\nexport class DemoComponent implements OnInit {\n  ngOnInit() { console.log('init'); }\n}\n```",
     "options": [
       "Before the component class is constructed",
       "Only when the component is destroyed",
@@ -1209,7 +1210,7 @@ export const questions = [
   {
     "id": 68,
     "type": "practical",
-    "question": "What is the main effect of this lifecycle method?\nexport class DemoComponent implements OnDestroy {\n  private sub = interval(1000).subscribe(() => console.log('tick'));\n  ngOnDestroy() { this.sub.unsubscribe(); }\n}",
+    "question": "What is the main effect of this lifecycle method?\n\n```\nexport class DemoComponent implements OnDestroy {\n  private sub = interval(1000).subscribe(() => console.log('tick'));\n  ngOnDestroy() { this.sub.unsubscribe(); }\n}\n```",
     "options": [
       "Starts logging only after destruction",
       "Stops the interval subscription when the component is destroyed",
@@ -1227,7 +1228,7 @@ export const questions = [
   {
     "id": 69,
     "type": "practical",
-    "question": "What is logged in ngAfterViewInit?\n@Component({ selector: 'app-demo', standalone: true, template: '<input #box>' })\nexport class DemoComponent {\n  box = viewChild<ElementRef<HTMLInputElement>>('box');\n  ngAfterViewInit() { console.log(this.box()?.nativeElement.tagName); }\n}",
+    "question": "What is logged in ngAfterViewInit?\n\n```\n@Component({ selector: 'app-demo', standalone: true, template: '<input #box>' })\nexport class DemoComponent {\n  box = viewChild<ElementRef<HTMLInputElement>>('box');\n  ngAfterViewInit() { console.log(this.box()?.nativeElement.tagName); }\n}\n```",
     "options": [
       "undefined",
       "INPUT",
@@ -1246,7 +1247,7 @@ export const questions = [
   {
     "id": 70,
     "type": "practical",
-    "question": "What content is projected into this card component?\n@Component({ selector: 'app-card', standalone: true, template: '<section><ng-content></ng-content></section>' })\nexport class CardComponent {}\nUsage:\n<app-card><b>Hi</b></app-card>",
+    "question": "What content is projected into this card component?\n\n```\n@Component({ selector: 'app-card', standalone: true, template: '<section><ng-content></ng-content></section>' })\nexport class CardComponent {}\nUsage:\n<app-card><b>Hi</b></app-card>\n```",
     "options": [
       "<section><app-card><b>Hi</b></app-card></section>",
       "<section>Hi</section> with the bold element removed",
@@ -1264,7 +1265,7 @@ export const questions = [
   {
     "id": 71,
     "type": "practical",
-    "question": "Which host attributes are produced when loading is true?\n@Component({ selector: 'app-demo', standalone: true, template: '', host: { '[attr.aria-busy]': 'loading', class: 'panel' } })\nexport class DemoComponent {\n  loading = true;\n}",
+    "question": "Which host attributes are produced when loading is true?\n\n```\n@Component({ selector: 'app-demo', standalone: true, template: '', host: { '[attr.aria-busy]': 'loading', class: 'panel' } })\nexport class DemoComponent {\n  loading = true;\n}\n```",
     "options": [
       "class='panel' and aria-busy='true'",
       "class='loading' only",
@@ -1283,7 +1284,7 @@ export const questions = [
   {
     "id": 72,
     "type": "practical",
-    "question": "Which statement is true for this component?\n@Component({ selector: 'app-demo', standalone: true, template: '<p>Hi</p>' })\nexport class DemoComponent {}",
+    "question": "Which statement is true for this component?\n\n```\n@Component({ selector: 'app-demo', standalone: true, template: '<p>Hi</p>' })\nexport class DemoComponent {}\n```",
     "options": [
       "It must be declared in an NgModule before use",
       "It cannot be imported by another standalone component",
@@ -1301,7 +1302,7 @@ export const questions = [
   {
     "id": 73,
     "type": "practical",
-    "question": "What does exports provide in this module?\n@NgModule({ declarations: [DemoComponent], imports: [CommonModule], exports: [DemoComponent] })\nexport class DemoModule {}",
+    "question": "What does exports provide in this module?\n\n```\n@NgModule({ declarations: [DemoComponent], imports: [CommonModule], exports: [DemoComponent] })\nexport class DemoModule {}\n```",
     "options": [
       "It makes DemoComponent usable by modules that import DemoModule",
       "It makes CommonModule hidden from DemoModule",
@@ -1319,7 +1320,7 @@ export const questions = [
   {
     "id": 74,
     "type": "practical",
-    "question": "What is logged by this pipe?\n@Pipe({ name: 'shout', standalone: true })\nexport class ShoutPipe implements PipeTransform {\n  transform(value: string) { return value.toUpperCase(); }\n}\nconsole.log(new ShoutPipe().transform('hi'));",
+    "question": "What is logged by this pipe?\n\n```\n@Pipe({ name: 'shout', standalone: true })\nexport class ShoutPipe implements PipeTransform {\n  transform(value: string) { return value.toUpperCase(); }\n}\nconsole.log(new ShoutPipe().transform('hi'));\n```",
     "options": [
       "hi",
       "Hi",
@@ -1337,7 +1338,7 @@ export const questions = [
   {
     "id": 75,
     "type": "practical",
-    "question": "What does the async pipe render once value$ emits Ready?\nvalue$ = of('Ready');\nTemplate:\n{{ value$ | async }}",
+    "question": "What does the async pipe render once value$ emits Ready?\n\n```\nvalue$ = of('Ready');\nTemplate:\n{{ value$ | async }}\n```",
     "options": [
       "[object Object]",
       "Ready",
@@ -1355,7 +1356,7 @@ export const questions = [
   {
     "id": 76,
     "type": "practical",
-    "question": "What does this template render for an untouched required email control?\nform = new FormGroup({ email: new FormControl('', [Validators.required]) });\nTemplate:\n{{ form.get('email')?.valid }}",
+    "question": "What does this template render for an untouched required email control?\n\n```\nform = new FormGroup({ email: new FormControl('', [Validators.required]) });\nTemplate:\n{{ form.get('email')?.valid }}\n```",
     "options": [
       "true",
       "false",
@@ -1374,7 +1375,7 @@ export const questions = [
   {
     "id": 77,
     "type": "practical",
-    "question": "What is shown in the paragraph after the user types a@b.com?\n<input name='email' [(ngModel)]='email' required>\n<p>{{ email }}</p>",
+    "question": "What is shown in the paragraph after the user types a@b.com?\n\n```\n<input name='email' [(ngModel)]='email' required>\n<p>{{ email }}</p>\n```",
     "options": [
       "An empty string",
       "The literal text ngModel",
@@ -1392,7 +1393,7 @@ export const questions = [
   {
     "id": 78,
     "type": "practical",
-    "question": "Which class is applied when the current URL is /orders?\n<a routerLink='/orders' routerLinkActive='active'>Orders</a>",
+    "question": "Which class is applied when the current URL is /orders?\n\n```\n<a routerLink='/orders' routerLinkActive='active'>Orders</a>\n```",
     "options": [
       "active",
       "routerLink",
@@ -1410,7 +1411,7 @@ export const questions = [
   {
     "id": 79,
     "type": "practical",
-    "question": "What happens when isLoggedIn returns false?\nexport const canOpen: CanActivateFn = () => inject(AuthService).isLoggedIn();",
+    "question": "What happens when isLoggedIn returns false?\n\n```\nexport const canOpen: CanActivateFn = () => inject(AuthService).isLoggedIn();\n```",
     "options": [
       "Navigation is canceled",
       "The guard returns a UrlTree automatically",
@@ -1428,7 +1429,7 @@ export const questions = [
   {
     "id": 80,
     "type": "practical",
-    "question": "When is AdminComponent code loaded from this route?\n{ path: 'admin', loadComponent: () => import('./admin.component').then(m => m.AdminComponent) }",
+    "question": "When is AdminComponent code loaded from this route?\n\n```\n{ path: 'admin', loadComponent: () => import('./admin.component').then(m => m.AdminComponent) }\n```",
     "options": [
       "Only during unit tests",
       "At application bootstrap in every case",
@@ -1447,7 +1448,7 @@ export const questions = [
   {
     "id": 81,
     "type": "practical",
-    "question": "What is logged if the API returns a three item array?\nthis.http.get<string[]>('/api/items').subscribe(items => console.log(items.length));",
+    "question": "What is logged if the API returns a three item array?\n\n```\nthis.http.get<string[]>('/api/items').subscribe(items => console.log(items.length));\n```",
     "options": [
       "0",
       "1",
@@ -1465,7 +1466,7 @@ export const questions = [
   {
     "id": 82,
     "type": "practical",
-    "question": "What does this functional interceptor pass to the next handler?\nexport const interceptor: HttpInterceptorFn = (req, next) => {\n  return next(req.clone({ setHeaders: { 'X-Test': '1' } }));\n};",
+    "question": "What does this functional interceptor pass to the next handler?\n\n```\nexport const interceptor: HttpInterceptorFn = (req, next) => {\n  return next(req.clone({ setHeaders: { 'X-Test': '1' } }));\n};\n```",
     "options": [
       "The original request without changes",
       "A cloned request with an X-Test header",
@@ -1483,7 +1484,7 @@ export const questions = [
   {
     "id": 83,
     "type": "practical",
-    "question": "What can be observed when update runs from plain setTimeout without markForCheck?\n@Component({ standalone: true, template: '{{ value }}', changeDetection: ChangeDetectionStrategy.OnPush })\nexport class DemoComponent {\n  value = 'A';\n  update() { this.value = 'B'; }\n}",
+    "question": "What can be observed when update runs from plain setTimeout without markForCheck?\n\n```\n@Component({ standalone: true, template: '{{ value }}', changeDetection: ChangeDetectionStrategy.OnPush })\nexport class DemoComponent {\n  value = 'A';\n  update() { this.value = 'B'; }\n}\n```",
     "options": [
       "The view always shows B immediately without any check",
       "The view may still show A until the component is marked for check",
@@ -1501,7 +1502,7 @@ export const questions = [
   {
     "id": 84,
     "type": "practical",
-    "question": "What is the effect of this zone usage?\nthis.ngZone.runOutsideAngular(() => {\n  interval(1000).subscribe(() => console.log('tick'));\n});",
+    "question": "What is the effect of this zone usage?\n\n```\nthis.ngZone.runOutsideAngular(() => {\n  interval(1000).subscribe(() => console.log('tick'));\n});\n```",
     "options": [
       "The interval logs tick but does not itself schedule Angular change detection through Zone.js",
       "The interval never runs",
@@ -1519,7 +1520,7 @@ export const questions = [
   {
     "id": 85,
     "type": "practical",
-    "question": "What is logged by this Subject example?\nconst s = new Subject<number>();\ns.subscribe(v => console.log('A', v));\ns.next(1);\ns.subscribe(v => console.log('B', v));\ns.next(2);",
+    "question": "What is logged by this Subject example?\n\n```\nconst s = new Subject<number>();\ns.subscribe(v => console.log('A', v));\ns.next(1);\ns.subscribe(v => console.log('B', v));\ns.next(2);\n```",
     "options": [
       "A 1, A 2, B 2",
       "A 1, B 1, A 2, B 2",
@@ -1537,7 +1538,7 @@ export const questions = [
   {
     "id": 86,
     "type": "practical",
-    "question": "What is logged by this BehaviorSubject example?\nconst s = new BehaviorSubject(0);\ns.next(1);\ns.subscribe(v => console.log(v));",
+    "question": "What is logged by this BehaviorSubject example?\n\n```\nconst s = new BehaviorSubject(0);\ns.next(1);\ns.subscribe(v => console.log(v));\n```",
     "options": [
       "0",
       "1",
@@ -1555,7 +1556,7 @@ export const questions = [
   {
     "id": 87,
     "type": "practical",
-    "question": "What do the decorators declare in this component?\n@Component({ selector: 'app-demo', standalone: true, template: '' })\nexport class DemoComponent {\n  @Input() label = '';\n  @Output() changed = new EventEmitter<string>();\n}",
+    "question": "What do the decorators declare in this component?\n\n```\n@Component({ selector: 'app-demo', standalone: true, template: '' })\nexport class DemoComponent {\n  @Input() label = '';\n  @Output() changed = new EventEmitter<string>();\n}\n```",
     "options": [
       "A required route and a pipe",
       "An input property and an output event emitter",
@@ -1573,7 +1574,7 @@ export const questions = [
   {
     "id": 88,
     "type": "practical",
-    "question": "What happens when the host element is clicked?\n@Directive({ selector: '[appClick]', standalone: true })\nexport class ClickDirective {\n  @HostListener('click') onClick() { console.log('clicked'); }\n}",
+    "question": "What happens when the host element is clicked?\n\n```\n@Directive({ selector: '[appClick]', standalone: true })\nexport class ClickDirective {\n  @HostListener('click') onClick() { console.log('clicked'); }\n}\n```",
     "options": [
       "The directive logs clicked",
       "A new component is created",
@@ -1591,7 +1592,7 @@ export const questions = [
   {
     "id": 89,
     "type": "practical",
-    "question": "What can a module that imports SharedModule do?\n@NgModule({ declarations: [SharedComponent], exports: [SharedComponent] })\nexport class SharedModule {}",
+    "question": "What can a module that imports SharedModule do?\n\n```\n@NgModule({ declarations: [SharedComponent], exports: [SharedComponent] })\nexport class SharedModule {}\n```",
     "options": [
       "Use SharedComponent in its templates",
       "Redeclare SharedComponent with a different name",
@@ -1609,7 +1610,7 @@ export const questions = [
   {
     "id": 90,
     "type": "practical",
-    "question": "What does this bootstrap call do?\nbootstrapApplication(AppComponent, { providers: [provideRouter(routes)] });",
+    "question": "What does this bootstrap call do?\n\n```\nbootstrapApplication(AppComponent, { providers: [provideRouter(routes)] });\n```",
     "options": [
       "Creates a new NgModule wrapping AppComponent",
       "Boots a standalone root component with router providers",
@@ -1645,7 +1646,7 @@ export const questions = [
   {
     "id": 92,
     "type": "practical",
-    "question": "How many transform calls happen for repeated change detection with the same input?\n@Pipe({ name: 'tmp', pure: true })\nexport class TmpPipe implements PipeTransform {\n  transform(value: string) { console.log(value); return value; }\n}\nTemplate:\n{{ 'a' | tmp }}",
+    "question": "How many transform calls happen for repeated change detection with the same input?\n\n```\n@Pipe({ name: 'tmp', pure: true })\nexport class TmpPipe implements PipeTransform {\n  transform(value: string) { console.log(value); return value; }\n}\nTemplate:\n{{ 'a' | tmp }}\n```",
     "options": [
       "Once until the input changes",
       "Once per change detection cycle",
@@ -1663,7 +1664,7 @@ export const questions = [
   {
     "id": 93,
     "type": "practical",
-    "question": "Which element does this directive selector match?\n@Directive({ selector: 'button[appSave]', standalone: true })\nexport class SaveDirective {}",
+    "question": "Which element does this directive selector match?\n\n```\n@Directive({ selector: 'button[appSave]', standalone: true })\nexport class SaveDirective {}\n```",
     "options": [
       "Any element with an appSave class",
       "Any button with an appSave attribute",
@@ -1681,7 +1682,7 @@ export const questions = [
   {
     "id": 94,
     "type": "practical",
-    "question": "What does the alias u refer to when user is truthy?\n<div *ngIf='user as u'>{{ u.name }}</div>",
+    "question": "What does the alias u refer to when user is truthy?\n\n```\n<div *ngIf='user as u'>{{ u.name }}</div>\n```",
     "options": [
       "The ng-template element",
       "A pipe instance",
@@ -1699,7 +1700,7 @@ export const questions = [
   {
     "id": 95,
     "type": "practical",
-    "question": "What is logged after this signal update?\nconst n = signal(1);\nn.update(v => v + 2);\nconsole.log(n());",
+    "question": "What is logged after this signal update?\n\n```\nconst n = signal(1);\nn.update(v => v + 2);\nconsole.log(n());\n```",
     "options": [
       "1",
       "2",
@@ -1716,7 +1717,7 @@ export const questions = [
   {
     "id": 96,
     "type": "practical",
-    "question": "What is logged after the set call?\nconst a = signal(1);\nconst b = signal(10);\nconst sum = computed(() => a() + b());\na.set(2);\nconsole.log(sum());",
+    "question": "What is logged after the set call?\n\n```\nconst a = signal(1);\nconst b = signal(10);\nconst sum = computed(() => a() + b());\na.set(2);\nconsole.log(sum());\n```",
     "options": [
       "11",
       "12",
@@ -1734,7 +1735,7 @@ export const questions = [
   {
     "id": 97,
     "type": "practical",
-    "question": "When does the cleanup callback run in this effect?\neffect(onCleanup => {\n  const id = setInterval(() => {}, 1000);\n  onCleanup(() => clearInterval(id));\n});",
+    "question": "When does the cleanup callback run in this effect?\n\n```\neffect(onCleanup => {\n  const id = setInterval(() => {}, 1000);\n  onCleanup(() => clearInterval(id));\n});\n```",
     "options": [
       "Only when the page is closed",
       "Before the effect runs again or is destroyed",
@@ -1752,7 +1753,7 @@ export const questions = [
   {
     "id": 98,
     "type": "practical",
-    "question": "Why is detectChanges needed in this test?\nTestBed.configureTestingModule({ imports: [DemoComponent] });\nconst fixture = TestBed.createComponent(DemoComponent);\nfixture.detectChanges();",
+    "question": "Why is detectChanges needed in this test?\n\n```\nTestBed.configureTestingModule({ imports: [DemoComponent] });\nconst fixture = TestBed.createComponent(DemoComponent);\nfixture.detectChanges();\n```",
     "options": [
       "It registers the component as a service",
       "It runs change detection so the template is rendered for queries",
@@ -1771,7 +1772,7 @@ export const questions = [
   {
     "id": 99,
     "type": "practical",
-    "question": "What does this provider enable in a browser app?\nbootstrapApplication(AppComponent, { providers: [provideClientHydration()] });",
+    "question": "What does this provider enable in a browser app?\n\n```\nbootstrapApplication(AppComponent, { providers: [provideClientHydration()] });\n```",
     "options": [
       "It disables all client side rendering",
       "It converts components into NgModules",
@@ -1789,7 +1790,7 @@ export const questions = [
   {
     "id": 100,
     "type": "practical",
-    "question": "What is logged after these two signal mutations?\nconst items = signal<string[]>([]);\nitems.update(v => [...v, 'A']);\nitems.mutate(v => v.push('B'));\nconsole.log(items().join(','));",
+    "question": "What is logged after these two signal mutations?\n\n```\nconst items = signal<string[]>([]);\nitems.update(v => [...v, 'A']);\nitems.mutate(v => v.push('B'));\nconsole.log(items().join(','));\n```",
     "options": [
       "A",
       "B",
@@ -2726,7 +2727,7 @@ export const questions = [
   {
     "id": 151,
     "type": "practical",
-    "question": "What renders in the paragraph after Angular creates this component?\nimport { Component, signal } from \"@angular/core\";\n@Component({ standalone: true, template: \"<p>{{ count() }}</p>\" })\nexport class DemoComponent {\n  count = signal(1);\n  constructor() { this.count.update(v => v + 2); this.count.update(v => v + 2); }\n}",
+    "question": "What renders in the paragraph after Angular creates this component?\n\n```\nimport { Component, signal } from \"@angular/core\";\n@Component({ standalone: true, template: \"<p>{{ count() }}</p>\" })\nexport class DemoComponent {\n  count = signal(1);\n  constructor() { this.count.update(v => v + 2); this.count.update(v => v + 2); }\n}\n```",
     "options": [
       "<p>5</p>",
       "<p>3</p>",
@@ -2745,7 +2746,7 @@ export const questions = [
   {
     "id": 152,
     "type": "practical",
-    "question": "What is logged?\nimport { computed, signal } from \"@angular/core\";\nconst count = signal(2);\nconst doubled = computed(() => count() * 2);\nconsole.log(doubled());\ncount.set(4);\nconsole.log(doubled());",
+    "question": "What is logged?\n\n```\nimport { computed, signal } from \"@angular/core\";\nconst count = signal(2);\nconst doubled = computed(() => count() * 2);\nconsole.log(doubled());\ncount.set(4);\nconsole.log(doubled());\n```",
     "options": [
       "2 then 4",
       "4 then 4",
@@ -2763,7 +2764,7 @@ export const questions = [
   {
     "id": 153,
     "type": "practical",
-    "question": "What happens when update() is called after the effect has run once?\nimport { Component, effect, signal } from \"@angular/core\";\n@Component({ standalone: true, template: \"\" })\nexport class DemoComponent {\n  value = signal(0);\n  constructor() { effect((onCleanup) => { this.value(); const id = setInterval(() => console.log(\"tick\"), 1000); onCleanup(() => clearInterval(id)); }); }\n  update() { this.value.set(this.value() + 1); }\n}",
+    "question": "What happens when update() is called after the effect has run once?\n\n```\nimport { Component, effect, signal } from \"@angular/core\";\n@Component({ standalone: true, template: \"\" })\nexport class DemoComponent {\n  value = signal(0);\n  constructor() { effect((onCleanup) => { this.value(); const id = setInterval(() => console.log(\"tick\"), 1000); onCleanup(() => clearInterval(id)); }); }\n  update() { this.value.set(this.value() + 1); }\n}\n```",
     "options": [
       "A second interval starts and the first keeps running.",
       "The previous interval is cleared before the effect runs again.",
@@ -2781,7 +2782,7 @@ export const questions = [
   {
     "id": 154,
     "type": "practical",
-    "question": "What does the host component render?\nimport { Component } from \"@angular/core\";\n@Component({ selector: \"app-card\", standalone: true, template: \"<section><ng-content></ng-content></section>\" })\nexport class CardComponent {}\n@Component({ selector: \"app-host\", standalone: true, imports: [CardComponent], template: \"<app-card><b>Hi</b></app-card>\" })\nexport class HostComponent {}",
+    "question": "What does the host component render?\n\n```\nimport { Component } from \"@angular/core\";\n@Component({ selector: \"app-card\", standalone: true, template: \"<section><ng-content></ng-content></section>\" })\nexport class CardComponent {}\n@Component({ selector: \"app-host\", standalone: true, imports: [CardComponent], template: \"<app-card><b>Hi</b></app-card>\" })\nexport class HostComponent {}\n```",
     "options": [
       "<section><b>Hi</b></section>",
       "<app-card><b>Hi</b></app-card>",
@@ -2800,7 +2801,7 @@ export const questions = [
   {
     "id": 155,
     "type": "practical",
-    "question": "What is logged in ngAfterViewInit?\nimport { AfterViewInit, Component, ElementRef, ViewChild } from \"@angular/core\";\n@Component({ standalone: true, template: \"<input #name value='Ada'>\" })\nexport class DemoComponent implements AfterViewInit {\n  @ViewChild('name') name?: ElementRef<HTMLInputElement>;\n  ngAfterViewInit() { console.log(this.name?.nativeElement.value); }\n}",
+    "question": "What is logged in ngAfterViewInit?\n\n```\nimport { AfterViewInit, Component, ElementRef, ViewChild } from \"@angular/core\";\n@Component({ standalone: true, template: \"<input #name value='Ada'>\" })\nexport class DemoComponent implements AfterViewInit {\n  @ViewChild('name') name?: ElementRef<HTMLInputElement>;\n  ngAfterViewInit() { console.log(this.name?.nativeElement.value); }\n}\n```",
     "options": [
       "Ada",
       "undefined",
@@ -2819,7 +2820,7 @@ export const questions = [
   {
     "id": 156,
     "type": "practical",
-    "question": "Which class is applied to the component host element?\nimport { Component, signal } from \"@angular/core\";\n@Component({ standalone: true, host: { \"[class.active]\": \"isActive()\" }, template: \"\" })\nexport class DemoComponent { isActive = signal(true); }",
+    "question": "Which class is applied to the component host element?\n\n```\nimport { Component, signal } from \"@angular/core\";\n@Component({ standalone: true, host: { \"[class.active]\": \"isActive()\" }, template: \"\" })\nexport class DemoComponent { isActive = signal(true); }\n```",
     "options": [
       "No class is applied.",
       "isActive",
@@ -2838,7 +2839,7 @@ export const questions = [
   {
     "id": 157,
     "type": "practical",
-    "question": "What renders in the paragraph?\nimport { Component, signal } from \"@angular/core\";\n@Component({ standalone: true, template: \"@if (user(); as u) { <p>{{ u }}</p> } @else { <p>None</p> }\" })\nexport class DemoComponent { user = signal(\"\"); }",
+    "question": "What renders in the paragraph?\n\n```\nimport { Component, signal } from \"@angular/core\";\n@Component({ standalone: true, template: \"@if (user(); as u) { <p>{{ u }}</p> } @else { <p>None</p> }\" })\nexport class DemoComponent { user = signal(\"\"); }\n```",
     "options": [
       "<p></p>",
       "<p>u</p>",
@@ -2856,7 +2857,7 @@ export const questions = [
   {
     "id": 158,
     "type": "practical",
-    "question": "What does the template render?\nimport { Component, signal } from \"@angular/core\";\n@Component({ standalone: true, template: \"@for (item of items(); track item.id) { <span>{{ item.name }}</span> }\" })\nexport class DemoComponent {\n  items = signal([{ id: 1, name: \"A\" }, { id: 2, name: \"B\" }]);\n}",
+    "question": "What does the template render?\n\n```\nimport { Component, signal } from \"@angular/core\";\n@Component({ standalone: true, template: \"@for (item of items(); track item.id) { <span>{{ item.name }}</span> }\" })\nexport class DemoComponent {\n  items = signal([{ id: 1, name: \"A\" }, { id: 2, name: \"B\" }]);\n}\n```",
     "options": [
       "<span>A</span><span>B</span>",
       "<span>1</span><span>2</span>",
@@ -2874,7 +2875,7 @@ export const questions = [
   {
     "id": 159,
     "type": "practical",
-    "question": "What is logged?\nimport { FormControl, FormGroup } from \"@angular/forms\";\nconst form = new FormGroup({ name: new FormControl(\"Ada\") });\nconsole.log(form.value);\nform.controls.name.setValue(\"Grace\");\nconsole.log(form.getRawValue());",
+    "question": "What is logged?\n\n```\nimport { FormControl, FormGroup } from \"@angular/forms\";\nconst form = new FormGroup({ name: new FormControl(\"Ada\") });\nconsole.log(form.value);\nform.controls.name.setValue(\"Grace\");\nconsole.log(form.getRawValue());\n```",
     "options": [
       "{ name: \"Ada\" } then { name: \"Ada\" }",
       "{ name: null } then { name: \"Grace\" }",
@@ -2892,7 +2893,7 @@ export const questions = [
   {
     "id": 160,
     "type": "practical",
-    "question": "After the user types milk into the input, what is the value of query?\nimport { Component } from \"@angular/core\";\nimport { FormsModule } from \"@angular/forms\";\n@Component({ standalone: true, imports: [FormsModule], template: \"<input name='q' [(ngModel)]='query'>\" })\nexport class DemoComponent { query = \"tea\"; }",
+    "question": "After the user types milk into the input, what is the value of query?\n\n```\nimport { Component } from \"@angular/core\";\nimport { FormsModule } from \"@angular/forms\";\n@Component({ standalone: true, imports: [FormsModule], template: \"<input name='q' [(ngModel)]='query'>\" })\nexport class DemoComponent { query = \"tea\"; }\n```",
     "options": [
       "tea",
       "A FormGroup instance",
@@ -2910,7 +2911,7 @@ export const questions = [
   {
     "id": 161,
     "type": "practical",
-    "question": "What is logged?\nimport { FormControl, Validators } from \"@angular/forms\";\nconst c = new FormControl(\"\", [Validators.required, Validators.minLength(3)]);\nconsole.log(c.errors);",
+    "question": "What is logged?\n\n```\nimport { FormControl, Validators } from \"@angular/forms\";\nconst c = new FormControl(\"\", [Validators.required, Validators.minLength(3)]);\nconsole.log(c.errors);\n```",
     "options": [
       "null",
       "{ required: true }",
@@ -2929,7 +2930,7 @@ export const questions = [
   {
     "id": 162,
     "type": "practical",
-    "question": "What is logged?\nimport { Observable } from \"rxjs\";\nconst obs$ = new Observable<number>(sub => { console.log(\"run\"); sub.next(1); sub.complete(); });\nobs$.subscribe(v => console.log(v));\nobs$.subscribe(v => console.log(v));",
+    "question": "What is logged?\n\n```\nimport { Observable } from \"rxjs\";\nconst obs$ = new Observable<number>(sub => { console.log(\"run\"); sub.next(1); sub.complete(); });\nobs$.subscribe(v => console.log(v));\nobs$.subscribe(v => console.log(v));\n```",
     "options": [
       "run, 1, run, 1",
       "run, 1",
@@ -2947,7 +2948,7 @@ export const questions = [
   {
     "id": 163,
     "type": "practical",
-    "question": "What is logged?\nimport { Subject } from \"rxjs\";\nconst subject = new Subject<number>();\nsubject.subscribe(v => console.log(\"A\", v));\nsubject.next(1);\nsubject.subscribe(v => console.log(\"B\", v));\nsubject.next(2);",
+    "question": "What is logged?\n\n```\nimport { Subject } from \"rxjs\";\nconst subject = new Subject<number>();\nsubject.subscribe(v => console.log(\"A\", v));\nsubject.next(1);\nsubject.subscribe(v => console.log(\"B\", v));\nsubject.next(2);\n```",
     "options": [
       "A 1, B 1, A 2, B 2",
       "A 2, B 2",
@@ -2966,7 +2967,7 @@ export const questions = [
   {
     "id": 164,
     "type": "practical",
-    "question": "What is logged?\nimport { BehaviorSubject } from \"rxjs\";\nconst subject = new BehaviorSubject<number>(0);\nsubject.subscribe(v => console.log(v));\nsubject.next(2);",
+    "question": "What is logged?\n\n```\nimport { BehaviorSubject } from \"rxjs\";\nconst subject = new BehaviorSubject<number>(0);\nsubject.subscribe(v => console.log(v));\nsubject.next(2);\n```",
     "options": [
       "2 only",
       "0 only",
@@ -2984,7 +2985,7 @@ export const questions = [
   {
     "id": 165,
     "type": "practical",
-    "question": "What is logged?\nimport { ReplaySubject } from \"rxjs\";\nconst subject = new ReplaySubject<number>(1);\nsubject.next(1);\nsubject.next(2);\nsubject.subscribe(v => console.log(v));",
+    "question": "What is logged?\n\n```\nimport { ReplaySubject } from \"rxjs\";\nconst subject = new ReplaySubject<number>(1);\nsubject.next(1);\nsubject.next(2);\nsubject.subscribe(v => console.log(v));\n```",
     "options": [
       "1 then 2",
       "Nothing",
@@ -3002,7 +3003,7 @@ export const questions = [
   {
     "id": 166,
     "type": "practical",
-    "question": "What is logged?\nimport { of } from \"rxjs\";\nimport { filter, map } from \"rxjs/operators\";\nof(1, 2, 3, 4).pipe(filter(n => n % 2 === 0), map(n => n * 10)).subscribe(v => console.log(v));",
+    "question": "What is logged?\n\n```\nimport { of } from \"rxjs\";\nimport { filter, map } from \"rxjs/operators\";\nof(1, 2, 3, 4).pipe(filter(n => n % 2 === 0), map(n => n * 10)).subscribe(v => console.log(v));\n```",
     "options": [
       "20 then 40",
       "10 then 20 then 30 then 40",
@@ -3020,7 +3021,7 @@ export const questions = [
   {
     "id": 167,
     "type": "practical",
-    "question": "What happens after the component is destroyed?\nimport { Component, DestroyRef, inject } from \"@angular/core\";\nimport { takeUntilDestroyed } from \"@angular/core/rxjs-interop\";\nimport { interval } from \"rxjs\";\n@Component({ standalone: true, template: \"\" })\nexport class DemoComponent {\n  private destroyRef = inject(DestroyRef);\n  constructor() { interval(1000).pipe(takeUntilDestroyed(this.destroyRef)).subscribe(() => console.log(\"tick\")); }\n}",
+    "question": "What happens after the component is destroyed?\n\n```\nimport { Component, DestroyRef, inject } from \"@angular/core\";\nimport { takeUntilDestroyed } from \"@angular/core/rxjs-interop\";\nimport { interval } from \"rxjs\";\n@Component({ standalone: true, template: \"\" })\nexport class DemoComponent {\n  private destroyRef = inject(DestroyRef);\n  constructor() { interval(1000).pipe(takeUntilDestroyed(this.destroyRef)).subscribe(() => console.log(\"tick\")); }\n}\n```",
     "options": [
       "The interval continues until the browser tab closes.",
       "The subscription completes and no more ticks are logged.",
@@ -3038,7 +3039,7 @@ export const questions = [
   {
     "id": 168,
     "type": "practical",
-    "question": "Which injector supplies LoggerService to DemoComponent?\nimport { Component, Injectable } from \"@angular/core\";\n@Injectable({ providedIn: \"root\" })\nexport class LoggerService {}\n@Component({ standalone: true, providers: [LoggerService], template: \"\" })\nexport class DemoComponent { constructor(readonly logger: LoggerService) {} }",
+    "question": "Which injector supplies LoggerService to DemoComponent?\n\n```\nimport { Component, Injectable } from \"@angular/core\";\n@Injectable({ providedIn: \"root\" })\nexport class LoggerService {}\n@Component({ standalone: true, providers: [LoggerService], template: \"\" })\nexport class DemoComponent { constructor(readonly logger: LoggerService) {} }\n```",
     "options": [
       "The root injector, because providedIn root always wins.",
       "No injector, because standalone components cannot have providers.",
@@ -3057,7 +3058,7 @@ export const questions = [
   {
     "id": 169,
     "type": "practical",
-    "question": "What renders in the paragraph?\nimport { Component } from \"@angular/core\";\nimport { NgIf } from \"@angular/common\";\n@Component({ standalone: true, imports: [NgIf], template: \"<p *ngIf='true'>OK</p>\" })\nexport class DemoComponent {}",
+    "question": "What renders in the paragraph?\n\n```\nimport { Component } from \"@angular/core\";\nimport { NgIf } from \"@angular/common\";\n@Component({ standalone: true, imports: [NgIf], template: \"<p *ngIf='true'>OK</p>\" })\nexport class DemoComponent {}\n```",
     "options": [
       "Nothing because standalone components cannot import NgIf.",
       "A compile error because *ngIf needs a variable.",
@@ -3076,7 +3077,7 @@ export const questions = [
   {
     "id": 170,
     "type": "practical",
-    "question": "What does the child render when its parent uses <app-child label=\"Hello\"></app-child>?\nimport { Component, input } from \"@angular/core\";\n@Component({ selector: \"app-child\", standalone: true, template: \"<p>{{ label() }}</p>\" })\nexport class ChildComponent { label = input(\"default\"); }",
+    "question": "What does the child render when its parent uses <app-child label=\"Hello\"></app-child>?\n\n```\nimport { Component, input } from \"@angular/core\";\n@Component({ selector: \"app-child\", standalone: true, template: \"<p>{{ label() }}</p>\" })\nexport class ChildComponent { label = input(\"default\"); }\n```",
     "options": [
       "<p>Hello</p>",
       "<p>default</p>",
@@ -3095,7 +3096,7 @@ export const questions = [
   {
     "id": 171,
     "type": "practical",
-    "question": "What payload is emitted when the button is clicked?\nimport { Component, output } from \"@angular/core\";\n@Component({ selector: \"app-child\", standalone: true, template: \"<button (click)='save.emit(1)'>Save</button>\" })\nexport class ChildComponent { save = output<number>(); }",
+    "question": "What payload is emitted when the button is clicked?\n\n```\nimport { Component, output } from \"@angular/core\";\n@Component({ selector: \"app-child\", standalone: true, template: \"<button (click)='save.emit(1)'>Save</button>\" })\nexport class ChildComponent { save = output<number>(); }\n```",
     "options": [
       "undefined",
       "The DOM click event",
@@ -3113,7 +3114,7 @@ export const questions = [
   {
     "id": 172,
     "type": "practical",
-    "question": "If the parent binds [(value)]=\"name\" and the child calls this.value.set(\"Ada\"), what does name become?\nimport { Component, model } from \"@angular/core\";\nimport { FormsModule } from \"@angular/forms\";\n@Component({ selector: \"app-child\", standalone: true, imports: [FormsModule], template: \"<input [(ngModel)]='value'>\" })\nexport class ChildComponent { value = model(\"\"); }",
+    "question": "If the parent binds [(value)]=\"name\" and the child calls this.value.set(\"Ada\"), what does name become?\n\n```\nimport { Component, model } from \"@angular/core\";\nimport { FormsModule } from \"@angular/forms\";\n@Component({ selector: \"app-child\", standalone: true, imports: [FormsModule], template: \"<input [(ngModel)]='value'>\" })\nexport class ChildComponent { value = model(\"\"); }\n```",
     "options": [
       "An empty string",
       "Ada",
@@ -3132,7 +3133,7 @@ export const questions = [
   {
     "id": 173,
     "type": "practical",
-    "question": "What is logged in ngAfterViewInit?\nimport { AfterViewInit, Component, ElementRef, signal, ViewChild } from \"@angular/core\";\n@Component({ standalone: true, template: \"@if (show()) { <p #p>Hi</p> }\" })\nexport class DemoComponent implements AfterViewInit {\n  show = signal(true);\n  @ViewChild('p') p?: ElementRef<HTMLElement>;\n  ngAfterViewInit() { console.log(this.p?.nativeElement.textContent); }\n}",
+    "question": "What is logged in ngAfterViewInit?\n\n```\nimport { AfterViewInit, Component, ElementRef, signal, ViewChild } from \"@angular/core\";\n@Component({ standalone: true, template: \"@if (show()) { <p #p>Hi</p> }\" })\nexport class DemoComponent implements AfterViewInit {\n  show = signal(true);\n  @ViewChild('p') p?: ElementRef<HTMLElement>;\n  ngAfterViewInit() { console.log(this.p?.nativeElement.textContent); }\n}\n```",
     "options": [
       "undefined",
       "An empty string",
@@ -3151,7 +3152,7 @@ export const questions = [
   {
     "id": 174,
     "type": "practical",
-    "question": "What does the paragraph contain after the timer and a change detection pass?\nimport { ChangeDetectionStrategy, ChangeDetectorRef, Component } from \"@angular/core\";\n@Component({ standalone: true, changeDetection: ChangeDetectionStrategy.OnPush, template: \"<p>{{ value }}</p>\" })\nexport class DemoComponent {\n  value = \"A\";\n  constructor(cd: ChangeDetectorRef) { setTimeout(() => { this.value = \"B\"; cd.markForCheck(); }, 0); }\n}",
+    "question": "What does the paragraph contain after the timer and a change detection pass?\n\n```\nimport { ChangeDetectionStrategy, ChangeDetectorRef, Component } from \"@angular/core\";\n@Component({ standalone: true, changeDetection: ChangeDetectionStrategy.OnPush, template: \"<p>{{ value }}</p>\" })\nexport class DemoComponent {\n  value = \"A\";\n  constructor(cd: ChangeDetectorRef) { setTimeout(() => { this.value = \"B\"; cd.markForCheck(); }, 0); }\n}\n```",
     "options": [
       "<p>B</p>",
       "<p>A</p>",
@@ -3169,7 +3170,7 @@ export const questions = [
   {
     "id": 175,
     "type": "practical",
-    "question": "What renders without Zone.js?\nimport { bootstrapApplication, Component, provideExperimentalZonelessChangeDetection, signal } from \"@angular/core\";\n@Component({ standalone: true, template: \"<p>{{ count() }}</p>\" })\nexport class AppComponent { count = signal(0); constructor() { this.count.set(7); } }\nbootstrapApplication(AppComponent, { providers: [provideExperimentalZonelessChangeDetection()] });",
+    "question": "What renders without Zone.js?\n\n```\nimport { bootstrapApplication, Component, provideExperimentalZonelessChangeDetection, signal } from \"@angular/core\";\n@Component({ standalone: true, template: \"<p>{{ count() }}</p>\" })\nexport class AppComponent { count = signal(0); constructor() { this.count.set(7); } }\nbootstrapApplication(AppComponent, { providers: [provideExperimentalZonelessChangeDetection()] });\n```",
     "options": [
       "<p>0</p>",
       "No paragraph because zoneless mode ignores signals.",
@@ -3188,7 +3189,7 @@ export const questions = [
   {
     "id": 176,
     "type": "practical",
-    "question": "When is the GET request sent?\nimport { HttpClient } from \"@angular/common/http\";\nimport { Component } from \"@angular/core\";\n@Component({ standalone: true, template: \"\" })\nexport class DemoComponent {\n  constructor(private http: HttpClient) { this.http.get<unknown[]>(\"/api/users\").subscribe(users => console.log(users.length)); }\n}",
+    "question": "When is the GET request sent?\n\n```\nimport { HttpClient } from \"@angular/common/http\";\nimport { Component } from \"@angular/core\";\n@Component({ standalone: true, template: \"\" })\nexport class DemoComponent {\n  constructor(private http: HttpClient) { this.http.get<unknown[]>(\"/api/users\").subscribe(users => console.log(users.length)); }\n}\n```",
     "options": [
       "When DemoComponent is declared.",
       "When the application is compiled.",
@@ -3206,7 +3207,7 @@ export const questions = [
   {
     "id": 177,
     "type": "practical",
-    "question": "What does the next handler receive?\nimport { HttpInterceptorFn } from \"@angular/common/http\";\nexport const authInterceptor: HttpInterceptorFn = (req, next) => next(req.clone({ setHeaders: { Authorization: \"Bearer t\" } }));",
+    "question": "What does the next handler receive?\n\n```\nimport { HttpInterceptorFn } from \"@angular/common/http\";\nexport const authInterceptor: HttpInterceptorFn = (req, next) => next(req.clone({ setHeaders: { Authorization: \"Bearer t\" } }));\n```",
     "options": [
       "The original request with no Authorization header.",
       "A Promise instead of an Observable.",
@@ -3224,7 +3225,7 @@ export const questions = [
   {
     "id": 178,
     "type": "practical",
-    "question": "What happens when this guard returns false?\nimport { CanDeactivateFn } from \"@angular/router\";\nexport const canLeave: CanDeactivateFn<{ canLeave(): boolean }> = (component) => component.canLeave();",
+    "question": "What happens when this guard returns false?\n\n```\nimport { CanDeactivateFn } from \"@angular/router\";\nexport const canLeave: CanDeactivateFn<{ canLeave(): boolean }> = (component) => component.canLeave();\n```",
     "options": [
       "Navigation is canceled.",
       "Navigation proceeds to the previous route automatically.",
@@ -3242,7 +3243,7 @@ export const questions = [
   {
     "id": 179,
     "type": "practical",
-    "question": "When is ./admin.component fetched?\nexport const routes = [{ path: \"admin\", loadComponent: () => import(\"./admin.component\").then(m => m.AdminComponent) }];",
+    "question": "When is ./admin.component fetched?\n\n```\nexport const routes = [{ path: \"admin\", loadComponent: () => import(\"./admin.component\").then(m => m.AdminComponent) }];\n```",
     "options": [
       "At application startup for every application.",
       "During TypeScript compilation only.",
@@ -3261,7 +3262,7 @@ export const questions = [
   {
     "id": 180,
     "type": "practical",
-    "question": "Given title = \"Hi\", what renders for <p>{{ title | exclaim }}</p>?\nimport { Pipe, PipeTransform } from \"@angular/core\";\n@Pipe({ name: \"exclaim\", standalone: true })\nexport class ExclaimPipe implements PipeTransform { transform(value: string) { return value + \"!\"; } }",
+    "question": "Given title = \"Hi\", what renders for <p>{{ title | exclaim }}</p>?\n\n```\nimport { Pipe, PipeTransform } from \"@angular/core\";\n@Pipe({ name: \"exclaim\", standalone: true })\nexport class ExclaimPipe implements PipeTransform { transform(value: string) { return value + \"!\"; } }\n```",
     "options": [
       "<p>Hi</p>",
       "<p>Hi!</p>",
@@ -3279,7 +3280,7 @@ export const questions = [
   {
     "id": 181,
     "type": "practical",
-    "question": "If push() runs during a click with no array reassignment, does the pure pipe transform run again from change detection?\nimport { Component, Pipe, PipeTransform } from \"@angular/core\";\n@Pipe({ name: \"join\", standalone: true })\nexport class JoinPipe implements PipeTransform { transform(value: string[]) { console.log(\"run\"); return value.join(\",\"); } }\n@Component({ standalone: true, imports: [JoinPipe], template: \"{{ items | join }}\" })\nexport class DemoComponent { items = [\"A\"]; push() { this.items.push(\"B\"); } }",
+    "question": "If push() runs during a click with no array reassignment, does the pure pipe transform run again from change detection?\n\n```\nimport { Component, Pipe, PipeTransform } from \"@angular/core\";\n@Pipe({ name: \"join\", standalone: true })\nexport class JoinPipe implements PipeTransform { transform(value: string[]) { console.log(\"run\"); return value.join(\",\"); } }\n@Component({ standalone: true, imports: [JoinPipe], template: \"{{ items | join }}\" })\nexport class DemoComponent { items = [\"A\"]; push() { this.items.push(\"B\"); } }\n```",
     "options": [
       "Yes, because change detection always reruns pure pipes.",
       "Yes, because arrays are compared by content.",
@@ -3297,7 +3298,7 @@ export const questions = [
   {
     "id": 182,
     "type": "practical",
-    "question": "What inline style does the paragraph receive?\nimport { Directive } from \"@angular/core\";\n@Directive({ selector: \"[highlight]\", standalone: true, host: { \"[style.background]\": \"color\" } })\nexport class HighlightDirective { color = \"yellow\"; }\ntemplate: \"<p highlight>Hi</p>\"",
+    "question": "What inline style does the paragraph receive?\n\n```\nimport { Directive } from \"@angular/core\";\n@Directive({ selector: \"[highlight]\", standalone: true, host: { \"[style.background]\": \"color\" } })\nexport class HighlightDirective { color = \"yellow\"; }\ntemplate: \"<p highlight>Hi</p>\"\n```",
     "options": [
       "background: yellow",
       "background: color",
@@ -3316,7 +3317,7 @@ export const questions = [
   {
     "id": 183,
     "type": "practical",
-    "question": "What does the template render?\nimport { Directive, TemplateRef, ViewContainerRef } from \"@angular/core\";\n@Directive({ selector: \"[appIf]\", standalone: true })\nexport class AppIfDirective {\n  constructor(vc: ViewContainerRef, tpl: TemplateRef<unknown>) { vc.createEmbeddedView(tpl); }\n}\ntemplate: \"<p *appIf>Shown</p>\"",
+    "question": "What does the template render?\n\n```\nimport { Directive, TemplateRef, ViewContainerRef } from \"@angular/core\";\n@Directive({ selector: \"[appIf]\", standalone: true })\nexport class AppIfDirective {\n  constructor(vc: ViewContainerRef, tpl: TemplateRef<unknown>) { vc.createEmbeddedView(tpl); }\n}\ntemplate: \"<p *appIf>Shown</p>\"\n```",
     "options": [
       "Nothing because no condition is provided.",
       "A compile error because *appIf needs a value.",
@@ -3335,7 +3336,7 @@ export const questions = [
   {
     "id": 184,
     "type": "practical",
-    "question": "What renders after two clicks on the component host element?\nimport { Component, signal } from \"@angular/core\";\n@Component({ standalone: true, host: { \"(click)\": \"count.set(count() + 1)\" }, template: \"<p>{{ count() }}</p>\" })\nexport class DemoComponent { count = signal(0); }",
+    "question": "What renders after two clicks on the component host element?\n\n```\nimport { Component, signal } from \"@angular/core\";\n@Component({ standalone: true, host: { \"(click)\": \"count.set(count() + 1)\" }, template: \"<p>{{ count() }}</p>\" })\nexport class DemoComponent { count = signal(0); }\n```",
     "options": [
       "<p>0</p>",
       "A compile error because host cannot listen to click.",
@@ -3354,7 +3355,7 @@ export const questions = [
   {
     "id": 185,
     "type": "practical",
-    "question": "What is logged?\nimport { computed, signal } from \"@angular/core\";\nconst a = signal(1);\nconst b = signal(2);\nconst sum = computed(() => a() + b());\na.set(5);\nconsole.log(sum());",
+    "question": "What is logged?\n\n```\nimport { computed, signal } from \"@angular/core\";\nconst a = signal(1);\nconst b = signal(2);\nconst sum = computed(() => a() + b());\na.set(5);\nconsole.log(sum());\n```",
     "options": [
       "3",
       "6",
@@ -3372,7 +3373,7 @@ export const questions = [
   {
     "id": 186,
     "type": "practical",
-    "question": "Assuming effects have flushed initially, what is logged after update() and another flush?\nimport { Component, effect, signal } from \"@angular/core\";\n@Component({ standalone: true, template: \"\" })\nexport class DemoComponent {\n  a = signal(1);\n  b = signal(10);\n  constructor() { effect(() => console.log(this.a() + this.b())); }\n  update() { this.b.set(2); }\n}",
+    "question": "Assuming effects have flushed initially, what is logged after update() and another flush?\n\n```\nimport { Component, effect, signal } from \"@angular/core\";\n@Component({ standalone: true, template: \"\" })\nexport class DemoComponent {\n  a = signal(1);\n  b = signal(10);\n  constructor() { effect(() => console.log(this.a() + this.b())); }\n  update() { this.b.set(2); }\n}\n```",
     "options": [
       "11 then 3",
       "11 then 11",
@@ -3390,7 +3391,7 @@ export const questions = [
   {
     "id": 187,
     "type": "practical",
-    "question": "What is logged?\nimport { signal } from \"@angular/core\";\nconst items = signal([\"A\"]);\nitems.update(list => [...list, \"B\"]);\nconsole.log(items().length, items().join(\"\"));",
+    "question": "What is logged?\n\n```\nimport { signal } from \"@angular/core\";\nconst items = signal([\"A\"]);\nitems.update(list => [...list, \"B\"]);\nconsole.log(items().length, items().join(\"\"));\n```",
     "options": [
       "1 A",
       "A compile error because signals cannot hold arrays.",
@@ -3408,7 +3409,7 @@ export const questions = [
   {
     "id": 188,
     "type": "practical",
-    "question": "What is logged?\nimport { toSignal } from \"@angular/core/rxjs-interop\";\nimport { Subject } from \"rxjs\";\nconst subject = new Subject<number>();\nconst value = toSignal(subject, { initialValue: 0 });\nconsole.log(value()); subject.next(3); console.log(value());",
+    "question": "What is logged?\n\n```\nimport { toSignal } from \"@angular/core/rxjs-interop\";\nimport { Subject } from \"rxjs\";\nconst subject = new Subject<number>();\nconst value = toSignal(subject, { initialValue: 0 });\nconsole.log(value()); subject.next(3); console.log(value());\n```",
     "options": [
       "undefined then 3",
       "A compile error because toSignal needs an EffectRef.",
@@ -3427,7 +3428,7 @@ export const questions = [
   {
     "id": 189,
     "type": "practical",
-    "question": "What is logged?\nimport { of } from \"rxjs\";\nimport { switchMap } from \"rxjs/operators\";\nof(1, 2).pipe(switchMap(n => of(n * 10))).subscribe(v => console.log(v));",
+    "question": "What is logged?\n\n```\nimport { of } from \"rxjs\";\nimport { switchMap } from \"rxjs/operators\";\nof(1, 2).pipe(switchMap(n => of(n * 10))).subscribe(v => console.log(v));\n```",
     "options": [
       "10",
       "1 then 2",
@@ -3445,7 +3446,7 @@ export const questions = [
   {
     "id": 190,
     "type": "practical",
-    "question": "What is logged?\nimport { of } from \"rxjs\";\nimport { concatMap } from \"rxjs/operators\";\nof(1, 2).pipe(concatMap(n => of(n, n + 1))).subscribe(v => console.log(v));",
+    "question": "What is logged?\n\n```\nimport { of } from \"rxjs\";\nimport { concatMap } from \"rxjs/operators\";\nof(1, 2).pipe(concatMap(n => of(n, n + 1))).subscribe(v => console.log(v));\n```",
     "options": [
       "1, 2, 2, 3",
       "1, 2",
@@ -3463,7 +3464,7 @@ export const questions = [
   {
     "id": 191,
     "type": "practical",
-    "question": "What is logged?\nimport { of } from \"rxjs\";\nimport { shareReplay } from \"rxjs/operators\";\nconst src$ = of(1).pipe(shareReplay(1));\nsrc$.subscribe(v => console.log(\"A\", v));\nsrc$.subscribe(v => console.log(\"B\", v));",
+    "question": "What is logged?\n\n```\nimport { of } from \"rxjs\";\nimport { shareReplay } from \"rxjs/operators\";\nconst src$ = of(1).pipe(shareReplay(1));\nsrc$.subscribe(v => console.log(\"A\", v));\nsrc$.subscribe(v => console.log(\"B\", v));\n```",
     "options": [
       "A 1 only",
       "A 1 then B 1 then A 1",
@@ -3481,7 +3482,7 @@ export const questions = [
   {
     "id": 192,
     "type": "practical",
-    "question": "What is logged after five seconds?\nimport { interval } from \"rxjs\";\nconst sub = interval(1000).subscribe(v => console.log(v));\nsub.unsubscribe();",
+    "question": "What is logged after five seconds?\n\n```\nimport { interval } from \"rxjs\";\nconst sub = interval(1000).subscribe(v => console.log(v));\nsub.unsubscribe();\n```",
     "options": [
       "0, 1, 2, 3, 4",
       "No output",
@@ -3499,7 +3500,7 @@ export const questions = [
   {
     "id": 193,
     "type": "practical",
-    "question": "What is logged?\nimport { FormControl } from \"@angular/forms\";\nconst c = new FormControl(\"\");\nconsole.log(c.valid, c.invalid);",
+    "question": "What is logged?\n\n```\nimport { FormControl } from \"@angular/forms\";\nconst c = new FormControl(\"\");\nconsole.log(c.valid, c.invalid);\n```",
     "options": [
       "true false",
       "true true",
@@ -3517,7 +3518,7 @@ export const questions = [
   {
     "id": 194,
     "type": "practical",
-    "question": "What is logged?\nimport { FormControl } from \"@angular/forms\";\nconst c = new FormControl(\"A\");\nconsole.log(c.pristine);\nc.markAsDirty();\nconsole.log(c.dirty);",
+    "question": "What is logged?\n\n```\nimport { FormControl } from \"@angular/forms\";\nconst c = new FormControl(\"A\");\nconsole.log(c.pristine);\nc.markAsDirty();\nconsole.log(c.dirty);\n```",
     "options": [
       "true then true",
       "false then true",
@@ -3535,7 +3536,7 @@ export const questions = [
   {
     "id": 195,
     "type": "practical",
-    "question": "What is logged?\nimport { FormControl } from \"@angular/forms\";\nconst c = new FormControl(\"A\");\nc.markAsTouched();\nconsole.log(c.touched, c.untouched);",
+    "question": "What is logged?\n\n```\nimport { FormControl } from \"@angular/forms\";\nconst c = new FormControl(\"A\");\nc.markAsTouched();\nconsole.log(c.touched, c.untouched);\n```",
     "options": [
       "false true",
       "false false",
@@ -3553,7 +3554,7 @@ export const questions = [
   {
     "id": 196,
     "type": "practical",
-    "question": "What is logged?\nimport { FormControl } from \"@angular/forms\";\nconst c = new FormControl(\"A\", { nonNullable: true });\nc.reset(\"B\");\nconsole.log(c.value);",
+    "question": "What is logged?\n\n```\nimport { FormControl } from \"@angular/forms\";\nconst c = new FormControl(\"A\", { nonNullable: true });\nc.reset(\"B\");\nconsole.log(c.value);\n```",
     "options": [
       "null",
       "A",
@@ -3571,7 +3572,7 @@ export const questions = [
   {
     "id": 197,
     "type": "practical",
-    "question": "What is logged?\nimport { FormArray, FormControl } from \"@angular/forms\";\nconst fa = new FormArray([new FormControl(\"A\", { nonNullable: true })]);\nfa.push(new FormControl(\"B\", { nonNullable: true }));\nconsole.log(fa.length, fa.getRawValue().join(\"\"));",
+    "question": "What is logged?\n\n```\nimport { FormArray, FormControl } from \"@angular/forms\";\nconst fa = new FormArray([new FormControl(\"A\", { nonNullable: true })]);\nfa.push(new FormControl(\"B\", { nonNullable: true }));\nconsole.log(fa.length, fa.getRawValue().join(\"\"));\n```",
     "options": [
       "1 A",
       "2 AB",
@@ -3589,7 +3590,7 @@ export const questions = [
   {
     "id": 198,
     "type": "practical",
-    "question": "What is logged after clicking Go?\nimport { Component } from \"@angular/core\";\n@Component({ standalone: true, template: \"<input #box value='Hi'> <button (click)='log(box.value)'>Go</button>\" })\nexport class DemoComponent { log(value: string) { console.log(value); } }",
+    "question": "What is logged after clicking Go?\n\n```\nimport { Component } from \"@angular/core\";\n@Component({ standalone: true, template: \"<input #box value='Hi'> <button (click)='log(box.value)'>Go</button>\" })\nexport class DemoComponent { log(value: string) { console.log(value); } }\n```",
     "options": [
       "Hi",
       "undefined",
@@ -3608,7 +3609,7 @@ export const questions = [
   {
     "id": 199,
     "type": "practical",
-    "question": "What does the paragraph render?\nimport { NgClass } from \"@angular/common\";\nimport { Component } from \"@angular/core\";\n@Component({ standalone: true, imports: [NgClass], template: \"<p [ngClass]='{ active: isActive }'>Hi</p>\" })\nexport class DemoComponent { isActive = true; }",
+    "question": "What does the paragraph render?\n\n```\nimport { NgClass } from \"@angular/common\";\nimport { Component } from \"@angular/core\";\n@Component({ standalone: true, imports: [NgClass], template: \"<p [ngClass]='{ active: isActive }'>Hi</p>\" })\nexport class DemoComponent { isActive = true; }\n```",
     "options": [
       "<p>Hi</p>",
       "<p class=\"isActive\">Hi</p>",
@@ -3627,7 +3628,7 @@ export const questions = [
   {
     "id": 200,
     "type": "practical",
-    "question": "What is logged after detectChanges?\nimport { Component, signal } from \"@angular/core\";\nimport { TestBed } from \"@angular/core/testing\";\n@Component({ standalone: true, template: \"<p>{{ count() }}</p>\" })\nexport class DemoComponent { count = signal(1); }\nTestBed.configureTestingModule({ imports: [DemoComponent] });\nconst fixture = TestBed.createComponent(DemoComponent);\nfixture.componentInstance.count.set(2);\nfixture.detectChanges();\nconsole.log(fixture.nativeElement.textContent.trim());",
+    "question": "What is logged after detectChanges?\n\n```\nimport { Component, signal } from \"@angular/core\";\nimport { TestBed } from \"@angular/core/testing\";\n@Component({ standalone: true, template: \"<p>{{ count() }}</p>\" })\nexport class DemoComponent { count = signal(1); }\nTestBed.configureTestingModule({ imports: [DemoComponent] });\nconst fixture = TestBed.createComponent(DemoComponent);\nfixture.componentInstance.count.set(2);\nfixture.detectChanges();\nconsole.log(fixture.nativeElement.textContent.trim());\n```",
     "options": [
       "1",
       "An error because standalone components cannot be imported into TestBed.",
@@ -4346,15 +4347,15 @@ export const questions = [
   {
     "id": 240,
     "type": "theoretical",
-    "question": "What does @Injectable({ providedIn: \"root\" }) mean?",
+    "question": "Which providedIn values can @Injectable use besides \"root\", and what does each scope to?",
     "options": [
-      "A new instance is created in every injector.",
-      "The service can only be used by root components.",
-      "It is a tree-shakable application wide singleton in the root injector.",
-      "The service requires an NgModule provider array."
+      "\"platform\" is invalid; only \"root\" exists",
+      "\"platform\" scopes the service to the platform injector, and \"any\" to one instance per application",
+      "\"any\" creates a new instance for every injection",
+      "\"platform\" scopes the service to each lazy-loaded module"
     ],
-    "correctIndex": 2,
-    "explanation": "providedIn root makes the service available through the root injector as a singleton when used. The compiler can tree shake it if nothing injects it.",
+    "correctIndex": 1,
+    "explanation": "Besides \"root\" (the application environment injector), Angular supports \"platform\" for the platform-level injector shared across applications on the page, and \"any\" which creates one instance per application instance, useful for platform-scoped services that must not be duplicated. \"root\" services are also tree-shakable when unused.",
     "docUrl": "https://angular.dev/guide/di",
     "topics": [
       "dependency-injection",
@@ -4548,7 +4549,7 @@ export const questions = [
   {
     "id": 251,
     "type": "practical",
-    "question": "Given this reactive form setup:\nconst control = new FormControl(\"\", [Validators.required, Validators.minLength(3)]);\ncontrol.setValue(\"ab\");\nWhat is control.status and control.errors?.[\"minlength\"]?.requiredLength?",
+    "question": "Given this reactive form setup:\n\n```\nconst control = new FormControl(\"\", [Validators.required, Validators.minLength(3)]);\ncontrol.setValue(\"ab\");\n```\n\nWhat is control.status and control.errors?.[\"minlength\"]?.requiredLength?",
     "options": [
       "VALID and 3",
       "INVALID and 3",
@@ -4567,7 +4568,7 @@ export const questions = [
   {
     "id": 252,
     "type": "practical",
-    "question": "Given this validator and control:\nfunction noSpaces(control: AbstractControl) {\n  return String(control.value).includes(\" \") ? { spaces: true } : null;\n}\nconst c = new FormControl(\"two words\", [noSpaces]);\nWhat does c.errors contain?",
+    "question": "Given this validator and control:\n\n```\nfunction noSpaces(control: AbstractControl) {\n  return String(control.value).includes(\" \") ? { spaces: true } : null;\n}\nconst c = new FormControl(\"two words\", [noSpaces]);\n```\n\nWhat does c.errors contain?",
     "options": [
       "{ spaces: true }",
       "null",
@@ -4585,7 +4586,7 @@ export const questions = [
   {
     "id": 253,
     "type": "practical",
-    "question": "Given this route config and navigation:\nconst routes: Routes = [\n  { path: \"\", pathMatch: \"full\", component: HomeComponent },\n  { path: \"docs\", component: DocsComponent }\n];\nrouter.navigateByUrl(\"/docs\");\nWhich component is activated by RouterOutlet?",
+    "question": "Given this route config and navigation:\n\n```\nconst routes: Routes = [\n  { path: \"\", pathMatch: \"full\", component: HomeComponent },\n  { path: \"docs\", component: DocsComponent }\n];\nrouter.navigateByUrl(\"/docs\");\n```\n\nWhich component is activated by RouterOutlet?",
     "options": [
       "HomeComponent, because the empty path is listed first",
       "Neither, because an empty path blocks all later routes",
@@ -4603,7 +4604,7 @@ export const questions = [
   {
     "id": 254,
     "type": "practical",
-    "question": "Given this config:\nconst routes: Routes = [\n  { path: \"old\", redirectTo: \"new\", pathMatch: \"full\" },\n  { path: \"new\", component: NewComponent }\n];\nrouter.navigateByUrl(\"/old\");\nWhat URL and component result?",
+    "question": "Given this config:\n\n```\nconst routes: Routes = [\n  { path: \"old\", redirectTo: \"new\", pathMatch: \"full\" },\n  { path: \"new\", component: NewComponent }\n];\nrouter.navigateByUrl(\"/old\");\n```\n\nWhat URL and component result?",
     "options": [
       "/new remains and NewComponent activates",
       "/old stays and NewComponent activates",
@@ -4620,7 +4621,7 @@ export const questions = [
   {
     "id": 255,
     "type": "practical",
-    "question": "Given this guard and route:\nconst authGuard: CanActivateFn = () => inject(Router).parseUrl(\"/login\");\nconst routes: Routes = [{ path: \"admin\", component: AdminComponent, canActivate: [authGuard] }];\nrouter.navigateByUrl(\"/admin\");\nWhat happens?",
+    "question": "Given this guard and route:\n\n```\nconst authGuard: CanActivateFn = () => inject(Router).parseUrl(\"/login\");\nconst routes: Routes = [{ path: \"admin\", component: AdminComponent, canActivate: [authGuard] }];\nrouter.navigateByUrl(\"/admin\");\n```\n\nWhat happens?",
     "options": [
       "AdminComponent activates and URL stays /admin",
       "The guard throws because UrlTree is not allowed",
@@ -4638,7 +4639,7 @@ export const questions = [
   {
     "id": 256,
     "type": "practical",
-    "question": "Given this config:\nconst canLoadAdmin: CanMatchFn = () => false;\nconst routes: Routes = [\n  { path: \"admin\", component: AdminComponent, canMatch: [canLoadAdmin] },\n  { path: \"admin\", component: BackupComponent }\n];\nrouter.navigateByUrl(\"/admin\");\nWhich component is activated?",
+    "question": "Given this config:\n\n```\nconst canLoadAdmin: CanMatchFn = () => false;\nconst routes: Routes = [\n  { path: \"admin\", component: AdminComponent, canMatch: [canLoadAdmin] },\n  { path: \"admin\", component: BackupComponent }\n];\nrouter.navigateByUrl(\"/admin\");\n```\n\nWhich component is activated?",
     "options": [
       "BackupComponent",
       "AdminComponent",
@@ -4656,7 +4657,7 @@ export const questions = [
   {
     "id": 257,
     "type": "practical",
-    "question": "Given this route:\nconst routes: Routes = [\n  { path: \"settings\", loadComponent: () => import(\"./settings/settings.component\").then(m => m.SettingsComponent) }\n];\nWhen is the SettingsComponent chunk requested?",
+    "question": "Given this route:\n\n```\nconst routes: Routes = [\n  { path: \"settings\", loadComponent: () => import(\"./settings/settings.component\").then(m => m.SettingsComponent) }\n];\n```\n\nWhen is the SettingsComponent chunk requested?",
     "options": [
       "During application bootstrap",
       "On every HTTP response",
@@ -4675,7 +4676,7 @@ export const questions = [
   {
     "id": 258,
     "type": "practical",
-    "question": "Given this route:\nconst routes: Routes = [\n  { path: \"admin\", loadChildren: () => import(\"./admin/admin.routes\").then(m => m.ADMIN_ROUTES) }\n];\nWhat must ADMIN_ROUTES contain?",
+    "question": "Given this route:\n\n```\nconst routes: Routes = [\n  { path: \"admin\", loadChildren: () => import(\"./admin/admin.routes\").then(m => m.ADMIN_ROUTES) }\n];\n```\n\nWhat must ADMIN_ROUTES contain?",
     "options": [
       "A single standalone component class",
       "An array of Route objects for the admin feature",
@@ -4693,7 +4694,7 @@ export const questions = [
   {
     "id": 259,
     "type": "practical",
-    "question": "Given this interceptor and setup:\nconst logInterceptor: HttpInterceptorFn = (req, next) => {\n  console.log(\"before\");\n  return next(req).pipe(tap(() => console.log(\"after\")));\n};\nbootstrapApplication(AppComponent, { providers: [provideHttpClient(withInterceptors([logInterceptor]))] });\nWhat is the log order for a successful GET?",
+    "question": "Given this interceptor and setup:\n\n```\nconst logInterceptor: HttpInterceptorFn = (req, next) => {\n  console.log(\"before\");\n  return next(req).pipe(tap(() => console.log(\"after\")));\n};\nbootstrapApplication(AppComponent, { providers: [provideHttpClient(withInterceptors([logInterceptor]))] });\n```\n\nWhat is the log order for a successful GET?",
     "options": [
       "after, then before",
       "Only after",
@@ -4712,7 +4713,7 @@ export const questions = [
   {
     "id": 260,
     "type": "practical",
-    "question": "Given this interceptor:\nconst authInterceptor: HttpInterceptorFn = (req, next) => {\n  const copy = req.clone({ setHeaders: { Authorization: \"Bearer token\" } });\n  return next(copy);\n};\nWhat does the server receive?",
+    "question": "Given this interceptor:\n\n```\nconst authInterceptor: HttpInterceptorFn = (req, next) => {\n  const copy = req.clone({ setHeaders: { Authorization: \"Bearer token\" } });\n  return next(copy);\n};\n```\n\nWhat does the server receive?",
     "options": [
       "The original URL with an Authorization header",
       "A new URL containing the token",
@@ -4730,7 +4731,7 @@ export const questions = [
   {
     "id": 261,
     "type": "practical",
-    "question": "Given this code:\nhttp.get<{ name: string }>(\"/api/user\").subscribe(user => console.log(user.name));\nWhat does HttpClient assume and emit by default?",
+    "question": "Given this code:\n\n```\nhttp.get<{ name: string }>(\"/api/user\").subscribe(user => console.log(user.name));\n```\n\nWhat does HttpClient assume and emit by default?",
     "options": [
       "It emits the raw XMLHttpRequest and JSON is never parsed.",
       "It emits an HttpResponse only when observe is omitted.",
@@ -4748,7 +4749,7 @@ export const questions = [
   {
     "id": 262,
     "type": "practical",
-    "question": "Given this code:\nlet params = new HttpParams().set(\"page\", \"1\");\nparams = params.set(\"page\", \"2\");\nhttp.get(\"/api/items\", { params }).subscribe();\nWhich query string is sent?",
+    "question": "Given this code:\n\n```\nlet params = new HttpParams().set(\"page\", \"1\");\nparams = params.set(\"page\", \"2\");\nhttp.get(\"/api/items\", { params }).subscribe();\n```\n\nWhich query string is sent?",
     "options": [
       "?page=1&page=2",
       "?page=2",
@@ -4765,7 +4766,7 @@ export const questions = [
   {
     "id": 263,
     "type": "practical",
-    "question": "A CLI generated main.ts contains:\nimport { bootstrapApplication } from \"@angular/platform-browser\";\n\nbootstrapApplication(AppComponent)\n  .catch(err => console.error(err));\nWhat does this code do?",
+    "question": "A CLI generated main.ts contains:\n\n```\nimport { bootstrapApplication } from \"@angular/platform-browser\";\n\nbootstrapApplication(AppComponent)\n  .catch(err => console.error(err));\n```\n\nWhat does this code do?",
     "options": [
       "Declares AppComponent in AppModule",
       "Compiles templates at runtime in JIT mode",
@@ -4783,7 +4784,7 @@ export const questions = [
   {
     "id": 264,
     "type": "practical",
-    "question": "Given this TestBed setup for a standalone component:\nawait TestBed.configureTestingModule({\n  imports: [CounterComponent]\n}).compileComponents();\nconst fixture = TestBed.createComponent(CounterComponent);\nWhy is CounterComponent in imports?",
+    "question": "Given this TestBed setup for a standalone component:\n\n```\nawait TestBed.configureTestingModule({\n  imports: [CounterComponent]\n}).compileComponents();\nconst fixture = TestBed.createComponent(CounterComponent);\n```\n\nWhy is CounterComponent in imports?",
     "options": [
       "Because standalone components declare dependencies through imports",
       "Because every tested component must be declared in TestBed",
@@ -4801,7 +4802,7 @@ export const questions = [
   {
     "id": 265,
     "type": "practical",
-    "question": "Given this spec code:\nservice.load().subscribe(value => results.push(value));\nconst req = httpMock.expectOne(\"/api/items\");\nreq.flush([1, 2]);\nWhat is in results after flush?",
+    "question": "Given this spec code:\n\n```\nservice.load().subscribe(value => results.push(value));\nconst req = httpMock.expectOne(\"/api/items\");\nreq.flush([1, 2]);\n```\n\nWhat is in results after flush?",
     "options": [
       "[] because subscribe runs after flush only",
       "An HttpErrorResponse",
@@ -4819,7 +4820,7 @@ export const questions = [
   {
     "id": 266,
     "type": "practical",
-    "question": "Given this state helper:\nconst count = signal(0);\nconst doubled = computed(() => count() * 2);\ncount.set(3);\nWhat does doubled() return?",
+    "question": "Given this state helper:\n\n```\nconst count = signal(0);\nconst doubled = computed(() => count() * 2);\ncount.set(3);\nWhat does doubled() return?\n```",
     "options": [
       "0",
       "6",
@@ -4838,7 +4839,7 @@ export const questions = [
   {
     "id": 267,
     "type": "practical",
-    "question": "Given this component state code:\nconst todos = signal([{ id: 1, done: false }]);\ntodos.update(items => items.map(item => item.id === 1 ? { ...item, done: true } : item));\nWhat is todos()[0].done?",
+    "question": "Given this component state code:\n\n```\nconst todos = signal([{ id: 1, done: false }]);\ntodos.update(items => items.map(item => item.id === 1 ? { ...item, done: true } : item));\nWhat is todos()[0].done?\n```",
     "options": [
       "false, because signals are immutable",
       "undefined",
@@ -4856,7 +4857,7 @@ export const questions = [
   {
     "id": 268,
     "type": "practical",
-    "question": "Given this NgRx reducer:\nconst initial = { count: 0 };\nconst reducer = createReducer(\n  initial,\n  on(increment, state => ({ count: state.count + 1 }))\n);\nWhat does reducer({ count: 5 }, increment()) return?",
+    "question": "Given this NgRx reducer:\n\n```\nconst initial = { count: 0 };\nconst reducer = createReducer(\n  initial,\n  on(increment, state => ({ count: state.count + 1 }))\n);\nWhat does reducer({ count: 5 }, increment()) return?\n```",
     "options": [
       "{ count: 6 }",
       "{ count: 5 }",
@@ -4874,7 +4875,7 @@ export const questions = [
   {
     "id": 269,
     "type": "practical",
-    "question": "Given this selector:\nexport const selectTotal = createSelector(\n  selectItems,\n  items => items.reduce((sum, item) => sum + item.price, 0)\n);\nWhen does the projection rerun?",
+    "question": "Given this selector:\n\n```\nexport const selectTotal = createSelector(\n  selectItems,\n  items => items.reduce((sum, item) => sum + item.price, 0)\n);\n```\n\nWhen does the projection rerun?",
     "options": [
       "On every Angular change detection cycle",
       "Only when the store is created",
@@ -4892,7 +4893,7 @@ export const questions = [
   {
     "id": 270,
     "type": "practical",
-    "question": "Given this animation and binding:\nconst fade = trigger(\"fade\", [\n  transition(\":enter\", [style({ opacity: 0 }), animate(300, style({ opacity: 1 }))])\n]);\n@Component({ animations: [fade], template: \"<div [@fade]></div>\" })\nclass CardComponent {}\nWhen does the animation run?",
+    "question": "Given this animation and binding:\n\n```\nconst fade = trigger(\"fade\", [\n  transition(\":enter\", [style({ opacity: 0 }), animate(300, style({ opacity: 1 }))])\n]);\n@Component({ animations: [fade], template: \"<div [@fade]></div>\" })\nclass CardComponent {}\n```\n\nWhen does the animation run?",
     "options": [
       "When the component class is constructed",
       "When the div enters the view",
@@ -4910,7 +4911,7 @@ export const questions = [
   {
     "id": 271,
     "type": "practical",
-    "question": "Given this template binding:\n<div [@slide]=\"state\"></div>\n<button (click)=\"state = state === 1 ? 2 : 1\">Toggle</button>\nWhat is required for this binding to work?",
+    "question": "Given this template binding:\n\n```\n<div [@slide]=\"state\"></div>\n<button (click)=\"state = state === 1 ? 2 : 1\">Toggle</button>\n```\n\nWhat is required for this binding to work?",
     "options": [
       "Only BrowserAnimationsModule imported anywhere",
       "A CSS class named slide",
@@ -4928,7 +4929,7 @@ export const questions = [
   {
     "id": 272,
     "type": "practical",
-    "question": "Given this component code:\n@Component({\n  template: \"@if (browser) { <span>client</span> } @else { <span>server</span> }\"\n})\nexport class DemoComponent {\n  readonly browser = isPlatformBrowser(inject(PLATFORM_ID));\n}\nWhat does the server render?",
+    "question": "Given this component code:\n\n```\n@Component({\n  template: \"@if (browser) { <span>client</span> } @else { <span>server</span> }\"\n})\nexport class DemoComponent {\n  readonly browser = isPlatformBrowser(inject(PLATFORM_ID));\n}\n```\n\nWhat does the server render?",
     "options": [
       "server",
       "client",
@@ -4947,7 +4948,7 @@ export const questions = [
   {
     "id": 273,
     "type": "practical",
-    "question": "Given this callback in a component:\nconstructor() {\n  afterNextRender(() => console.log(\"rendered\"));\n}\nWhat happens during server-side rendering?",
+    "question": "Given this callback in a component:\n\n```\nconstructor() {\n  afterNextRender(() => console.log(\"rendered\"));\n}\n```\n\nWhat happens during server-side rendering?",
     "options": [
       "The callback runs once on the server only",
       "The callback runs twice on the server",
@@ -4965,7 +4966,7 @@ export const questions = [
   {
     "id": 274,
     "type": "practical",
-    "question": "Given this component template:\n@Component({\n  template: \"@for (name of names; track name) { <p>{{ name }}</p> }\"\n})\nclass NamesComponent { names = [\"Ada\", \"Lin\"]; }\nWhat is rendered?",
+    "question": "Given this component template:\n\n```\n@Component({\n  template: \"@for (name of names; track name) { <p>{{ name }}</p> }\"\n})\nclass NamesComponent { names = [\"Ada\", \"Lin\"]; }\n```\n\nWhat is rendered?",
     "options": [
       "One empty p element",
       "<p>Ada</p><p>Lin</p>",
@@ -4983,7 +4984,7 @@ export const questions = [
   {
     "id": 275,
     "type": "practical",
-    "question": "Given this template:\n@if (score >= 90) {\n  <span>A</span>\n} @else if (score >= 80) {\n  <span>B</span>\n} @else {\n  <span>C</span>\n}\nWhat renders when score is 85?",
+    "question": "Given this template:\n\n```\n@if (score >= 90) {\n  <span>A</span>\n} @else if (score >= 80) {\n  <span>B</span>\n} @else {\n  <span>C</span>\n}\n```\n\nWhat renders when score is 85?",
     "options": [
       "A",
       "C",
@@ -5001,7 +5002,7 @@ export const questions = [
   {
     "id": 276,
     "type": "practical",
-    "question": "Given this component:\n@Component({\n  selector: \"app-demo\",\n  template: \"{{ count() }}\"\n})\nexport class DemoComponent { readonly count = signal(2); }\nWhich Angular DevTools view can inspect the component input, signal value, and source?",
+    "question": "Given this component:\n\n```\n@Component({\n  selector: \"app-demo\",\n  template: \"{{ count() }}\"\n})\nexport class DemoComponent { readonly count = signal(2); }\n```\n\nWhich Angular DevTools view can inspect the component input, signal value, and source?",
     "options": [
       "The component inspector in the Elements panel",
       "The Network panel",
@@ -5020,7 +5021,7 @@ export const questions = [
   {
     "id": 277,
     "type": "practical",
-    "question": "In the browser console with Angular DevTools installed:\nconst el = document.querySelector(\"app-demo\");\nconst instance = ng.getComponent(el);\nWhat does instance represent?",
+    "question": "In the browser console with Angular DevTools installed:\n\n```\nconst el = document.querySelector(\"app-demo\");\nconst instance = ng.getComponent(el);\n```\n\nWhat does instance represent?",
     "options": [
       "The HTML element only",
       "The compiled CSS stylesheet",
@@ -5038,7 +5039,7 @@ export const questions = [
   {
     "id": 278,
     "type": "practical",
-    "question": "Given this bootstrap call:\nbootstrapApplication(AppComponent, {\n  providers: [provideRouter(routes)]\n});\nWhat is required for AppComponent by default in Angular 19 and later?",
+    "question": "Given this bootstrap call:\n\n```\nbootstrapApplication(AppComponent, {\n  providers: [provideRouter(routes)]\n});\n```\n\nWhat is required for AppComponent by default in Angular 19 and later?",
     "options": [
       "It must be declared in AppModule",
       "It must be standalone",
@@ -5056,7 +5057,7 @@ export const questions = [
   {
     "id": 279,
     "type": "practical",
-    "question": "Given this code:\nconst count = signal(1);\ncount.update(value => value + 2);\nconsole.log(count());\nWhat is logged?",
+    "question": "Given this code:\n\n```\nconst count = signal(1);\ncount.update(value => value + 2);\nconsole.log(count());\n```\n\nWhat is logged?",
     "options": [
       "1",
       "2",
@@ -5073,7 +5074,7 @@ export const questions = [
   {
     "id": 280,
     "type": "practical",
-    "question": "Given this code:\nconst price = signal(10);\nconst total = computed(() => price() * 2);\nprice.set(12);\nconsole.log(total());\nWhat is logged?",
+    "question": "Given this code:\n\n```\nconst price = signal(10);\nconst total = computed(() => price() * 2);\nprice.set(12);\nconsole.log(total());\n```\n\nWhat is logged?",
     "options": [
       "24",
       "20",
@@ -5091,7 +5092,7 @@ export const questions = [
   {
     "id": 281,
     "type": "practical",
-    "question": "Given this effect:\nconst user = signal(\"Ada\");\nconst debug = signal(true);\neffect(() => {\n  console.log(user(), untracked(() => debug()));\n});\nWhich signal changes schedule the effect again?",
+    "question": "Given this effect:\n\n```\nconst user = signal(\"Ada\");\nconst debug = signal(true);\neffect(() => {\n  console.log(user(), untracked(() => debug()));\n});\n```\n\nWhich signal changes schedule the effect again?",
     "options": [
       "Only debug",
       "Both user and debug",
@@ -5109,7 +5110,7 @@ export const questions = [
   {
     "id": 282,
     "type": "practical",
-    "question": "Given this stream:\nof(1, 2)\n  .pipe(switchMap(value => of(value * 10)))\n  .subscribe(console.log);\nWhat is logged?",
+    "question": "Given this stream:\n\n```\nof(1, 2)\n  .pipe(switchMap(value => of(value * 10)))\n  .subscribe(console.log);\n```\n\nWhat is logged?",
     "options": [
       "10 only",
       "10 then 20",
@@ -5127,7 +5128,7 @@ export const questions = [
   {
     "id": 283,
     "type": "practical",
-    "question": "Given this code:\nconst subject = new BehaviorSubject(1);\nsubject.next(2);\nsubject.subscribe(value => console.log(value));\nWhat is logged at subscription time?",
+    "question": "Given this code:\n\n```\nconst subject = new BehaviorSubject(1);\nsubject.next(2);\nsubject.subscribe(value => console.log(value));\n```\n\nWhat is logged at subscription time?",
     "options": [
       "Nothing",
       "1",
@@ -5145,7 +5146,7 @@ export const questions = [
   {
     "id": 284,
     "type": "practical",
-    "question": "Given this form model:\nconst form = new FormGroup({\n  name: new FormControl(\"Ada\")\n});\nconsole.log(form.get(\"name\")?.value);\nWhat is logged?",
+    "question": "Given this form model:\n\n```\nconst form = new FormGroup({\n  name: new FormControl(\"Ada\")\n});\nconsole.log(form.get(\"name\")?.value);\n```\n\nWhat is logged?",
     "options": [
       "Ada",
       "undefined",
@@ -5163,7 +5164,7 @@ export const questions = [
   {
     "id": 285,
     "type": "practical",
-    "question": "Given this template inside a form:\n<input name=\"email\" [(ngModel)]=\"email\" required>\nWhat happens when name is removed?",
+    "question": "Given this template inside a form:\n\n```\n<input name=\"email\" [(ngModel)]=\"email\" required>\n```\n\nWhat happens when name is removed?",
     "options": [
       "Binding still works because ngModel is standalone",
       "Angular creates a FormGroup automatically",
@@ -5181,7 +5182,7 @@ export const questions = [
   {
     "id": 286,
     "type": "practical",
-    "question": "Given this pure pipe usage:\n@Pipe({ name: \"first\" })\nclass FirstPipe implements PipeTransform {\n  transform(values: string[]) { return values[0]; }\n}\nTemplate: \"{{ items | first }}\"\nAfter items.push(\"new\"), what happens?",
+    "question": "Given this pure pipe usage:\n\n```\n@Pipe({ name: \"first\" })\nclass FirstPipe implements PipeTransform {\n  transform(values: string[]) { return values[0]; }\n}\nTemplate: \"{{ items | first }}\"\nAfter items.push(\"new\"), what happens?\n```",
     "options": [
       "The text updates immediately because arrays are mutable",
       "The text stays unchanged until items is assigned a new array reference",
@@ -5199,7 +5200,7 @@ export const questions = [
   {
     "id": 287,
     "type": "practical",
-    "question": "Given this directive:\n@Directive({\n  selector: \"[appHighlight]\",\n  host: { \"[class.highlight]\": \"true\" }\n})\nexport class HighlightDirective {}\nWhat happens to elements with appHighlight?",
+    "question": "Given this directive:\n\n```\n@Directive({\n  selector: \"[appHighlight]\",\n  host: { \"[class.highlight]\": \"true\" }\n})\nexport class HighlightDirective {}\n```\n\nWhat happens to elements with appHighlight?",
     "options": [
       "They get a click listener",
       "They are removed from the DOM",
@@ -5218,7 +5219,7 @@ export const questions = [
   {
     "id": 288,
     "type": "practical",
-    "question": "Given this template:\n<ul>\n  <li *ngFor=\"let item of items; index as i\">{{ i }}: {{ item }}</li>\n</ul>\nIf items is [\"a\", \"b\"], what is rendered?",
+    "question": "Given this template:\n\n```\n<ul>\n  <li *ngFor=\"let item of items; index as i\">{{ i }}: {{ item }}</li>\n</ul>\n```\n\nIf items is [\"a\", \"b\"], what is rendered?",
     "options": [
       "<li>0: a</li><li>1: b</li>",
       "<li>a</li><li>b</li>",
@@ -5237,7 +5238,7 @@ export const questions = [
   {
     "id": 289,
     "type": "practical",
-    "question": "Given this binding:\n<div [ngClass]=\"{ active: isActive, disabled: isDisabled }\"></div>\nIf isActive is true and isDisabled is false, which classes are applied?",
+    "question": "Given this binding:\n\n```\n<div [ngClass]=\"{ active: isActive, disabled: isDisabled }\"></div>\n```\n\nIf isActive is true and isDisabled is false, which classes are applied?",
     "options": [
       "disabled only",
       "active and disabled",
@@ -5255,7 +5256,7 @@ export const questions = [
   {
     "id": 290,
     "type": "practical",
-    "question": "Given this component code:\n@Component({\n  template: \"{{ name }}\"\n})\nclass DemoComponent {\n  name: string | null = null;\n}\nWhat text is rendered?",
+    "question": "Given this component code:\n\n```\n@Component({\n  template: \"{{ name }}\"\n})\nclass DemoComponent {\n  name: string | null = null;\n}\n```\n\nWhat text is rendered?",
     "options": [
       "null",
       "empty text",
@@ -5273,7 +5274,7 @@ export const questions = [
   {
     "id": 291,
     "type": "practical",
-    "question": "Given this template:\n@Component({ template: '<button (click)=\"save($event)\">Save</button>' })\nclass DemoComponent {\n  save(event: Event) { console.log(event.type); }\n}\nWhat is logged after a click?",
+    "question": "Given this template:\n\n```\n@Component({ template: '<button (click)=\"save($event)\">Save</button>' })\nclass DemoComponent {\n  save(event: Event) { console.log(event.type); }\n}\n```\n\nWhat is logged after a click?",
     "options": [
       "undefined",
       "Save",
@@ -5292,7 +5293,7 @@ export const questions = [
   {
     "id": 292,
     "type": "practical",
-    "question": "Given this template:\n<app-profile></app-profile>\n@Component({\n  selector: \"app-profile\",\n  template: \"{{ user }}\"\n})\nclass ProfileComponent {\n  @Input({ required: true }) user = \"\";\n}\nWhat happens during template compilation?",
+    "question": "Given this template:\n\n```\n<app-profile></app-profile>\n@Component({\n  selector: \"app-profile\",\n  template: \"{{ user }}\"\n})\nclass ProfileComponent {\n  @Input({ required: true }) user = \"\";\n}\n```\n\nWhat happens during template compilation?",
     "options": [
       "Angular reports that required input user is missing",
       "Angular renders empty text because user has a default",
@@ -5311,7 +5312,7 @@ export const questions = [
   {
     "id": 293,
     "type": "practical",
-    "question": "Given this component:\nclass DemoComponent implements OnInit, OnDestroy {\n  ngOnInit() { console.log(\"init\"); }\n  ngOnDestroy() { console.log(\"destroy\"); }\n}\nWhich logs occur when the component is created and later removed?",
+    "question": "Given this component:\n\n```\nclass DemoComponent implements OnInit, OnDestroy {\n  ngOnInit() { console.log(\"init\"); }\n  ngOnDestroy() { console.log(\"destroy\"); }\n}\n```\n\nWhich logs occur when the component is created and later removed?",
     "options": [
       "destroy only",
       "init on every change detection and destroy once",
@@ -5329,7 +5330,7 @@ export const questions = [
   {
     "id": 294,
     "type": "practical",
-    "question": "Given this service:\n@Injectable({ providedIn: \"root\" })\nexport class CacheService {\n  hits = 0;\n}\nTwo standalone components inject CacheService. What do they receive?",
+    "question": "Given this service:\n\n```\n@Injectable({ providedIn: \"root\" })\nexport class CacheService {\n  hits = 0;\n}\n```\n\nTwo standalone components inject CacheService. What do they receive?",
     "options": [
       "Two unrelated instances",
       "The same root injector instance",
@@ -5347,7 +5348,7 @@ export const questions = [
   {
     "id": 295,
     "type": "practical",
-    "question": "Given this NgModule:\n@NgModule({\n  imports: [CommonModule],\n  exports: [CommonModule, CardComponent],\n  declarations: [CardComponent]\n})\nexport class SharedModule {}\nWhat can a module importing SharedModule use?",
+    "question": "Given this NgModule:\n\n```\n@NgModule({\n  imports: [CommonModule],\n  exports: [CommonModule, CardComponent],\n  declarations: [CardComponent]\n})\nexport class SharedModule {}\n```\n\nWhat can a module importing SharedModule use?",
     "options": [
       "Only CardComponent, not CommonModule directives",
       "Nothing until it also imports CommonModule",
@@ -5365,7 +5366,7 @@ export const questions = [
   {
     "id": 296,
     "type": "practical",
-    "question": "Given this component:\n@Component({ template: \"<p #message>Hi</p>\" })\nclass DemoComponent {\n  message = viewChild.required<ElementRef>(\"message\");\n}\nWhen can message() first be read safely?",
+    "question": "Given this component:\n\n```\n@Component({ template: \"<p #message>Hi</p>\" })\nclass DemoComponent {\n  message = viewChild.required<ElementRef>(\"message\");\n}\nWhen can message() first be read safely?\n```",
     "options": [
       "After the view has been initialized",
       "In the constructor",
@@ -5383,7 +5384,7 @@ export const questions = [
   {
     "id": 297,
     "type": "practical",
-    "question": "Given this directive:\n@Directive({\n  selector: \"[appActive]\",\n  host: { \"[class.active]\": \"isActive\" }\n})\nclass ActiveDirective { isActive = true; }\nWhat class is applied to the host?",
+    "question": "Given this directive:\n\n```\n@Directive({\n  selector: \"[appActive]\",\n  host: { \"[class.active]\": \"isActive\" }\n})\nclass ActiveDirective { isActive = true; }\n```\n\nWhat class is applied to the host?",
     "options": [
       "No class because host bindings need signals",
       "active only after click",
@@ -5401,7 +5402,7 @@ export const questions = [
   {
     "id": 298,
     "type": "practical",
-    "question": "Given this input and template:\nclass ToggleComponent {\n  @Input({ transform: booleanAttribute }) enabled = false;\n}\n@Component({ template: \"<app-toggle enabled></app-toggle>\" })\nclass HostComponent {}\nWhat is the value of enabled in ToggleComponent?",
+    "question": "Given this input and template:\n\n```\nclass ToggleComponent {\n  @Input({ transform: booleanAttribute }) enabled = false;\n}\n@Component({ template: \"<app-toggle enabled></app-toggle>\" })\nclass HostComponent {}\n```\n\nWhat is the value of enabled in ToggleComponent?",
     "options": [
       "false",
       "true",
@@ -5420,7 +5421,7 @@ export const questions = [
   {
     "id": 299,
     "type": "practical",
-    "question": "Given this bootstrap provider:\nbootstrapApplication(AppComponent, {\n  providers: [provideZoneChangeDetection({ eventCoalescing: true })]\n});\nWhat does eventCoalescing change?",
+    "question": "Given this bootstrap provider:\n\n```\nbootstrapApplication(AppComponent, {\n  providers: [provideZoneChangeDetection({ eventCoalescing: true })]\n});\n```\n\nWhat does eventCoalescing change?",
     "options": [
       "It disables all change detection.",
       "It forces one change detection per DOM event.",
@@ -5438,7 +5439,7 @@ export const questions = [
   {
     "id": 300,
     "type": "practical",
-    "question": "Given this child component:\n@Component({ template: '<button (click)=\"save.emit(1)\">Save</button>' })\nclass ChildComponent { @Output() save = new EventEmitter<number>(); }\nParent template: <app-child (save)=\"total += $event\"></app-child>\nIf total starts at 0 and the button is clicked, what is total?",
+    "question": "Given this child component:\n\n```\n@Component({ template: '<button (click)=\"save.emit(1)\">Save</button>' })\nclass ChildComponent { @Output() save = new EventEmitter<number>(); }\nParent template: <app-child (save)=\"total += $event\"></app-child>\n```\n\nIf total starts at 0 and the button is clicked, what is total?",
     "options": [
       "1",
       "0",
@@ -5452,6 +5453,3654 @@ export const questions = [
       "inputs-outputs",
       "components",
       "data-binding"
+    ]
+  },
+  {
+    "id": 301,
+    "type": "theoretical",
+    "question": "What does ViewEncapsulation.ShadowDom do for a component's styles?",
+    "options": [
+      "It disables all component styles until they are added to index.html",
+      "It copies the component styles into a shared global stylesheet",
+      "It scopes styles inside the component's shadow DOM tree, so they do not leak out to other components",
+      "It makes the component's styles apply to every element in the document"
+    ],
+    "correctIndex": 2,
+    "explanation": "ShadowDom encapsulation attaches styles to the component's shadow boundary. Unlike the emulated default, matching selectors outside that shadow tree are not affected, and global styles do not simply flow in.",
+    "docUrl": "https://angular.dev/guide/components",
+    "topics": [
+      "components",
+      "decorators"
+    ]
+  },
+  {
+    "id": 302,
+    "type": "theoretical",
+    "question": "What is a template reference variable such as #box in a template?",
+    "options": [
+      "A component property automatically created from the element's text",
+      "A named handle to an element or directive instance usable elsewhere in the same template",
+      "A CSS class that Angular applies to the element",
+      "A route parameter available to every child component"
+    ],
+    "correctIndex": 1,
+    "explanation": "A template reference variable is declared with #name and can be passed to event handlers or property bindings in that template. Its value is the element itself unless a directive exports a different value with exportAs.",
+    "docUrl": "https://angular.dev/guide/templates",
+    "topics": [
+      "templates",
+      "data-binding"
+    ]
+  },
+  {
+    "id": 303,
+    "type": "theoretical",
+    "question": "When should attribute binding such as [attr.aria-label] be used instead of property binding?",
+    "options": [
+      "Whenever a value comes from a component property",
+      "When setting an HTML attribute that has no corresponding DOM property, or when the attribute value must be a string",
+      "Only inside forms managed by NgModel",
+      "Only for attributes on the component host element"
+    ],
+    "correctIndex": 1,
+    "explanation": "Property binding sets a DOM property; attribute binding sets the literal HTML attribute. Attributes without a matching property, or aria/data attributes that must be rendered as strings, need [attr.name].",
+    "docUrl": "https://angular.dev/guide/templates",
+    "topics": [
+      "templates",
+      "data-binding"
+    ]
+  },
+  {
+    "id": 304,
+    "type": "theoretical",
+    "question": "What does the unit suffix in a style binding such as [style.width.px] do?",
+    "options": [
+      "It converts the value from pixels to a percentage",
+      "It repeats the style for each pixel of width",
+      "It binds the width property instead of the CSS style",
+      "It appends the unit px to a numeric value before applying it to the style"
+    ],
+    "correctIndex": 3,
+    "explanation": "The .unit suffix in [style.prop.unit] makes Angular append that unit when the bound value is numeric. Without it, a number has no unit and the browser may ignore the declaration.",
+    "docUrl": "https://angular.dev/tutorials/learn-angular/3-data-binding",
+    "topics": [
+      "data-binding",
+      "templates"
+    ]
+  },
+  {
+    "id": 305,
+    "type": "theoretical",
+    "question": "What does the two-way binding [(value)] desugar to?",
+    "options": [
+      "A property binding [value] plus an event binding for the matching (valueChange) output",
+      "An ngModel directive plus a form control named value",
+      "A structural directive that shows or hides the element",
+      "Two property bindings, one for reading and one for writing"
+    ],
+    "correctIndex": 0,
+    "explanation": "Banana-in-a-box syntax combines [value] property binding with (valueChange) event binding. Custom two-way bindings therefore require an input and a corresponding output named <input>Change.",
+    "docUrl": "https://angular.dev/tutorials/learn-angular/3-data-binding",
+    "topics": [
+      "data-binding",
+      "inputs-outputs"
+    ]
+  },
+  {
+    "id": 306,
+    "type": "theoretical",
+    "question": "For ngTemplateOutlet, what does the optional context object provide?",
+    "options": [
+      "The route parameters for the outlet's component",
+      "A new dependency-injection scope for the template",
+      "Values exposed to the template through let- variables declared in the ng-template",
+      "The DOM element the template is inserted before"
+    ],
+    "correctIndex": 2,
+    "explanation": "ngTemplateOutlet instantiates the referenced template and passes a context object. The template declares a let- variable for each context entry it wants to receive.",
+    "docUrl": "https://angular.dev/guide/structural-directives",
+    "topics": [
+      "structural-directives",
+      "templates"
+    ]
+  },
+  {
+    "id": 307,
+    "type": "theoretical",
+    "question": "What happens to the content of an ng-template that is never instantiated?",
+    "options": [
+      "It is rendered as a visible comment in the page",
+      "Angular throws an error because the template is unused",
+      "It is parsed but not rendered into the DOM",
+      "It replaces the element that declares the template"
+    ],
+    "correctIndex": 2,
+    "explanation": "ng-template defines a reusable template fragment only. Nothing appears in the DOM until a structural directive or ngTemplateOutlet creates an embedded view from it.",
+    "docUrl": "https://angular.dev/guide/structural-directives",
+    "topics": [
+      "structural-directives",
+      "templates"
+    ]
+  },
+  {
+    "id": 308,
+    "type": "theoretical",
+    "question": "In microsyntax such as *ngFor with let i = index, what does that declaration bind?",
+    "options": [
+      "A component field named i that persists between renders",
+      "A pipe named index applied to items",
+      "A local template variable i bound to the index context value of the embedded view",
+      "A route index used by the router"
+    ],
+    "correctIndex": 2,
+    "explanation": "Structural-directive microsyntax expands let-x = y into a local variable bound to the y entry of the embedded view context. Other context values such as first, last, even and odd can be bound the same way.",
+    "docUrl": "https://angular.dev/guide/structural-directives",
+    "topics": [
+      "structural-directives",
+      "directives"
+    ]
+  },
+  {
+    "id": 309,
+    "type": "theoretical",
+    "question": "What must a custom structural directive class inject to create embedded views from its template?",
+    "options": [
+      "HttpClient and Router so it can fetch the view",
+      "ChangeDetectorRef and NgZone only",
+      "TemplateRef for the host template and ViewContainerRef for the insertion point",
+      "ElementRef and Renderer2 only"
+    ],
+    "correctIndex": 2,
+    "explanation": "A structural directive receives the template via TemplateRef and the container via ViewContainerRef. It then calls createEmbeddedView on the container to render copies of the template.",
+    "docUrl": "https://angular.dev/guide/structural-directives",
+    "topics": [
+      "structural-directives",
+      "directives"
+    ]
+  },
+  {
+    "id": 310,
+    "type": "theoretical",
+    "question": "What does the legacy trackBy function in *ngFor do, as a track expression does in @for?",
+    "options": [
+      "It sorts the items before rendering them",
+      "It gives Angular a stable identity for each item so existing DOM and view state can be reused",
+      "It limits how many items are rendered at once",
+      "It removes duplicate items from the collection"
+    ],
+    "correctIndex": 1,
+    "explanation": "trackBy (and @for's track) identifies items across updates by a key rather than by position. Reordering then moves existing views instead of recreating them, preserving focus and internal state.",
+    "docUrl": "https://angular.dev/guide/structural-directives",
+    "topics": [
+      "structural-directives",
+      "control-flow"
+    ]
+  },
+  {
+    "id": 311,
+    "type": "theoretical",
+    "question": "What does [ngStyle] accept and apply to its host element?",
+    "options": [
+      "A comma-separated list of class names",
+      "A URL to an external stylesheet",
+      "An object (or null) mapping CSS properties to values, updating styles as the object changes",
+      "Only the single style property named color"
+    ],
+    "correctIndex": 2,
+    "explanation": "NgStyle applies each key/value pair as an inline style and updates the element when the bound object changes. Keys may include a unit suffix such as width.px, and null clears previously set styles.",
+    "docUrl": "https://angular.dev/guide/attribute-directives",
+    "topics": [
+      "attribute-directives",
+      "data-binding"
+    ]
+  },
+  {
+    "id": 312,
+    "type": "theoretical",
+    "question": "What are colon-separated arguments in a pipe expression such as value | slice:1:3?",
+    "options": [
+      "Additional arguments passed to the pipe's transform method after the input value",
+      "Named options matched against the pipe name",
+      "Route parameters consumed by the pipe",
+      "CSS pseudo-classes applied to the output"
+    ],
+    "correctIndex": 0,
+    "explanation": "Arguments after the pipe name are separated by colons and forwarded, in order, after the piped value to transform(value, ...args). They are template expressions, so they can reference component state.",
+    "docUrl": "https://angular.dev/guide/pipes",
+    "topics": [
+      "pipes",
+      "templates"
+    ]
+  },
+  {
+    "id": 313,
+    "type": "theoretical",
+    "question": "When is an impure pipe (pure: false) useful despite running on every change-detection pass?",
+    "options": [
+      "To make a pipe run only once at startup",
+      "To prevent Angular from checking the component",
+      "To override the pipe's name in templates",
+      "For time- or stream-based values that must refresh even though their input reference never changes"
+    ],
+    "correctIndex": 3,
+    "explanation": "A pure pipe reruns only when its input reference changes, which suits immutable data. An impure pipe is re-evaluated every change-detection cycle, useful for values like the current time or async pipe results, at a performance cost.",
+    "docUrl": "https://angular.dev/guide/pipes",
+    "topics": [
+      "pipes",
+      "change-detection"
+    ]
+  },
+  {
+    "id": 314,
+    "type": "theoretical",
+    "question": "What does the digitsInfo argument of number pipes such as currency look like, for example '1.2-2'?",
+    "options": [
+      "A date pattern for formatting timestamps",
+      "Minimum integer digits . minimum fraction digits - maximum fraction digits",
+      "The number of HTTP retries for a request",
+      "A range of values the pipe accepts"
+    ],
+    "correctIndex": 1,
+    "explanation": "digitsInfo has the form minIntegerDigits.minFractionDigits-maxFractionDigits. For example '1.2-2' shows at least one integer digit and exactly two fraction digits after rounding.",
+    "docUrl": "https://angular.dev/guide/pipes",
+    "topics": [
+      "pipes",
+      "templates"
+    ]
+  },
+  {
+    "id": 315,
+    "type": "theoretical",
+    "question": "What does the titlecase pipe do to a string such as 'the quick brown'?",
+    "options": [
+      "Uppercases every letter in the string",
+      "Capitalizes the first letter of each word and lowercases the remaining letters",
+      "Capitalizes only the very first word",
+      "Reverses the order of the words"
+    ],
+    "correctIndex": 1,
+    "explanation": "TitleCasePipe title-cases each word using the locale word boundaries. It lowercases the rest of each word, unlike a capitalize-first-letter transform.",
+    "docUrl": "https://angular.dev/guide/pipes",
+    "topics": [
+      "pipes"
+    ]
+  },
+  {
+    "id": 316,
+    "type": "theoretical",
+    "question": "What is the difference between providedIn: 'root' and providedIn: 'any' for a lazily loaded service?",
+    "options": [
+      "'any' creates a new instance on every injection",
+      "'root' is scoped to a single component",
+      "'any' registers the service in whichever injector loads it first, while 'root' always uses the root injector",
+      "'any' disables dependency injection for the service"
+    ],
+    "correctIndex": 2,
+    "explanation": "providedIn: 'any' behaves like 'root' but is registered in the first injector that loads the service, including a lazy feature injector. That can create a separate instance per lazy context instead of one application-wide singleton.",
+    "docUrl": "https://angular.dev/guide/di",
+    "topics": [
+      "dependency-injection",
+      "services",
+      "lazy-loading"
+    ]
+  },
+  {
+    "id": 317,
+    "type": "theoretical",
+    "question": "Where can the inject() function be called outside a constructor?",
+    "options": [
+      "Only inside class methods after construction",
+      "Only inside constructors, never anywhere else",
+      "In a field initializer or within a function running in an injection context, such as a route guard",
+      "Only in templates"
+    ],
+    "correctIndex": 2,
+    "explanation": "inject() resolves dependencies when called in an injection context: a constructor, field initializer, or framework callback such as a guard, interceptor or effect. Calling it later, outside that context, throws.",
+    "docUrl": "https://angular.dev/guide/di",
+    "topics": [
+      "dependency-injection",
+      "services"
+    ]
+  },
+  {
+    "id": 318,
+    "type": "theoretical",
+    "question": "When is an InjectionToken useful for providing a dependency?",
+    "options": [
+      "To replace routes in the router configuration",
+      "To mark a service as providedIn root",
+      "To declare a component input",
+      "When the dependency has no class to use as its token, such as a configuration value or an interface"
+    ],
+    "correctIndex": 3,
+    "explanation": "An InjectionToken<T> is a runtime token for values that lack a class constructor, such as plain objects or interface-typed configuration. Providers register values under the token and consumers inject the token.",
+    "docUrl": "https://angular.dev/guide/di",
+    "topics": [
+      "dependency-injection",
+      "services"
+    ]
+  },
+  {
+    "id": 319,
+    "type": "theoretical",
+    "question": "What does the optional: true option in inject(Token, { optional: true }) do when no provider exists?",
+    "options": [
+      "It returns null instead of throwing an error",
+      "It creates a new instance automatically",
+      "It makes the dependency a singleton",
+      "It marks the provider as lazy-loaded"
+    ],
+    "correctIndex": 0,
+    "explanation": "With optional: true, inject returns null if no provider is found rather than throwing a NullInjectorError. This mirrors the legacy @Optional() decorator for dependencies that may not be registered.",
+    "docUrl": "https://angular.dev/guide/di",
+    "topics": [
+      "dependency-injection",
+      "decorators"
+    ]
+  },
+  {
+    "id": 320,
+    "type": "theoretical",
+    "question": "What does a provider such as { provide: Logger, useFactory: () => createLogger() } register?",
+    "options": [
+      "A class that Angular instantiates with no arguments",
+      "An existing instance reused from another token",
+      "A factory function whose return value supplies the Logger dependency",
+      "A lazy-loaded module containing Logger"
+    ],
+    "correctIndex": 2,
+    "explanation": "useFactory registers a function; Angular calls it (in an injection context, so it can inject other tokens) and uses the returned value as the dependency. Use useClass for a class to instantiate and useValue for an existing value.",
+    "docUrl": "https://angular.dev/guide/di",
+    "topics": [
+      "dependency-injection",
+      "services"
+    ]
+  },
+  {
+    "id": 321,
+    "type": "theoretical",
+    "question": "What does { provide: NewToken, useExisting: OldToken } do in a providers array?",
+    "options": [
+      "It registers NewToken as an alias that resolves to the same instance as OldToken",
+      "It copies OldToken's value when the app starts",
+      "It replaces OldToken everywhere in the app",
+      "It lazy-loads OldToken on first use"
+    ],
+    "correctIndex": 0,
+    "explanation": "useExisting makes one token an alias for another provider. Both tokens resolve to the identical instance, which is handy when a library expects a token your app already provides.",
+    "docUrl": "https://angular.dev/guide/di",
+    "topics": [
+      "dependency-injection",
+      "services"
+    ]
+  },
+  {
+    "id": 322,
+    "type": "theoretical",
+    "question": "What does multi: true on providers for the same token accomplish?",
+    "options": [
+      "It creates separate child injectors per provider",
+      "It restricts the token to lazy-loaded routes",
+      "It collects all registered values into one array injected as a single dependency",
+      "It makes the last registration override the earlier ones"
+    ],
+    "correctIndex": 2,
+    "explanation": "With multi: true, several providers for one token combine into an array. Interceptors are commonly registered this way, so many interceptors can coexist under HTTP_INTERCEPTORS.",
+    "docUrl": "https://angular.dev/guide/di",
+    "topics": [
+      "dependency-injection",
+      "interceptors"
+    ]
+  },
+  {
+    "id": 323,
+    "type": "theoretical",
+    "question": "If a component lists a service in its own providers array instead of providedIn: 'root', what changes?",
+    "options": [
+      "That component and its descendants get their own instance, shadowing the root one",
+      "The service becomes unavailable to child components",
+      "Angular creates a new instance on every render",
+      "The service is registered globally for the whole app"
+    ],
+    "correctIndex": 0,
+    "explanation": "Providers on a component create an instance in that component's injector scope. Descendants share it, but siblings each receiving the component-scoped provider get separate instances rather than the root singleton.",
+    "docUrl": "https://angular.dev/guide/di",
+    "topics": [
+      "dependency-injection",
+      "components"
+    ]
+  },
+  {
+    "id": 324,
+    "type": "theoretical",
+    "question": "What is @ContentChild used to query?",
+    "options": [
+      "Elements inside the component's own template only",
+      "Projected content from the parent that matches the query, available earlier in the lifecycle than view content",
+      "Route components managed by the router",
+      "DOM nodes created by structural directives"
+    ],
+    "correctIndex": 1,
+    "explanation": "@ContentChild (and the contentChild signal query) finds nodes projected between the component's tags by its parent. Because that content comes from the parent, it is available by ngAfterContentInit, before the view is fully initialized.",
+    "docUrl": "https://angular.dev/guide/components/viewchild",
+    "topics": [
+      "viewchild",
+      "content-projection"
+    ]
+  },
+  {
+    "id": 325,
+    "type": "theoretical",
+    "question": "What does ngAfterContentInit run after, and what is it used for?",
+    "options": [
+      "The view's children finish rendering; used for DOM reads",
+      "Angular initializes projected content; hooks there can read @ContentChild results",
+      "The component is being destroyed; used for cleanup",
+      "It runs before the constructor"
+    ],
+    "correctIndex": 1,
+    "explanation": "Projected (content) children are initialized before ngAfterContentInit, so it is the first safe point to read @ContentChild queries reliably.",
+    "docUrl": "https://angular.dev/guide/lifecycle-hooks",
+    "topics": [
+      "lifecycle-hooks",
+      "content-projection"
+    ]
+  },
+  {
+    "id": 326,
+    "type": "theoretical",
+    "question": "When should ngDoCheck be implemented instead of relying on ngOnChanges?",
+    "options": [
+      "For every input on every component",
+      "Only to replace ngOnInit",
+      "When detecting changes in a mutable collection or other state Angular cannot see by reference",
+      "When the component uses signals exclusively"
+    ],
+    "correctIndex": 2,
+    "explanation": "ngOnChanges fires only when input references change. ngDoCheck runs on every change-detection cycle and, combined with an IterableDiffer, lets a component detect in-place mutations such as array pushes.",
+    "docUrl": "https://angular.dev/guide/lifecycle-hooks",
+    "topics": [
+      "lifecycle-hooks",
+      "inputs-outputs"
+    ]
+  },
+  {
+    "id": 327,
+    "type": "theoretical",
+    "question": "What does the SimpleChanges object passed to ngOnChanges contain for each changed input?",
+    "options": [
+      "Only the new value and the input's DOM element",
+      "A list of route parameters that changed",
+      "The component's full template HTML",
+      "Previous and current values, plus a firstChange flag for the initial binding"
+    ],
+    "correctIndex": 3,
+    "explanation": "ngOnChanges receives a SimpleChange per changed input with previousValue, currentValue and firstChange === true on the first assignment. It does not fire again until an input reference changes.",
+    "docUrl": "https://angular.dev/guide/lifecycle-hooks",
+    "topics": [
+      "lifecycle-hooks",
+      "inputs-outputs"
+    ]
+  },
+  {
+    "id": 328,
+    "type": "theoretical",
+    "question": "Why is writing to bound state in ngAfterViewChecked risky?",
+    "options": [
+      "Angular forbids all side effects in lifecycle hooks",
+      "It prevents ngOnInit from ever running",
+      "It can schedule another check and trigger ExpressionChangedAfterItHasBeenChecked errors or loops",
+      "It deletes the component's template"
+    ],
+    "correctIndex": 2,
+    "explanation": "Mutating bindings during a check can make the rendered value differ from what the just-finished check saw. Angular detects this in dev mode and throws ExpressionChangedAfterItHasBeenCheckedError.",
+    "docUrl": "https://angular.dev/guide/lifecycle-hooks",
+    "topics": [
+      "lifecycle-hooks",
+      "change-detection"
+    ]
+  },
+  {
+    "id": 329,
+    "type": "theoretical",
+    "question": "What does DestroyRef.onDestroy(callback) guarantee compared with implementing ngOnDestroy?",
+    "options": [
+      "It runs before the component constructor",
+      "It runs on every change-detection pass",
+      "The callback runs when the associated injector or component is destroyed, without implementing an interface",
+      "It replaces the need to unsubscribe from streams"
+    ],
+    "correctIndex": 2,
+    "explanation": "Registering with DestroyRef is the functional, composition-friendly equivalent of teardown logic. takeUntilDestroyed builds on it, and callbacks run when the injection context is destroyed.",
+    "docUrl": "https://angular.dev/guide/lifecycle-hooks",
+    "topics": [
+      "lifecycle-hooks",
+      "dependency-injection"
+    ]
+  },
+  {
+    "id": 330,
+    "type": "theoretical",
+    "question": "What must a function used as an input transform (for example booleanAttribute) satisfy?",
+    "options": [
+      "It returns an Observable of the input value",
+      "It must be a method on the component class",
+      "It accepts the bound string value and returns the transformed input type before assignment",
+      "It runs after ngOnInit on every check"
+    ],
+    "correctIndex": 2,
+    "explanation": "Input transforms are pure functions applied to the incoming value before it is stored on the input. booleanAttribute converts a bare attribute (empty string) to true and the literal string 'false' to false, imitating HTML boolean attributes.",
+    "docUrl": "https://angular.dev/guide/decorators",
+    "topics": [
+      "decorators",
+      "inputs-outputs"
+    ]
+  },
+  {
+    "id": 331,
+    "type": "theoretical",
+    "question": "What extra output does a model() signal declare automatically?",
+    "options": [
+      "An automatically generated form control",
+      "A new route for the component",
+      "A ChangeDetectorRef for the host element",
+      "A <name>Change output emitted whenever the model value is set from inside the component"
+    ],
+    "correctIndex": 3,
+    "explanation": "model() creates a writable signal input plus a companion output named after the input plus Change (for value, valueChange). That pairing is what makes [(value)] two-way binding work with signals.",
+    "docUrl": "https://angular.dev/guide/signals",
+    "topics": [
+      "signals",
+      "inputs-outputs"
+    ]
+  },
+  {
+    "id": 332,
+    "type": "theoretical",
+    "question": "What does the correct lifecycle order for a component with bound inputs begin with?",
+    "options": [
+      "Constructor, then ngOnChanges, then ngOnInit, then ngDoCheck",
+      "ngOnInit, then constructor, then ngOnChanges",
+      "ngAfterViewInit, then ngOnInit, then ngOnChanges",
+      "ngOnDestroy, then ngDoCheck, then ngOnInit"
+    ],
+    "correctIndex": 0,
+    "explanation": "Angular constructs the instance, applies the first input bindings (firing ngOnChanges), calls ngOnInit, then runs ngDoCheck on every pass before content and view hooks.",
+    "docUrl": "https://angular.dev/guide/lifecycle-hooks",
+    "topics": [
+      "lifecycle-hooks",
+      "inputs-outputs"
+    ]
+  },
+  {
+    "id": 333,
+    "type": "theoretical",
+    "question": "For an OnPush component, why does mutating an @Input object's property without changing its reference fail to update the view?",
+    "options": [
+      "Angular deep-freezes all input objects",
+      "OnPush components never re-render",
+      "The child must call ngOnChanges manually",
+      "OnPush compares input references; the same reference is treated as unchanged"
+    ],
+    "correctIndex": 3,
+    "explanation": "OnPush assumes immutable inputs: if the reference is identical, Angular skips checking that subtree. Producing a new object reference (or marking for check) is required for the update to render.",
+    "docUrl": "https://angular.dev/guide/change-detection",
+    "topics": [
+      "change-detection",
+      "inputs-outputs"
+    ]
+  },
+  {
+    "id": 334,
+    "type": "theoretical",
+    "question": "What does ChangeDetectorRef.detach() do?",
+    "options": [
+      "It detaches the component from the DOM permanently",
+      "It unsubscribes all Observables in the component",
+      "It switches the component to Default strategy",
+      "It removes the component subtree from automatic change detection until reattach() is called"
+    ],
+    "correctIndex": 3,
+    "explanation": "detach() excludes the subtree from change-detection traversals, while detectChanges() can still run it manually and synchronously. reattach() resumes automatic checking of the subtree.",
+    "docUrl": "https://angular.dev/guide/change-detection",
+    "topics": [
+      "change-detection",
+      "components"
+    ]
+  },
+  {
+    "id": 335,
+    "type": "theoretical",
+    "question": "In a zoned app, what does NgZone's onStable event notify about?",
+    "options": [
+      "Signals no longer changing anywhere in the app",
+      "The router finishing a navigation",
+      "HTTP requests returning status 200",
+      "The Angular zone becoming stable: no pending microtasks, timers or pending tasks remain"
+    ],
+    "correctIndex": 3,
+    "explanation": "onStable emits when the zone's task counters drain and Angular is idle. Tests and libraries use it to know asynchronous work inside the zone has finished.",
+    "docUrl": "https://angular.dev/guide/zone",
+    "topics": [
+      "zone-js",
+      "change-detection"
+    ]
+  },
+  {
+    "id": 336,
+    "type": "theoretical",
+    "question": "What does a custom equality function passed to signal(initial, { equal }) control?",
+    "options": [
+      "How the signal is serialized to JSON",
+      "Whether the signal can be read in templates",
+      "The initial value used on the server",
+      "Whether setting a value counts as a change and notifies consumers"
+    ],
+    "correctIndex": 3,
+    "explanation": "By default signals compare with Object.is. A custom equal function can suppress notifications when a new value is considered equivalent, preventing downstream computed and effect reruns.",
+    "docUrl": "https://angular.dev/guide/signals",
+    "topics": [
+      "signals",
+      "computed-signals"
+    ]
+  },
+  {
+    "id": 337,
+    "type": "theoretical",
+    "question": "What does linkedSignal add over a plain writable signal?",
+    "options": [
+      "A writable signal whose value resets from a source expression whenever that source changes",
+      "A signal that can only be read in effects",
+      "Automatic synchronization with the URL",
+      "A signal backed by localStorage"
+    ],
+    "correctIndex": 0,
+    "explanation": "linkedSignal(source, computation) stays writable locally but recomputes from the source whenever the source value changes — useful for editable state derived from an input. Plain signals never resync on their own.",
+    "docUrl": "https://angular.dev/guide/signals",
+    "topics": [
+      "signals",
+      "inputs-outputs"
+    ]
+  },
+  {
+    "id": 338,
+    "type": "theoretical",
+    "question": "What does toObservable(signalRef) return, and when does it emit?",
+    "options": [
+      "A Promise resolving to the signal's initial value",
+      "An Observable emitting only when subscribed manually",
+      "An Observable that emits only once when the signal completes",
+      "An Observable that emits the signal's value whenever the signal changes"
+    ],
+    "correctIndex": 3,
+    "explanation": "toObservable bridges writable/readable signals into RxJS streams inside an injection context. It emits the current value on subscription and again on each change, and completes when the context is destroyed.",
+    "docUrl": "https://angular.dev/guide/signals",
+    "topics": [
+      "signals",
+      "observables"
+    ]
+  },
+  {
+    "id": 339,
+    "type": "theoretical",
+    "question": "How does afterRenderEffect differ from effect()?",
+    "options": [
+      "It runs its callback after the current component has rendered to the DOM",
+      "It runs before constructors during bootstrap",
+      "It replaces change detection entirely",
+      "It runs on the server during SSR"
+    ],
+    "correctIndex": 0,
+    "explanation": "afterRenderEffect schedules work to run after rendering, making it safe for DOM reads and writes that depend on the finished view. Plain effect() runs outside rendering and is not guaranteed to see updated DOM.",
+    "docUrl": "https://angular.dev/guide/effects",
+    "topics": [
+      "effects",
+      "signals",
+      "lifecycle-hooks"
+    ]
+  },
+  {
+    "id": 340,
+    "type": "theoretical",
+    "question": "What does an RxJS defer operator do differently from of(...) for its producer?",
+    "options": [
+      "It delays all emissions by one tick",
+      "It invokes the Observable factory fresh for every subscription",
+      "It shares one subscription among all observers",
+      "It completes without emitting any value"
+    ],
+    "correctIndex": 1,
+    "explanation": "defer calls its factory per subscriber, so each subscription gets independent creation logic — handy when the producer depends on state at subscription time rather than at creation time.",
+    "docUrl": "https://angular.dev/guide/rx-library",
+    "topics": [
+      "rxjs",
+      "observables"
+    ]
+  },
+  {
+    "id": 341,
+    "type": "theoretical",
+    "question": "In shareReplay({ bufferSize: 1, refCount: true }), what does refCount: true change?",
+    "options": [
+      "It limits the replay to one second of values",
+      "It guarantees exactly one subscriber at a time",
+      "When the subscriber count drops to zero, the source unsubscribes and the replay buffer resets",
+      "It disables replay for late subscribers"
+    ],
+    "correctIndex": 2,
+    "explanation": "With refCount, the shared source connects on the first subscriber and disconnects when the last one leaves, clearing buffered values. Without it, the source stays subscribed forever after the first subscriber arrives.",
+    "docUrl": "https://angular.dev/guide/rx-library",
+    "topics": [
+      "rxjs",
+      "observables"
+    ]
+  },
+  {
+    "id": 342,
+    "type": "theoretical",
+    "question": "What does an AsyncSubject emit to its subscribers?",
+    "options": [
+      "Every value immediately, like a Subject",
+      "Only the last value before completion, and only once it completes",
+      "The initial value plus all subsequent values",
+      "Nothing until it errors, then the error"
+    ],
+    "correctIndex": 1,
+    "explanation": "AsyncSubject buffers just the latest value and emits it solely when complete() is called. Subscribers to an already-completed AsyncSubject still receive that final value.",
+    "docUrl": "https://angular.dev/guide/rx-library",
+    "topics": [
+      "subjects",
+      "rxjs",
+      "observables"
+    ]
+  },
+  {
+    "id": 343,
+    "type": "theoretical",
+    "question": "What does exhaustMap do with new source values while an inner Observable is active?",
+    "options": [
+      "It ignores them until the current inner Observable completes",
+      "It cancels the current inner Observable",
+      "It queues them and runs them in order",
+      "It merges them concurrently"
+    ],
+    "correctIndex": 0,
+    "explanation": "exhaustMap drops source emissions while busy, unlike switchMap (cancel current) or concatMap (queue). It suits actions such as login clicks where repeats during an ongoing request should be ignored.",
+    "docUrl": "https://angular.dev/guide/rx-library",
+    "topics": [
+      "rxjs",
+      "observables"
+    ]
+  },
+  {
+    "id": 344,
+    "type": "theoretical",
+    "question": "What does the QueryList returned by @ViewChildren expose beyond the matched items?",
+    "options": [
+      "The parent component instance for each child",
+      "Route data for every matched element",
+      "The injector that created each child",
+      "A changes Observable that emits whenever the set of matching views changes"
+    ],
+    "correctIndex": 3,
+    "explanation": "QueryList is an iterable of matched view instances/directives with a changes stream. Subscribing to changes notifies you when children are added or removed dynamically, not just at query time.",
+    "docUrl": "https://angular.dev/guide/components/viewchild",
+    "topics": [
+      "viewchild",
+      "components"
+    ]
+  },
+  {
+    "id": 345,
+    "type": "theoretical",
+    "question": "How does @HostListener('window:resize') differ from a plain 'resize' host listener?",
+    "options": [
+      "It fires during server-side rendering only",
+      "It automatically triggers change detection twice",
+      "It listens on the window object instead of the host element",
+      "It removes the listener after the first resize"
+    ],
+    "correctIndex": 2,
+    "explanation": "HostListener targets can be prefixed with window: or document: to listen outside the host element. Plain names listen on the element the directive is applied to.",
+    "docUrl": "https://angular.dev/guide/components/host-elements",
+    "topics": [
+      "host-binding",
+      "directives"
+    ]
+  },
+  {
+    "id": 346,
+    "type": "theoretical",
+    "question": "What does track $index in @for cause when items are removed from the middle of a list?",
+    "options": [
+      "Angular throws a duplicate-key error",
+      "The removed view's local state moves to the next item",
+      "Views are matched by position, so surviving views are reused with shifted item values",
+      "Angular recreates every view on each pass"
+    ],
+    "correctIndex": 2,
+    "explanation": "Tracking by $index keys views to their position, not identity. Removing an element in the middle reuses views by index, so per-view local state stays with the slot rather than with the item.",
+    "docUrl": "https://angular.dev/guide/templates/control-flow",
+    "topics": [
+      "control-flow",
+      "templates"
+    ]
+  },
+  {
+    "id": 347,
+    "type": "theoretical",
+    "question": "What is a key benefit of the default emulated encapsulation over global CSS for component styles?",
+    "options": [
+      "Component styles are scoped by generated attributes, so they apply only within that component's view",
+      "Styles are stored in shadow DOM and completely isolated from document styles",
+      "Styles are compiled into TypeScript classes",
+      "Styles are inlined into the template HTML"
+    ],
+    "correctIndex": 0,
+    "explanation": "Emulated encapsulation rewrites selectors with unique attributes and puts styles in the document head. It prevents most unintended leaking while keeping normal CSS inheritance and tooling behaviour.",
+    "docUrl": "https://angular.dev/guide/components",
+    "topics": [
+      "components",
+      "templates"
+    ]
+  },
+  {
+    "id": 348,
+    "type": "theoretical",
+    "question": "What does a component-level styles array do differently from styleUrl/styles in @Component?",
+    "options": [
+      "Styles in the array are global to the whole app",
+      "Style arrays cannot use preprocessor files",
+      "Nothing functional — all three attach CSS to that component; the choice is organizational",
+      "Styles in the array apply only on the server"
+    ],
+    "correctIndex": 2,
+    "explanation": "styles, styleUrl and styleUrls all define the scoped styles for one component. styleUrl is the modern shorthand for a single external stylesheet; the array form suits inline blocks.",
+    "docUrl": "https://angular.dev/guide/components",
+    "topics": [
+      "components",
+      "decorators"
+    ]
+  },
+  {
+    "id": 349,
+    "type": "theoretical",
+    "question": "What does inject(DestroyRef) inside a service let the service do?",
+    "options": [
+      "Register cleanup that runs when the service's injector scope is destroyed",
+      "Subscribe to route changes automatically",
+      "Provide the service in the root injector",
+      "Cache HTTP responses until destroy"
+    ],
+    "correctIndex": 0,
+    "explanation": "DestroyRef is available in any injection context, including services. Services use onDestroy callbacks to unsubscribe or release resources when their injector is torn down.",
+    "docUrl": "https://angular.dev/guide/lifecycle-hooks",
+    "topics": [
+      "lifecycle-hooks",
+      "dependency-injection",
+      "services"
+    ]
+  },
+  {
+    "id": 350,
+    "type": "theoretical",
+    "question": "Why can reading an untracked plain property inside effect() miss updates?",
+    "options": [
+      "Because effects track only signal reads; plain properties create no reactive dependency",
+      "Effects run only once per component",
+      "Angular forbids plain properties in effects",
+      "Effects only track properties set with update()"
+    ],
+    "correctIndex": 0,
+    "explanation": "Reactivity comes from reading signals (or calling signal inputs). Plain fields do not notify effects or computed values, so an effect reading them will not rerun when they change.",
+    "docUrl": "https://angular.dev/guide/effects",
+    "topics": [
+      "effects",
+      "signals"
+    ]
+  },
+  {
+    "id": 351,
+    "type": "practical",
+    "question": "Given this reactive form:\n\n```\nconst form = new FormGroup({ name: new FormControl('Ada'), age: new FormControl(36) });\nform.patchValue({ age: 37 });\n```\n\nWhat is form.value?",
+    "options": [
+      "{ name: 'Ada', age: 36 }",
+      "{ age: 37 }",
+      "An error because patchValue was given only one key",
+      "{ name: 'Ada', age: 37 }"
+    ],
+    "correctIndex": 3,
+    "explanation": "patchValue sets only the supplied keys and leaves the other controls unchanged. Unlike setValue, it does not require a value for every control in the group.",
+    "docUrl": "https://angular.dev/guide/reactive-forms",
+    "topics": [
+      "reactive-forms",
+      "forms"
+    ]
+  },
+  {
+    "id": 352,
+    "type": "practical",
+    "question": "Given this FormArray:\n\n```\nconst tags = new FormArray([new FormControl('a')]);\ntags.push(new FormControl('b'));\ntags.removeAt(0);\n```\n\nWhat does tags.value contain?",
+    "options": [
+      "['a']",
+      "['a', 'b']",
+      "[]",
+      "['b']"
+    ],
+    "correctIndex": 3,
+    "explanation": "push appends a control and removeAt(0) removes the first control. Only the formerly second value, 'b', remains.",
+    "docUrl": "https://angular.dev/guide/reactive-forms",
+    "topics": [
+      "reactive-forms",
+      "forms"
+    ]
+  },
+  {
+    "id": 353,
+    "type": "practical",
+    "question": "Given this control:\n\n```\nconst code = new FormControl('AB12', [Validators.pattern(/^[A-Z]{2}[0-9]{2}$/)]);\n```\n\nWhat is code.valid?",
+    "options": [
+      "false, with a pattern error",
+      "false, with a required error",
+      "An exception because pattern needs a string",
+      "true"
+    ],
+    "correctIndex": 3,
+    "explanation": "The value 'AB12' matches two uppercase letters followed by two digits, so the pattern validator passes. It would report a { pattern: ... } error for a non-matching value.",
+    "docUrl": "https://angular.dev/guide/forms/validation",
+    "topics": [
+      "validators",
+      "reactive-forms"
+    ]
+  },
+  {
+    "id": 354,
+    "type": "practical",
+    "question": "Given a FormControl whose only validator is an async validator that has not resolved yet, what is control.status while the check is pending?",
+    "options": [
+      "PENDING",
+      "VALID",
+      "INVALID",
+      "DISABLED"
+    ],
+    "correctIndex": 0,
+    "explanation": "While asynchronous validators run, the control status is PENDING. It becomes VALID or INVALID when they resolve with null or with errors.",
+    "docUrl": "https://angular.dev/guide/forms/validation",
+    "topics": [
+      "validators",
+      "reactive-forms",
+      "forms"
+    ]
+  },
+  {
+    "id": 355,
+    "type": "practical",
+    "question": "Given a template-driven form:\n\n```\n<form #f=\"ngForm\" (ngSubmit)=\"save(f)\">\n  <input name=\"city\" [(ngModel)]=\"city\" required>\n  <button>Save</button>\n</form>\n```\n\nIf city is 'Paris' and the user submits, what does save receive for f.valid and f.value?",
+    "options": [
+      "false and {}",
+      "true and { ngModel: 'Paris' }",
+      "true and { city: 'Paris' }",
+      "undefined because ngModel needs a FormGroup"
+    ],
+    "correctIndex": 2,
+    "explanation": "ngForm aggregates named ngModel controls into its value object, keyed by each input's name. With a non-empty required city, the form is valid and its value is { city: 'Paris' }.",
+    "docUrl": "https://angular.dev/guide/forms",
+    "topics": [
+      "template-driven-forms",
+      "forms"
+    ]
+  },
+  {
+    "id": 356,
+    "type": "practical",
+    "question": "Given this reactive form:\n\n```\nconst form = new FormGroup({ a: new FormControl('x'), b: new FormControl('y') });\nform.get('b')?.disable();\n```\n\nWhat is form.value?",
+    "options": [
+      "{ a: 'x', b: 'y' }",
+      "{ a: 'x' }",
+      "{ b: 'y' }",
+      "An error because disabled controls cannot be in a group"
+    ],
+    "correctIndex": 1,
+    "explanation": "Disabled controls are excluded from FormGroup.value (but remain available via getRawValue()). The value therefore contains only the enabled control a.",
+    "docUrl": "https://angular.dev/guide/reactive-forms",
+    "topics": [
+      "reactive-forms",
+      "forms"
+    ]
+  },
+  {
+    "id": 357,
+    "type": "practical",
+    "question": "Given this FormGroup:\n\n```\nconst form = new FormGroup({ name: new FormControl(''), city: new FormControl('') });\nWhat happens when form.setValue({ name: 'Ada' }) is called?\n```",
+    "options": [
+      "It throws an error because a value for city is missing",
+      "It sets name and silently leaves city unchanged",
+      "It sets both controls to 'Ada'",
+      "It marks the whole form as disabled"
+    ],
+    "correctIndex": 0,
+    "explanation": "setValue requires a value for every control; missing keys throw an error. patchValue is the lenient alternative that allows partial objects.",
+    "docUrl": "https://angular.dev/guide/reactive-forms",
+    "topics": [
+      "reactive-forms",
+      "forms"
+    ]
+  },
+  {
+    "id": 358,
+    "type": "practical",
+    "question": "Given this nested reactive form:\n\n```\nconst form = new FormGroup({ address: new FormGroup({ city: new FormControl('Rome') }) });\nWhat does form.get('address.city')?.value return?\n```",
+    "options": [
+      "'address.city'",
+      "{ city: 'Rome' }",
+      "'Rome'",
+      "undefined because get only works at the top level"
+    ],
+    "correctIndex": 2,
+    "explanation": "get() accepts a dotted path through nested groups and arrays and returns the control at that path. Here it reaches the city control inside the address group.",
+    "docUrl": "https://angular.dev/guide/reactive-forms",
+    "topics": [
+      "reactive-forms",
+      "forms"
+    ]
+  },
+  {
+    "id": 359,
+    "type": "practical",
+    "question": "Given a routed component activated for the URL /user/42 and this code:\n\n```\nconstructor(private route: ActivatedRoute) {}\nthis.route.paramMap.subscribe(p => console.log(p.get('id')));\n```\n\nWhat is logged?",
+    "options": [
+      "42 as a number",
+      "'user'",
+      "'42'",
+      "undefined because paramMap only gives query params"
+    ],
+    "correctIndex": 2,
+    "explanation": "Route parameters from the path are exposed as strings through ActivatedRoute.paramMap. For /user/42, the id parameter is the string '42'; convert with Number() if arithmetic is needed.",
+    "docUrl": "https://angular.dev/guide/routing",
+    "topics": [
+      "routing",
+      "observables"
+    ]
+  },
+  {
+    "id": 360,
+    "type": "practical",
+    "question": "Given navigation to /search?q=angular&page=2 and this code:\n\n```\nthis.route.queryParamMap.subscribe(p => console.log(p.get('q')));\n```\n\nWhat is logged?",
+    "options": [
+      "'q=angular'",
+      "2",
+      "undefined because query params need HttpParams",
+      "'angular'"
+    ],
+    "correctIndex": 3,
+    "explanation": "ActivatedRoute.queryParamMap exposes the query string after '?' as a ParamMap of strings. The q parameter therefore yields 'angular'.",
+    "docUrl": "https://angular.dev/guide/routing",
+    "topics": [
+      "routing"
+    ]
+  },
+  {
+    "id": 361,
+    "type": "practical",
+    "question": "Given this route and activated component:\n\n```\n{ path: 'user/:id', component: UserComponent, data: { title: 'Profile' } }\nthis.route.data.subscribe(d => console.log(d['title']));\n```\n\nWhat is logged?",
+    "options": [
+      "The UserComponent instance",
+      "'Profile'",
+      "'user/:id'",
+      "undefined because data must come from a resolver"
+    ],
+    "correctIndex": 1,
+    "explanation": "Static data declared on the route is delivered through ActivatedRoute.data together with any resolved values. Here the title entry is the string 'Profile'.",
+    "docUrl": "https://angular.dev/guide/routing",
+    "topics": [
+      "routing",
+      "guards"
+    ]
+  },
+  {
+    "id": 362,
+    "type": "practical",
+    "question": "Given these routes in order:\n\n```\nconst routes: Routes = [\n  { path: 'home', component: HomeComponent },\n  { path: '**', redirectTo: 'home' }\n];\n```\n\nThe user navigates to /no/such/page. What happens?",
+    "options": [
+      "It shows an error because no route matched",
+      "It matches HomeComponent directly without redirecting",
+      "It stays on the original browser URL",
+      "It redirects to /home"
+    ],
+    "correctIndex": 3,
+    "explanation": "The '**' wildcard path matches any URL not matched earlier, so unknown URLs are redirected to 'home'. It is conventionally placed last.",
+    "docUrl": "https://angular.dev/guide/routing",
+    "topics": [
+      "routing"
+    ]
+  },
+  {
+    "id": 363,
+    "type": "practical",
+    "question": "Given this guard setup:\n\n```\n{ path: 'admin', canActivateChild: [isAdmin], children: [{ path: 'settings', component: SettingsComponent }] }\n```\n\nA logged-in non-admin navigates to /admin/settings. What happens?",
+    "options": [
+      "The admin shell shows but settings is replaced by a blank page",
+      "Navigation succeeds because canActivateChild only runs on the parent",
+      "Navigation to settings is blocked by the guard",
+      "The router throws because canActivateChild needs canActivate too"
+    ],
+    "correctIndex": 2,
+    "explanation": "canActivateChild guards every child activation under the parent route. Returning false cancels the navigation to settings for a non-admin.",
+    "docUrl": "https://angular.dev/guide/routing/route-guards",
+    "topics": [
+      "guards",
+      "routing"
+    ]
+  },
+  {
+    "id": 364,
+    "type": "practical",
+    "question": "Given this route with a resolver:\n\n```\nconst userResolver: ResolveFn<User> = (route) => inject(UserService).getById(route.paramMap.get('id')!);\n{ path: 'user/:id', component: UserComponent, resolve: { user: userResolver } }\n```\n\nWhen does UserComponent become active?",
+    "options": [
+      "After the resolver emits its User value",
+      "Immediately, before the HTTP request starts",
+      "Only after the user clicks something in the template",
+      "When the route guard returns true, regardless of the resolver"
+    ],
+    "correctIndex": 0,
+    "explanation": "Values from resolve are awaited before activation completes, and are then available via ActivatedRoute.data. The component is not activated until the resolver emits.",
+    "docUrl": "https://angular.dev/guide/routing",
+    "topics": [
+      "routing",
+      "guards",
+      "http-client"
+    ]
+  },
+  {
+    "id": 365,
+    "type": "practical",
+    "question": "Given this code:\n\n```\nlet headers = new HttpHeaders({ 'X-Old': '1' });\nheaders = headers.append('X-New', '2');\n```\n\nWhat are the headers on the resulting object?",
+    "options": [
+      "Only X-New: 2, because append replaces the object",
+      "Both X-Old: 1 and X-New: 2",
+      "X-Old: 1 with value '12'",
+      "Neither, because HttpHeaders is read-only after creation"
+    ],
+    "correctIndex": 1,
+    "explanation": "HttpHeaders is immutable: append returns a new HttpHeaders containing the previous entries plus the appended one, so the reassignment keeps both headers. The intermediate value is unchanged.",
+    "docUrl": "https://angular.dev/guide/http",
+    "topics": [
+      "http-client",
+      "interceptors"
+    ]
+  },
+  {
+    "id": 366,
+    "type": "practical",
+    "question": "Given this code:\n\n```\nthis.http.get('/api/report', { responseType: 'text' }).subscribe(text => console.log(typeof text));\n```\n\nThe server returns plain text. What is logged?",
+    "options": [
+      "'object'",
+      "The parsed JSON object",
+      "'string'",
+      "'undefined' because HttpClient always returns JSON"
+    ],
+    "correctIndex": 2,
+    "explanation": "responseType: 'text' tells HttpClient not to parse the body as JSON and to emit the raw string. Without it, the default responseType is 'json'.",
+    "docUrl": "https://angular.dev/guide/http",
+    "topics": [
+      "http-client",
+      "observables"
+    ]
+  },
+  {
+    "id": 367,
+    "type": "practical",
+    "question": "Given this interceptor:\n\n```\nexport const errorInterceptor: HttpInterceptorFn = (req, next) =>\n  next(req).pipe(catchError(err => { console.log('failed'); throw err; }));\n```\n\nThe request fails with status 500. What is logged, and what does the subscriber receive?",
+    "options": [
+      "'failed', then a successful empty value",
+      "Nothing, because catchError swallows errors",
+      "The request object, then the error",
+      "'failed', then the original error"
+    ],
+    "correctIndex": 3,
+    "explanation": "catchError runs its handler for the failed request; rethrowing with throw err keeps the error flowing so the subscriber's error callback receives it. Swallowing would require returning a replacement Observable instead.",
+    "docUrl": "https://angular.dev/guide/http/interceptors",
+    "topics": [
+      "interceptors",
+      "http-client",
+      "rxjs"
+    ]
+  },
+  {
+    "id": 368,
+    "type": "practical",
+    "question": "Given these interceptors registered as withInterceptors([first, second]) and a successful request traced with tap operators logging 'first-in'/'first-out' before and after next(req):\nWhat order is logged?",
+    "options": [
+      "first-in, second-in, second-out, first-out",
+      "second-in, first-in, first-out, second-out",
+      "first-in, second-in, first-out, second-out",
+      "first-out, second-out, first-in, second-in"
+    ],
+    "correctIndex": 0,
+    "explanation": "Interceptors form a chain: the first registered sees the request first and the response last, like nested wrappers around next. The second interceptor runs inside the first.",
+    "docUrl": "https://angular.dev/guide/http/interceptors",
+    "topics": [
+      "interceptors",
+      "http-client"
+    ]
+  },
+  {
+    "id": 369,
+    "type": "practical",
+    "question": "Given this route:\n\n```\n{ path: 'report', loadComponent: () => import('./report.component').then(m => m.ReportCmp) }\n```\n\nBut report.component.ts exports ReportComponent, not ReportCmp. What happens when the user navigates to /report?",
+    "options": [
+      "The route renders ReportComponent anyway",
+      "The router falls back to a full page reload",
+      "Angular silently uses the default export",
+      "Navigation fails because the named export ReportCmp is undefined"
+    ],
+    "correctIndex": 3,
+    "explanation": "loadComponent resolves the import's named export; a missing export yields undefined and navigation cannot activate a component, so it fails with an error. The .then mapping must name an export that exists.",
+    "docUrl": "https://angular.dev/guide/lazy-loading",
+    "topics": [
+      "lazy-loading",
+      "routing",
+      "standalone"
+    ]
+  },
+  {
+    "id": 370,
+    "type": "practical",
+    "question": "Given this standalone component:\n\n```\n@Component({ standalone: true, imports: [DatePipe], template: '{{ today | date }}' })\n```\n\nWhat must be true for the template to compile?",
+    "options": [
+      "DatePipe must be imported in the component's imports array",
+      "DatePipe must be declared in an NgModule",
+      "The template must use *ngIf instead",
+      "today must be a signal"
+    ],
+    "correctIndex": 0,
+    "explanation": "Standalone components expose directives and pipes only through their imports array. DatePipe is imported there, so the date pipe is available in this template.",
+    "docUrl": "https://angular.dev/guide/standalone",
+    "topics": [
+      "standalone",
+      "pipes",
+      "components"
+    ]
+  },
+  {
+    "id": 371,
+    "type": "practical",
+    "question": "Given this declaration:\n\n```\nconst routes: Routes = [{ path: '', component: AppComponent }];\nbootstrapApplication(AppComponent, { providers: [provideRouter(routes)] });\n```\n\nWhat does providing provideRouter configure?",
+    "options": [
+      "An NgModule that declares AppComponent",
+      "Server-side rendering for the app",
+      "The HTTP interceptors for the app",
+      "The Router service and router state for the app, without an NgModule"
+    ],
+    "correctIndex": 3,
+    "explanation": "provideRouter registers the router providers (Router, ActivatedRoute and related tokens) directly in the application environment providers. It is the functional replacement for RouterModule.forRoot.",
+    "docUrl": "https://angular.dev/guide/routing",
+    "topics": [
+      "standalone",
+      "routing",
+      "modules"
+    ]
+  },
+  {
+    "id": 372,
+    "type": "practical",
+    "question": "You run: ng generate service data/cache\nWhat does the Angular CLI create by default in a modern project?",
+    "options": [
+      "A component with a template and styles",
+      "An NgModule named DataModule",
+      "A cache.service.ts file with an @Injectable class providedIn 'root'",
+      "A route entry in app.routes.ts"
+    ],
+    "correctIndex": 2,
+    "explanation": "ng generate service scaffolds a service class in a <name>.service.ts file, decorated with @Injectable({ providedIn: 'root' }) by default. It does not create components, modules or routes.",
+    "docUrl": "https://angular.dev/tools/cli",
+    "topics": [
+      "angular-cli",
+      "services"
+    ]
+  },
+  {
+    "id": 373,
+    "type": "practical",
+    "question": "You run: ng build --configuration production\nWhat is the main effect of the production configuration?",
+    "options": [
+      "It starts the development server with watch mode",
+      "It builds an optimized bundle (ahead-of-time compiled, minified) intended for deployment",
+      "It runs the unit tests",
+      "It generates a new application scaffold"
+    ],
+    "correctIndex": 1,
+    "explanation": "The production configuration applies build optimizations such as AOT compilation and minification and writes deployable output to dist. Development serving is handled by ng serve instead.",
+    "docUrl": "https://angular.dev/tools/cli",
+    "topics": [
+      "angular-cli"
+    ]
+  },
+  {
+    "id": 374,
+    "type": "practical",
+    "question": "Given this test using fakeAsync:\n\n```\nfixture.detectChanges();\nconst button = fixture.nativeElement.querySelector('button');\nbutton.click();\ntick(1000);\nexpect(component.message).toBe('Saved');\nWhy is tick(1000) needed before the expectation?\n```",
+    "options": [
+      "tick clicks the button a second time",
+      "detectChanges already ran the timer",
+      "The click handler uses a setTimeout that only fires when virtual time advances",
+      "expect requires a full second to pass in real time"
+    ],
+    "correctIndex": 2,
+    "explanation": "fakeAsync replaces real timers with a virtual clock. tick(1000) advances that clock so the 1000 ms setTimeout callback runs synchronously before the assertion.",
+    "docUrl": "https://angular.dev/guide/testing",
+    "topics": [
+      "testing"
+    ]
+  },
+  {
+    "id": 375,
+    "type": "practical",
+    "question": "Given this test setup:\n\n```\nconst fixture = TestBed.createComponent(CounterComponent);\nconst el = fixture.debugElement.query(By.css('.count'));\n```\n\nWhat does el.nativeElement contain after detectChanges with count 3?",
+    "options": [
+      "The CounterComponent instance",
+      "The string '.count'",
+      "The DOM element whose class is count, rendering 3",
+      "A QueryList of all button elements"
+    ],
+    "correctIndex": 2,
+    "explanation": "By.css('.count') is a DebugElement predicate matching elements with the count class. Its nativeElement is the rendered DOM node, whose text shows the interpolated value 3.",
+    "docUrl": "https://angular.dev/guide/testing",
+    "topics": [
+      "testing",
+      "components"
+    ]
+  },
+  {
+    "id": 376,
+    "type": "practical",
+    "question": "Given this code:\n\n```\nconst a = signal(1);\nconst b = signal(10);\nconst total = computed(() => a() + untracked(() => b()));\nconsole.log(total());\nb.set(20);\nconsole.log(total());\n```\n\nWhat is logged?",
+    "options": [
+      "11 then 11",
+      "11 then 21",
+      "21 then 21",
+      "11 then an error"
+    ],
+    "correctIndex": 0,
+    "explanation": "untracked reads b without creating a dependency, so changing b alone does not invalidate the computed value. total stays at 1 + 10 = 11 even after b.set(20), until a changes.",
+    "docUrl": "https://angular.dev/guide/signals/computed",
+    "topics": [
+      "computed-signals",
+      "signals",
+      "effects"
+    ]
+  },
+  {
+    "id": 377,
+    "type": "practical",
+    "question": "Given this component state:\n\n```\nitems = signal([{ id: 1, done: false }]);\nitems.update(list => list.map(item => item.id === 1 ? { ...item, done: true } : item));\nWhat does items()[0].done become, and is it a new array?\n```",
+    "options": [
+      "true, in the same array mutated in place",
+      "true, in a new array",
+      "false, because update cannot change nested objects",
+      "An error because update only works on numbers"
+    ],
+    "correctIndex": 1,
+    "explanation": "update replaces the signal value with the returned array. map creates a new array and a new object for the toggled item, so items()[0].done is true in a different array reference.",
+    "docUrl": "https://angular.dev/guide/signals",
+    "topics": [
+      "signals",
+      "state-management"
+    ]
+  },
+  {
+    "id": 378,
+    "type": "practical",
+    "question": "Given this code from a component with an input:\n\n```\nconst source = signal('server');\nconst draft = linkedSignal(() => source());\ndraft.set('typed');\nsource.set('server-2');\nWhat is draft() afterwards?\n```",
+    "options": [
+      "'typed'",
+      "'server'",
+      "'server-2'",
+      "An error because linkedSignal is read-only"
+    ],
+    "correctIndex": 2,
+    "explanation": "linkedSignal is writable locally, but whenever its source changes it recomputes from the source expression. Changing source after the local edit therefore resets draft to 'server-2'.",
+    "docUrl": "https://angular.dev/guide/signals",
+    "topics": [
+      "signals",
+      "inputs-outputs"
+    ]
+  },
+  {
+    "id": 379,
+    "type": "practical",
+    "question": "Given this interop code:\n\n```\nconst clicks$ = new Subject<number>();\nconst last = toSignal(clicks$, { initialValue: 0 });\nconsole.log(last());\nclicks$.next(7);\nconsole.log(last());\n```\n\nWhat is logged?",
+    "options": [
+      "undefined then 7",
+      "0 then 7",
+      "7 then 7",
+      "0 then undefined because Subjects are not supported"
+    ],
+    "correctIndex": 1,
+    "explanation": "toSignal converts an Observable to a signal; initialValue supplies the value before the first emission. It reads 0 initially and 7 after the Subject emits.",
+    "docUrl": "https://angular.dev/guide/signals",
+    "topics": [
+      "signals",
+      "observables",
+      "rxjs"
+    ]
+  },
+  {
+    "id": 380,
+    "type": "practical",
+    "question": "Given this code:\n\n```\nconst count = signal(1);\nconst count$ = toObservable(count);\ncount$.subscribe(v => console.log(v));\ncount.set(2);\ncount.set(2);\n```\n\nWhat is logged?",
+    "options": [
+      "1 then 2",
+      "1, 2, then 2 again",
+      "2 only",
+      "Nothing until count is read in a template"
+    ],
+    "correctIndex": 0,
+    "explanation": "toObservable emits the current value on subscription and again whenever the signal changes to a different value. Setting the same value 2 twice produces no second notification (Object.is equality by default).",
+    "docUrl": "https://angular.dev/guide/signals",
+    "topics": [
+      "signals",
+      "observables"
+    ]
+  },
+  {
+    "id": 381,
+    "type": "practical",
+    "question": "Given this effect inside a component:\n\n```\nconst value = signal('initial');\nconst log: string[] = [];\neffect(() => { log.push('run ' + value()); });\nvalue.set('a');\nvalue.set('b');\n```\n\nAssuming effects flush after each set, what is in log?",
+    "options": [
+      "['run b']",
+      "['run a', 'run b']",
+      "[] because effects never run synchronously",
+      "['run initial', 'run a', 'run b']"
+    ],
+    "correctIndex": 3,
+    "explanation": "An effect runs once when created and re-runs each time a tracked signal it read changes. With a flush after every set, the initial value and both updates are logged in order.",
+    "docUrl": "https://angular.dev/guide/effects",
+    "topics": [
+      "effects",
+      "signals"
+    ]
+  },
+  {
+    "id": 382,
+    "type": "practical",
+    "question": "Given this component code:\n\n```\nprivate destroyRef = inject(DestroyRef);\ninterval(1000).pipe(takeUntilDestroyed(this.destroyRef)).subscribe(() => this.ticks++);\n```\n\nThe component is destroyed. What happens to ticks?",
+    "options": [
+      "It stops increasing because the subscription completes",
+      "It keeps increasing forever",
+      "It increases twice as fast",
+      "It resets to zero automatically"
+    ],
+    "correctIndex": 0,
+    "explanation": "takeUntilDestroyed completes the stream when the DestroyRef's context is destroyed, unsubscribing from interval. No further emissions reach the ticks increment.",
+    "docUrl": "https://angular.dev/guide/lifecycle-hooks",
+    "topics": [
+      "lifecycle-hooks",
+      "rxjs",
+      "observables"
+    ]
+  },
+  {
+    "id": 383,
+    "type": "practical",
+    "question": "Given this template and initial items ['a', 'b', 'c']:\n\n```\n@for (item of items; track $index) { <span>{{ item }}</span> }\n```\n\nitems then becomes ['a', 'c']. What is rendered, and which views are reused?",
+    "options": [
+      "a, c — views follow each item's identity",
+      "a, b — the middle view is kept",
+      "a, c — the old second view is reused for c by position",
+      "Nothing, because $index tracks are invalid after removal"
+    ],
+    "correctIndex": 2,
+    "explanation": "Tracking by $index keys views to position, not item identity. The second slot's view is reused and now displays c, so per-view local state stays with the position rather than moving with an item.",
+    "docUrl": "https://angular.dev/guide/templates/control-flow",
+    "topics": [
+      "control-flow",
+      "templates"
+    ]
+  },
+  {
+    "id": 384,
+    "type": "practical",
+    "question": "Given this template:\n\n```\n@defer (on viewport) { <app-heavy /> }\n<button>Top</button>\n```\n\nWhen is app-heavy loaded?",
+    "options": [
+      "When the deferred block's placeholder scrolls into the viewport",
+      "Immediately on first render",
+      "After 1000 ms regardless of scrolling",
+      "Only when the button is clicked"
+    ],
+    "correctIndex": 0,
+    "explanation": "@defer (on viewport) delays loading the block until its placeholder enters the viewport. Until then only the placeholder (or nothing) is shown.",
+    "docUrl": "https://angular.dev/guide/templates/control-flow",
+    "topics": [
+      "control-flow",
+      "lazy-loading"
+    ]
+  },
+  {
+    "id": 385,
+    "type": "practical",
+    "question": "Given this template with status = 'loading':\n\n```\n@switch (status) {\n  @case ('ready') { <p>Done</p> }\n  @case ('loading') { <p>Wait</p> }\n  @default { <p>Unknown</p> }\n}\n```\n\nWhat renders?",
+    "options": [
+      "<p>Wait</p>",
+      "<p>Done</p>",
+      "<p>Unknown</p>",
+      "All three paragraphs"
+    ],
+    "correctIndex": 0,
+    "explanation": "@switch compares the expression with each @case using strict equality (===) and renders the first matching block. 'loading' matches the second case, so only <p>Wait</p> renders.",
+    "docUrl": "https://angular.dev/guide/templates/control-flow",
+    "topics": [
+      "control-flow",
+      "templates"
+    ]
+  },
+  {
+    "id": 386,
+    "type": "practical",
+    "question": "Given isActive = true and level = 'hot':\n\n```\n<div [ngClass]=\"['base', isActive ? 'on' : 'off', level]\"></div>\n```\n\nWhich classes does the div receive?",
+    "options": [
+      "base, off, hot",
+      "base only",
+      "base, on, hot",
+      "base, on, isActive"
+    ],
+    "correctIndex": 2,
+    "explanation": "ngClass accepts an array of class-name strings; ternary branches contribute only the selected string. The result is base, on and hot.",
+    "docUrl": "https://angular.dev/guide/attribute-directives",
+    "topics": [
+      "attribute-directives",
+      "templates",
+      "directives"
+    ]
+  },
+  {
+    "id": 387,
+    "type": "practical",
+    "question": "Given width = 42:\n\n```\n<div [ngStyle]=\"{ width: width + 'px', opacity: 0.5 }\"></div>\n```\n\nWhat inline styles are applied?",
+    "options": [
+      "width: 42 and opacity: '0.5px'",
+      "width: 42px and opacity: 0.5",
+      "width: '42px' only, opacity is ignored",
+      "width: 42px, opacity: 0.5px"
+    ],
+    "correctIndex": 1,
+    "explanation": "ngStyle applies each object entry as an inline style. width already carries the px suffix string '42px', and opacity takes the unitless number 0.5.",
+    "docUrl": "https://angular.dev/guide/attribute-directives",
+    "topics": [
+      "attribute-directives",
+      "data-binding"
+    ]
+  },
+  {
+    "id": 388,
+    "type": "practical",
+    "question": "Given this directive used as <button appConfirm>Save</button>:\n\n```\n@Directive({ selector: '[appConfirm]', standalone: true })\nexport class ConfirmDirective {\n  @HostListener('click')\n  onClick() { this.confirmed = true; }\n}\n```\n\nWhat happens when the button is clicked?",
+    "options": [
+      "onClick runs and confirmed becomes true",
+      "A new button is created in the DOM",
+      "The directive is removed from the element",
+      "Angular throws because HostListener needs ngModel"
+    ],
+    "correctIndex": 0,
+    "explanation": "@HostListener('click') registers a listener on the host element (the button). Clicking it invokes onClick, which sets confirmed to true.",
+    "docUrl": "https://angular.dev/guide/directives",
+    "topics": [
+      "directives",
+      "host-binding"
+    ]
+  },
+  {
+    "id": 389,
+    "type": "practical",
+    "question": "Given a card component template:\n\n```\n<section><header><ng-content select=\"[title]\"></ng-content></header><ng-content></ng-content></section>\nAnd usage:\n<app-card><h1 title>Hi</h1><p>Body</p></app-card>\n```\n\nWhat renders in the header?",
+    "options": [
+      "<p>Body</p>",
+      "Both h1 and p",
+      "An empty header because select needs an ng-container",
+      "<h1 title>Hi</h1>"
+    ],
+    "correctIndex": 3,
+    "explanation": "The ng-content with select=\"[title]\" projects only light-DOM nodes matching [title] into the header. The remaining <p> goes to the bare ng-content slot.",
+    "docUrl": "https://angular.dev/guide/components/content-projection",
+    "topics": [
+      "content-projection",
+      "templates",
+      "components"
+    ]
+  },
+  {
+    "id": 390,
+    "type": "practical",
+    "question": "Given this component:\n\n```\n@Component({ template: '<p #msg>Hi</p>' })\nexport class DemoComponent {\n  msg = viewChild.required<ElementRef>('msg');\n  ngAfterViewInit() { console.log(this.msg().nativeElement.textContent); }\n}\n```\n\nWhat is logged?",
+    "options": [
+      "'Hi'",
+      "undefined because required queries never resolve",
+      "An error because viewChild cannot be used in ngAfterViewInit",
+      "The DemoComponent instance"
+    ],
+    "correctIndex": 0,
+    "explanation": "viewChild.required resolves to the #msg element once the view exists, so in ngAfterViewInit its nativeElement text is 'Hi'. required queries throw if the element is absent at that point.",
+    "docUrl": "https://angular.dev/guide/components/viewchild",
+    "topics": [
+      "viewchild",
+      "lifecycle-hooks"
+    ]
+  },
+  {
+    "id": 391,
+    "type": "practical",
+    "question": "Given this child:\n\n```\n@Component({ selector: 'app-user', template: '{{ id() }}' })\nexport class UserComponent { id = input.required<number>(); }\nAnd this parent template: <app-user></app-user>\n```\n\nWhat happens at build time?",
+    "options": [
+      "The child renders with id undefined",
+      "The child renders 0 as the default",
+      "A runtime error only when id() is called",
+      "A compile error because the required input id is not provided"
+    ],
+    "correctIndex": 3,
+    "explanation": "input.required makes the input mandatory; the compiler reports an error when a template instantiates the component without binding that input, instead of leaving it undefined.",
+    "docUrl": "https://angular.dev/tutorials/learn-angular/7-inputs-and-outputs",
+    "topics": [
+      "inputs-outputs",
+      "components",
+      "templates"
+    ]
+  },
+  {
+    "id": 392,
+    "type": "practical",
+    "question": "Given this parent and child:\n\n```\n@Component({ selector: 'app-meter', template: '<button (click)=\"changed.emit(5)\">Set</button>' })\nexport class MeterComponent { changed = output<number>(); }\nParent: <app-meter (changed)=\"level = $event\"></app-meter>\n```\n\nlevel starts at 0. After one click, what is level?",
+    "options": [
+      "0, because output() is read-only",
+      "The MeterComponent instance",
+      "An error because output needs EventEmitter",
+      "5"
+    ],
+    "correctIndex": 3,
+    "explanation": "The child emits the number 5 from its changed output; the parent binding assigns $event (5) to level. output() creates an OutputEmitterRef whose emit() sends values to listeners.",
+    "docUrl": "https://angular.dev/tutorials/learn-angular/7-inputs-and-outputs",
+    "topics": [
+      "inputs-outputs",
+      "components"
+    ]
+  },
+  {
+    "id": 393,
+    "type": "practical",
+    "question": "Given an OnPush child with @Input() user, and parent code:\n\n```\nthis.user.name = 'Grace';\nthis.cdr.markForCheck();\n```\n\nWhat happens on the next check?",
+    "options": [
+      "Nothing renders because OnPush ignores markForCheck",
+      "The child renders Grace because markForCheck schedules it despite the same reference",
+      "The child renders the old name until the reference changes",
+      "Angular throws because inputs must be signals"
+    ],
+    "correctIndex": 1,
+    "explanation": "markForCheck marks the OnPush subtree dirty so it is checked on the next pass even though the input reference is unchanged. The mutated name Grace is then rendered.",
+    "docUrl": "https://angular.dev/guide/change-detection",
+    "topics": [
+      "change-detection",
+      "inputs-outputs"
+    ]
+  },
+  {
+    "id": 394,
+    "type": "practical",
+    "question": "Given an OnPush component whose button handler runs inside setTimeout:\n\n```\nsetTimeout(() => { this.message = 'Done'; this.cdr.markForCheck(); }, 500);\n```\n\nWhat renders after the timeout fires?",
+    "options": [
+      "Done, because markForCheck schedules a check",
+      "The old message, because timers never trigger checks",
+      "An error because OnPush forbids setTimeout",
+      "Done only if detectChanges is called instead"
+    ],
+    "correctIndex": 0,
+    "explanation": "Outside the zone/async pipeline, changing the property alone does not schedule a check for OnPush. markForCheck flags the component so the next change-detection pass renders 'Done'.",
+    "docUrl": "https://angular.dev/guide/change-detection",
+    "topics": [
+      "change-detection",
+      "components"
+    ]
+  },
+  {
+    "id": 395,
+    "type": "practical",
+    "question": "```\nGiven a zoneless app (provideZonelessChangeDetection) and a button handler that calls count.update(v => v + 1) on a signal displayed in the template:\n```\n\nWhat updates the view after the click?",
+    "options": [
+      "Zone.js patches the click event to trigger detection",
+      "The handler must manually call detectChanges",
+      "Nothing updates until a route navigation occurs",
+      "The signal change notifies Angular and schedules the component check"
+    ],
+    "correctIndex": 3,
+    "explanation": "In zoneless apps, signal writes notify the scheduler directly. Updating the count signal therefore marks consumers dirty and re-renders the new value without Zone.js.",
+    "docUrl": "https://angular.dev/guide/change-detection",
+    "topics": [
+      "zone-js",
+      "signals",
+      "change-detection"
+    ]
+  },
+  {
+    "id": 396,
+    "type": "practical",
+    "question": "Given this server-rendered component code:\n\n```\nconstructor() { this.isBrowser = isPlatformBrowser(inject(PLATFORM_ID)); }\nTemplate: @if (isBrowser) { <span>client</span> } @else { <span>server</span> }\n```\n\nWhat renders during server-side rendering?",
+    "options": [
+      "<span>client</span>",
+      "<span>server</span>",
+      "Both spans",
+      "A hydration error because @if is unsupported on the server"
+    ],
+    "correctIndex": 1,
+    "explanation": "PLATFORM_ID is 'server' during SSR, so isPlatformBrowser returns false and the @else branch renders. The same component renders the client branch in the browser.",
+    "docUrl": "https://angular.dev/guide/ssr",
+    "topics": [
+      "ssr",
+      "control-flow"
+    ]
+  },
+  {
+    "id": 397,
+    "type": "practical",
+    "question": "Given a test that calls TestBed.createComponent and then reads fixture.componentInstance.title BEFORE fixture.detectChanges():\nThe template is '<h1>{{ title }}</h1>' and title = 'Hello'.\nWhat does fixture.nativeElement.textContent contain at that point?",
+    "options": [
+      "'Hello', because createComponent renders immediately",
+      "'{{ title }}' as literal text",
+      "An error because componentInstance is unavailable before detectChanges",
+      "'' (empty), because the template has not been rendered yet"
+    ],
+    "correctIndex": 3,
+    "explanation": "createComponent instantiates the component but does not render its template. Calling detectChanges() runs change detection so the h1 shows 'Hello'.",
+    "docUrl": "https://angular.dev/guide/testing",
+    "topics": [
+      "testing",
+      "components",
+      "change-detection"
+    ]
+  },
+  {
+    "id": 398,
+    "type": "practical",
+    "question": "In the browser console with Angular DevTools installed:\n\n```\nconst el = document.querySelector('[appHighlight]');\nng.getDirective(el);\n```\n\nWhat does this return?",
+    "options": [
+      "The root component instance",
+      "A list of all routes",
+      "The NgZone instance",
+      "The HighlightDirective instance attached to that element"
+    ],
+    "correctIndex": 3,
+    "explanation": "ng.getDirective returns the directive instance created on the given element, or null if none matches. It is a DevTools debugging helper for inspecting directive state.",
+    "docUrl": "https://angular.dev/tools/devtools",
+    "topics": [
+      "devtools",
+      "directives"
+    ]
+  },
+  {
+    "id": 399,
+    "type": "practical",
+    "question": "Given this animation:\n\n```\ntrigger('shrink', [\n  state('small', style({ transform: 'scale(1)' })),\n  state('big', style({ transform: 'scale(2)' })),\n  transition('small <=> big', animate('200ms'))\n])\n```\n\nThe bound state changes from 'small' to 'big'. What happens?",
+    "options": [
+      "The element is removed from the DOM",
+      "The state names are added as CSS classes",
+      "An error because states cannot share transitions",
+      "The element animates its transform from scale(1) to scale(2) over 200ms"
+    ],
+    "correctIndex": 3,
+    "explanation": "The '<=>' transition matches changes in either direction between small and big. Changing the bound value to 'big' animates the transform between the two declared styles over 200ms.",
+    "docUrl": "https://angular.dev/guide/animations",
+    "topics": [
+      "animations",
+      "templates"
+    ]
+  },
+  {
+    "id": 400,
+    "type": "practical",
+    "question": "Given this NgRx code:\n\n```\nexport const addTodo = createAction('[Todos] Add', props<{ text: string }>());\nconst reducer = createReducer(initialState, on(addTodo, (state, { text }) => ({ todos: [...state.todos, text] })));\nstore.dispatch(addTodo({ text: 'milk' }));\n```\n\nWhat is the new state's todos?",
+    "options": [
+      "The previous todos plus 'milk' appended",
+      "['milk'] regardless of previous state",
+      "Unchanged, because reducers cannot read action props",
+      "An error because createAction needs a reducer"
+    ],
+    "correctIndex": 0,
+    "explanation": "dispatch sends the addTodo action with its text prop; the matching on() handler in the reducer returns a new state whose todos spread the old array plus 'milk'.",
+    "docUrl": "https://angular.dev/guide/state-management",
+    "topics": [
+      "ngrx",
+      "state-management"
+    ]
+  },
+  {
+    "id": 401,
+    "type": "theoretical",
+    "question": "What happens if a component with standalone: false is declared in an NgModule that never imports it anywhere?",
+    "options": [
+      "It is simply not usable in templates, because declaration alone does not expose it to other modules",
+      "Angular automatically bootstraps it as the root component",
+      "It becomes a standalone component implicitly",
+      "It is added to the router's route table automatically"
+    ],
+    "correctIndex": 0,
+    "explanation": "Declaring a component in an NgModule makes it available for bootstrap or for that module's templates. Unless the module exports it and another module imports it, consuming templates cannot use its selector.",
+    "docUrl": "https://angular.dev/guide/modules",
+    "topics": [
+      "modules",
+      "standalone",
+      "components"
+    ]
+  },
+  {
+    "id": 402,
+    "type": "theoretical",
+    "question": "What is the purpose of the forRoot() pattern on a library NgModule?",
+    "options": [
+      "To store the library's route definitions",
+      "To mark the module as lazy-loaded",
+      "To register library providers once, typically in the root module or environment providers, so services are configured application-wide",
+      "To declare every component in the library at once"
+    ],
+    "correctIndex": 2,
+    "explanation": "forRoot() returns module metadata with providers intended for the root injector. It is how libraries like RouterModule configure singleton services exactly once for the whole application.",
+    "docUrl": "https://angular.dev/guide/modules",
+    "topics": [
+      "modules",
+      "dependency-injection",
+      "services"
+    ]
+  },
+  {
+    "id": 403,
+    "type": "theoretical",
+    "question": "Why must a shared component be listed in an NgModule's exports for another module to use it?",
+    "options": [
+      "Exports are the module's public API; imports alone do not make its declarations visible to importers",
+      "Because unexported components are deleted at build time",
+      "Because imports only register routes",
+      "Because Angular requires alphabetical export order"
+    ],
+    "correctIndex": 0,
+    "explanation": "A module's declarations are private by default. Only exported declarations become visible to modules that import this module, which keeps module boundaries explicit.",
+    "docUrl": "https://angular.dev/guide/modules",
+    "topics": [
+      "modules",
+      "components"
+    ]
+  },
+  {
+    "id": 404,
+    "type": "theoretical",
+    "question": "How does a lazily loaded NgModule affect service scoping for services it provides?",
+    "options": [
+      "All its providers are forced into the root injector",
+      "Its services cannot be injected anywhere",
+      "It creates a child environment injector, so its providers can be separate instances from the root ones",
+      "It disables dependency injection for the whole app"
+    ],
+    "correctIndex": 2,
+    "explanation": "Lazy loading loads the feature's injector on demand. Providers registered there are scoped to that injector, which is why a lazy feature can get its own instance of a providedIn: 'any' service.",
+    "docUrl": "https://angular.dev/guide/modules",
+    "topics": [
+      "modules",
+      "lazy-loading",
+      "dependency-injection"
+    ]
+  },
+  {
+    "id": 405,
+    "type": "theoretical",
+    "question": "What is an EnvironmentProviders object, as returned by provideRouter or provideHttpClient?",
+    "options": [
+      "A list of component selectors",
+      "A set of providers registered at the application environment level rather than inside a component tree",
+      "A server-side rendering configuration",
+      "A route guard that runs before bootstrap"
+    ],
+    "correctIndex": 1,
+    "explanation": "EnvironmentProviders are providers for EnvironmentInjector scopes — the application root or a lazy feature — rather than ElementInjector (component) scopes. Functional provide* APIs return them.",
+    "docUrl": "https://angular.dev/guide/di",
+    "topics": [
+      "dependency-injection",
+      "standalone",
+      "modules"
+    ]
+  },
+  {
+    "id": 406,
+    "type": "theoretical",
+    "question": "What does ViewEncapsulation.None do to a component's styles?",
+    "options": [
+      "It puts the styles in shadow DOM",
+      "It disables component styles entirely",
+      "It leaves the styles global, applying them across the whole document wherever selectors match",
+      "It scopes styles with generated attributes like the default"
+    ],
+    "correctIndex": 2,
+    "explanation": "With encapsulation None, component CSS is not rewritten or scoped and behaves like global CSS. It is useful for intentionally global styles but risks leaking into other components.",
+    "docUrl": "https://angular.dev/guide/components",
+    "topics": [
+      "components",
+      "templates"
+    ]
+  },
+  {
+    "id": 407,
+    "type": "theoretical",
+    "question": "What is a host directive, declared via hostDirectives in @Component or @Directive metadata?",
+    "options": [
+      "A directive that runs only on the server",
+      "A directive with no template of its own that must wrap children",
+      "An existing directive composed onto the host so the host component or directive gains its behavior and inputs or outputs",
+      "A host element binding written in CSS"
+    ],
+    "correctIndex": 2,
+    "explanation": "hostDirectives composes other directives onto the same host element and can expose selected inputs and outputs through the host. It reuses directive behavior without subclassing.",
+    "docUrl": "https://angular.dev/guide/directives",
+    "topics": [
+      "directives",
+      "host-binding",
+      "components"
+    ]
+  },
+  {
+    "id": 408,
+    "type": "theoretical",
+    "question": "Can a directive declare a signal input with input() just like a component?",
+    "options": [
+      "No, directives must use @Input decorators only",
+      "Yes, directives support the same signal-based input() and output() APIs in their class",
+      "Yes, but only inside ngOnInit",
+      "No, inputs are a component-only feature"
+    ],
+    "correctIndex": 1,
+    "explanation": "Standalone directives and components share the signal input/output APIs. A directive class can declare input() signals and read them reactively, like a component.",
+    "docUrl": "https://angular.dev/guide/directives",
+    "topics": [
+      "directives",
+      "inputs-outputs",
+      "signals"
+    ]
+  },
+  {
+    "id": 409,
+    "type": "theoretical",
+    "question": "What does fallback content inside <ng-content>fallback</ng-content> do in content projection?",
+    "options": [
+      "It renders always, above the projected content",
+      "It projects content into nested child components",
+      "It renders only when the parent projects no nodes into that slot",
+      "It deletes projected content that fails the select query"
+    ],
+    "correctIndex": 2,
+    "explanation": "Content between the ng-content tags is default (fallback) content shown when no light-DOM nodes are assigned to that slot. Once nodes are projected, the fallback is replaced by them.",
+    "docUrl": "https://angular.dev/guide/components/content-projection",
+    "topics": [
+      "content-projection",
+      "components",
+      "templates"
+    ]
+  },
+  {
+    "id": 410,
+    "type": "theoretical",
+    "question": "How do you create a component instance programmatically outside a template in modern Angular?",
+    "options": [
+      "Inject ComponentFactoryResolver alternatives such as createComponent via Injector/ViewContainerRef, or use ApplicationRef bootstrap helpers for dynamic rendering",
+      "Add it to the routes array",
+      "Declare it in index.html",
+      "Call new MyComponent() and Angular adopts it"
+    ],
+    "correctIndex": 0,
+    "explanation": "Dynamic components are created through an injector-backed API (for example ViewContainerRef.createComponent) so Angular wires inputs, change detection and destruction. Directly new-ing a component class bypasses framework lifecycle.",
+    "docUrl": "https://angular.dev/guide/components",
+    "topics": [
+      "components",
+      "dependency-injection"
+    ]
+  },
+  {
+    "id": 411,
+    "type": "theoretical",
+    "question": "What does exportAs in a directive's @Directive metadata enable?",
+    "options": [
+      "Template reference variables can refer to the directive instance by that exported name, e.g. #menu=\"matMenu\"",
+      "It exports the directive from an NgModule",
+      "It makes the directive standalone",
+      "It renames the directive's selector"
+    ],
+    "correctIndex": 0,
+    "explanation": "exportAs names the value a template reference variable should receive when the variable is placed on an element carrying that directive. Without it, the variable is the DOM element.",
+    "docUrl": "https://angular.dev/guide/directives",
+    "topics": [
+      "directives",
+      "templates",
+      "decorators"
+    ]
+  },
+  {
+    "id": 412,
+    "type": "theoretical",
+    "question": "What does the safe navigation operator ?. do in an interpolation such as {{ user?.address?.city }} when user is null?",
+    "options": [
+      "It renders empty text and short-circuits the rest of the chain instead of throwing",
+      "It throws a TypeError like plain property access",
+      "It renders the string 'null'",
+      "It stops change detection for the template"
+    ],
+    "correctIndex": 0,
+    "explanation": "The ?. operator returns null/undefined for the whole chain when the left side is nullish, which interpolation renders as empty text. Remaining property accesses in that chain are skipped.",
+    "docUrl": "https://angular.dev/guide/templates",
+    "topics": [
+      "templates",
+      "data-binding"
+    ]
+  },
+  {
+    "id": 413,
+    "type": "theoretical",
+    "question": "In a template expression, how does the pipe operator bind relative to a ternary expression?",
+    "options": [
+      "Pipes bind tighter than everything, always applying to the entire ternary",
+      "Ternary binds tighter than pipes in all cases",
+      "A pipe applies to the whole preceding expression, so a ? b : c | pipe pipes only the c branch unless parentheses are used",
+      "Pipes cannot be used near ternaries"
+    ],
+    "correctIndex": 2,
+    "explanation": "Template pipes have low precedence: value | pipe applies after evaluating value. To pipe a ternary result, wrap it: (a ? b : c) | pipe.",
+    "docUrl": "https://angular.dev/guide/templates",
+    "topics": [
+      "templates",
+      "pipes"
+    ]
+  },
+  {
+    "id": 414,
+    "type": "theoretical",
+    "question": "How does the async pipe interact with an OnPush component when the underlying Observable emits?",
+    "options": [
+      "AsyncPipe marks the view for check on emission, so OnPush templates using it update",
+      "AsyncPipe does nothing for OnPush; manual detectChanges is required",
+      "OnPush components cannot use the async pipe",
+      "The Observable must be a Subject for async pipe to work"
+    ],
+    "correctIndex": 0,
+    "explanation": "When the async pipe receives a new value it calls markForCheck on its host view. That is why {{ value$ | async }} updates correctly inside OnPush components.",
+    "docUrl": "https://angular.dev/guide/pipes",
+    "topics": [
+      "pipes",
+      "observables",
+      "change-detection"
+    ]
+  },
+  {
+    "id": 415,
+    "type": "theoretical",
+    "question": "What does the display argument of the currency pipe control?",
+    "options": [
+      "Whether the output shows the currency code, its symbol, or a custom string such as 'EUR '",
+      "The number of fraction digits",
+      "The locale used for formatting",
+      "Whether the value is rounded"
+    ],
+    "correctIndex": 0,
+    "explanation": "currency accepts a code and a display argument ('code', 'symbol', 'narrowSymbol' or a custom string). digitsInfo separately controls integer and fraction digits.",
+    "docUrl": "https://angular.dev/guide/pipes",
+    "topics": [
+      "pipes",
+      "templates"
+    ]
+  },
+  {
+    "id": 416,
+    "type": "theoretical",
+    "question": "What does the timezone argument of the date pipe do for a timestamp value?",
+    "options": [
+      "It changes the calendar system",
+      "It converts the instant into that time zone before formatting, e.g. 'UTC' or 'America/New_York'",
+      "It adds a fixed offset in hours as a number",
+      "It makes the pipe impure"
+    ],
+    "correctIndex": 1,
+    "explanation": "The date pipe's third argument is a time zone identifier (or offset). Supplying 'UTC' formats the instant in UTC; without it, the local zone of the runtime is used.",
+    "docUrl": "https://angular.dev/guide/pipes",
+    "topics": [
+      "pipes",
+      "templates"
+    ]
+  },
+  {
+    "id": 417,
+    "type": "theoretical",
+    "question": "What does i18nPlural (the plural pipe) do with a numeric value and a mapping object?",
+    "options": [
+      "It converts the number to its plural word form in English",
+      "It repeats the text value times",
+      "It selects the template string whose key matches the value, falling back to 'other'",
+      "It validates that the number is greater than one"
+    ],
+    "correctIndex": 2,
+    "explanation": "i18nPlural takes a count and a mapping such as { zero: 'none', one: 'one item', other: '# items' }. The '#' placeholder is replaced by the number, and 'other' is required as the fallback.",
+    "docUrl": "https://angular.dev/guide/pipes",
+    "topics": [
+      "pipes",
+      "templates"
+    ]
+  },
+  {
+    "id": 418,
+    "type": "theoretical",
+    "question": "Why does a standalone pipe not work in a component template until it is imported?",
+    "options": [
+      "Pipes must always be declared in an NgModule",
+      "Angular only allows built-in pipes in templates",
+      "The pipe needs to be listed in providers",
+      "Standalone pipes are exposed to a template only through the component's imports array"
+    ],
+    "correctIndex": 3,
+    "explanation": "Like standalone directives, a standalone pipe becomes available in a given component's template only when that component imports it. There is no global pipe registry for standalone components.",
+    "docUrl": "https://angular.dev/guide/pipes",
+    "topics": [
+      "pipes",
+      "standalone",
+      "decorators"
+    ]
+  },
+  {
+    "id": 419,
+    "type": "theoretical",
+    "question": "What does providedIn: 'platform' mean for an injectable service?",
+    "options": [
+      "It is available only during server-side rendering",
+      "It is created once per component",
+      "It cannot be injected into services",
+      "The service is provided in the platform injector, shared across applications bootstrapped on the same platform"
+    ],
+    "correctIndex": 3,
+    "explanation": "Platform-scoped providers are singletons above the application root injector. They are rare and mainly used by Angular's own platform services.",
+    "docUrl": "https://angular.dev/guide/di",
+    "topics": [
+      "dependency-injection",
+      "services"
+    ]
+  },
+  {
+    "id": 420,
+    "type": "theoretical",
+    "question": "What is APP_INITIALIZER used for?",
+    "options": [
+      "A route guard for the root route",
+      "Registering multi-provider functions that run before the application bootstraps, typically to load configuration",
+      "An HTTP interceptor that runs first",
+      "A lifecycle hook that replaces ngOnInit"
+    ],
+    "correctIndex": 1,
+    "explanation": "APP_INITIALIZER accepts functions returning void, Promise or Observable; bootstrap waits for them (including async initializers) before rendering the root component. Deps can be injected into the factory.",
+    "docUrl": "https://angular.dev/guide/di",
+    "topics": [
+      "dependency-injection",
+      "services"
+    ]
+  },
+  {
+    "id": 421,
+    "type": "theoretical",
+    "question": "What does @SkipSelf do in a constructor dependency declaration?",
+    "options": [
+      "It skips the dependency entirely, injecting undefined",
+      "It registers the service in the root injector",
+      "It makes the injector look for the dependency starting from the parent injector instead of the current one",
+      "It makes the dependency optional"
+    ],
+    "correctIndex": 2,
+    "explanation": "@SkipSelf (or { skipSelf: true } in inject()) bypasses the local injector's provider and resolves from ancestors. It is used to reach a parent-scoped provider with the same token.",
+    "docUrl": "https://angular.dev/guide/di",
+    "topics": [
+      "dependency-injection",
+      "decorators"
+    ]
+  },
+  {
+    "id": 422,
+    "type": "theoretical",
+    "question": "What is the difference between an ElementInjector and an EnvironmentInjector?",
+    "options": [
+      "ElementInjector is only for tests",
+      "ElementInjector scopes providers to a component tree node and its descendants; EnvironmentInjector scopes providers to an application or lazy feature environment",
+      "EnvironmentInjector is only for SSR",
+      "They are the same injector under two names"
+    ],
+    "correctIndex": 1,
+    "explanation": "Component and directive providers live in element injectors tied to the component tree, while environment providers (provideRouter, root services) live in environment injectors. Visibility flows from environment to element injectors, not the reverse.",
+    "docUrl": "https://angular.dev/guide/di",
+    "topics": [
+      "dependency-injection",
+      "components"
+    ]
+  },
+  {
+    "id": 423,
+    "type": "theoretical",
+    "question": "When is the @Inject(token) constructor decorator needed instead of a plain typed parameter?",
+    "options": [
+      "Whenever a service is providedIn root",
+      "Only for services used by directives",
+      "Only in tests",
+      "When the dependency token is not the parameter's class type, for example an InjectionToken, string token or abstract class"
+    ],
+    "correctIndex": 3,
+    "explanation": "TypeScript emits the class type as the token for normal parameters. @Inject overrides that token, which is required for InjectionToken values, interfaces (which have no runtime class) and abstract tokens.",
+    "docUrl": "https://angular.dev/guide/di",
+    "topics": [
+      "dependency-injection",
+      "decorators",
+      "services"
+    ]
+  },
+  {
+    "id": 424,
+    "type": "theoretical",
+    "question": "What does a route's pathMatch: 'prefix' (the default) mean for matching?",
+    "options": [
+      "The route matches only whole URLs exactly",
+      "The route matches when the URL starts with its path, allowing remaining segments to be consumed by child routes",
+      "The route matches when any segment contains the path text",
+      "Prefix routes cannot have children"
+    ],
+    "correctIndex": 1,
+    "explanation": "With prefix matching, /admin/settings matches path 'admin' and leaves 'settings' for children. Empty-path routes therefore usually need pathMatch: 'full' to avoid swallowing every URL.",
+    "docUrl": "https://angular.dev/guide/routing",
+    "topics": [
+      "routing"
+    ]
+  },
+  {
+    "id": 425,
+    "type": "theoretical",
+    "question": "What do Angular route parameters in a URL such as /user/:id become at runtime?",
+    "options": [
+      "Number-typed properties on the component",
+      "Query parameters merged into the path",
+      "Part of the route's data object only",
+      "Entry values (strings) in the ActivatedRoute snapshot's paramMap and the paramMap Observable"
+    ],
+    "correctIndex": 3,
+    "explanation": "Path parameters are captured by segment name and exposed as strings through ActivatedRoute.paramMap (and snapshot.paramMap). They are distinct from queryParamMap and from static route data.",
+    "docUrl": "https://angular.dev/guide/routing",
+    "topics": [
+      "routing",
+      "observables"
+    ]
+  },
+  {
+    "id": 426,
+    "type": "theoretical",
+    "question": "What does a CanDeactivate guard protect?",
+    "options": [
+      "Entering a lazy-loaded module",
+      "Matching a route segment at all",
+      "Leaving a route or component, based on a check such as unsaved form changes",
+      "HTTP responses"
+    ],
+    "correctIndex": 2,
+    "explanation": "CanDeactivate is consulted before the router leaves the current component; returning false cancels navigation away. It typically asks a component whether it may discard its state.",
+    "docUrl": "https://angular.dev/guide/routing/route-guards",
+    "topics": [
+      "guards",
+      "routing"
+    ]
+  },
+  {
+    "id": 427,
+    "type": "theoretical",
+    "question": "Why can a functional guard simply call inject() without a class-based guard?",
+    "options": [
+      "Guards run before DI is initialized, so inject is mocked",
+      "inject() works anywhere without a context",
+      "Functional guards execute in an injection context provided by the router",
+      "Only class guards can use DI"
+    ],
+    "correctIndex": 2,
+    "explanation": "CanActivateFn and friends are invoked by the router within an injection context, so inject(AuthService) resolves normally inside them. This replaced boilerplate class guards with plain functions.",
+    "docUrl": "https://angular.dev/guide/routing/route-guards",
+    "topics": [
+      "guards",
+      "dependency-injection"
+    ]
+  },
+  {
+    "id": 428,
+    "type": "theoretical",
+    "question": "What does a custom route reuse strategy (RouteReuseStrategy) control?",
+    "options": [
+      "Which lazy chunks are preloaded",
+      "The order of route guards",
+      "HTTP cache headers",
+      "Whether navigating away detaches and later reattaches a routed component view instead of destroying and recreating it"
+    ],
+    "correctIndex": 3,
+    "explanation": "RouteReuseStrategy decides whether a route's component subtree is detached (cached) on leave and reattached on return, preserving its state. The default strategy always destroys and recreates.",
+    "docUrl": "https://angular.dev/guide/routing",
+    "topics": [
+      "routing",
+      "standalone"
+    ]
+  },
+  {
+    "id": 429,
+    "type": "theoretical",
+    "question": "What does HttpClient's observe: 'response' option change?",
+    "options": [
+      "It makes the request synchronous",
+      "It disables interceptors for that request",
+      "It returns a Promise instead of an Observable",
+      "The Observable emits the full HttpResponse with status, headers and body instead of only the body"
+    ],
+    "correctIndex": 3,
+    "explanation": "By default HttpClient emits just the parsed body. observe: 'response' emits the full HttpResponse object; observe: 'events' emits HttpEvent progress events as well.",
+    "docUrl": "https://angular.dev/guide/http",
+    "topics": [
+      "http-client",
+      "observables"
+    ]
+  },
+  {
+    "id": 430,
+    "type": "theoretical",
+    "question": "Why must an interceptor clone a request before modifying its headers?",
+    "options": [
+      "Cloning enables server-side rendering of the request",
+      "HttpRequest objects are frozen by the browser",
+      "HttpRequest is immutable, so modifications require req.clone({...}) returning a new request",
+      "Interceptors cannot receive the original request"
+    ],
+    "correctIndex": 2,
+    "explanation": "HttpRequest treats its fields (including headers and params) as immutable. clone() creates a modified copy that is passed to next.handle(); mutating the original would have no effect.",
+    "docUrl": "https://angular.dev/guide/http/interceptors",
+    "topics": [
+      "interceptors",
+      "http-client"
+    ]
+  },
+  {
+    "id": 431,
+    "type": "theoretical",
+    "question": "What does provideHttpClient(withFetch()) change about the backend used by HttpClient?",
+    "options": [
+      "It uses the browser's fetch API instead of the default XMLHttpRequest backend",
+      "It disables interceptors",
+      "It makes requests return Promises",
+      "It only works during SSR"
+    ],
+    "correctIndex": 0,
+    "explanation": "withFetch() swaps the XHR backend for an HttpBackend implemented with fetch. Interceptors and the Observable API behave the same.",
+    "docUrl": "https://angular.dev/guide/http",
+    "topics": [
+      "http-client",
+      "standalone"
+    ]
+  },
+  {
+    "id": 432,
+    "type": "theoretical",
+    "question": "What happens to an in-flight HttpClient request when its subscription is unsubscribed?",
+    "options": [
+      "The request is cancelled and no further values are delivered to that subscriber",
+      "The request continues and its response is cached automatically",
+      "Angular retries it three times",
+      "An error is thrown in the component"
+    ],
+    "correctIndex": 0,
+    "explanation": "HttpClient Observables are cold and tied to the subscription. Unsubscribing aborts the underlying XHR/fetch and completes the stream, which is why takeUntilDestroyed prevents stray callbacks after destroy.",
+    "docUrl": "https://angular.dev/guide/http",
+    "topics": [
+      "http-client",
+      "rxjs",
+      "observables"
+    ]
+  },
+  {
+    "id": 433,
+    "type": "theoretical",
+    "question": "What does the Angular CLI schematic system do when you run a generate command?",
+    "options": [
+      "It runs a schematic: a program that creates or modifies project files according to templates and options",
+      "It compiles the application for production",
+      "It starts the dev server",
+      "It generates the route table from components"
+    ],
+    "correctIndex": 0,
+    "explanation": "Schematics are reusable file-transformation programs. ng generate component runs the component schematic, applying templates and CLI options to scaffold files.",
+    "docUrl": "https://angular.dev/tools/cli",
+    "topics": [
+      "angular-cli"
+    ]
+  },
+  {
+    "id": 434,
+    "type": "theoretical",
+    "question": "What does ng generate module feature --route feature do differently from plain ng generate module feature?",
+    "options": [
+      "It makes the module standalone automatically",
+      "It also creates a routing module for the feature and registers a lazy route for it in the app routes",
+      "It generates a component named FeatureComponent",
+      "It adds the module to index.html"
+    ],
+    "correctIndex": 1,
+    "explanation": "Passing --route scaffolds a feature routing module and wires a lazy loadChildren entry in the application routes. Without the flag, only the plain NgModule shell is created.",
+    "docUrl": "https://angular.dev/tools/cli",
+    "topics": [
+      "angular-cli",
+      "lazy-loading",
+      "routing"
+    ]
+  },
+  {
+    "id": 435,
+    "type": "theoretical",
+    "question": "In Angular's workspace configuration, what do the projects and targets sections of angular.json describe?",
+    "options": [
+      "Only UI theme colors",
+      "The list of installed npm packages",
+      "HTTP proxy routes",
+      "Projects are the applications/libraries in the workspace; targets are commands (build, serve, test) with their builders and options"
+    ],
+    "correctIndex": 3,
+    "explanation": "angular.json declares each project and its architect targets such as build and serve, each pointing at a builder with options and configurations like production.",
+    "docUrl": "https://angular.dev/tools/cli",
+    "topics": [
+      "angular-cli",
+      "standalone"
+    ]
+  },
+  {
+    "id": 436,
+    "type": "theoretical",
+    "question": "What does enabling autoDetectChanges in a TestBed test do?",
+    "options": [
+      "It makes TestBed run change detection automatically after async work stabilizes, instead of manual detectChanges() calls",
+      "It renders the component without TestBed configuration",
+      "It replaces the need for assertions",
+      "It enables SSR in tests"
+    ],
+    "correctIndex": 0,
+    "explanation": "With autoDetectChanges enabled, TestBed triggers change detection after zone tasks stabilize, so tests do not need explicit fixture.detectChanges() at every step. Manual calls still work.",
+    "docUrl": "https://angular.dev/guide/testing",
+    "topics": [
+      "testing",
+      "change-detection"
+    ]
+  },
+  {
+    "id": 437,
+    "type": "theoretical",
+    "question": "What is the main difference between fakeAsync (virtual time) and waiting for real async completion in tests?",
+    "options": [
+      "fakeAsync replaces timers and microtasks with a virtual clock that tick() advances synchronously",
+      "fakeAsync runs code on the server",
+      "Real async tests cannot use HttpClient",
+      "fakeAsync disables change detection"
+    ],
+    "correctIndex": 0,
+    "explanation": "fakeAsync patches setTimeout and interval into a mock scheduler; tick(ms) runs due callbacks immediately without real waiting. Tests for debounce timers typically need this control.",
+    "docUrl": "https://angular.dev/guide/testing",
+    "topics": [
+      "testing",
+      "rxjs"
+    ]
+  },
+  {
+    "id": 438,
+    "type": "theoretical",
+    "question": "What does HttpTestingController.verify() assert at the end of a test?",
+    "options": [
+      "That no HTTP requests were made that the test did not expect or flush",
+      "That every expected request used a specific header",
+      "That the service returned an Observable",
+      "That the TestBed was configured with imports"
+    ],
+    "correctIndex": 0,
+    "explanation": "verify() fails the test if there are outstanding mock requests that were never matched with expectOne, expectNone or match. It catches requests leaking past the end of a spec.",
+    "docUrl": "https://angular.dev/guide/testing",
+    "topics": [
+      "testing",
+      "http-client"
+    ]
+  },
+  {
+    "id": 439,
+    "type": "theoretical",
+    "question": "Why should NgRx actions carry plain serializable payloads?",
+    "options": [
+      "Because reducers can only receive primitives",
+      "Actions are recorded and replayed by DevTools; functions or class instances break time-travel and serialization",
+      "Because createAction requires JSON",
+      "Because effects cannot handle objects"
+    ],
+    "correctIndex": 1,
+    "explanation": "NgRx treats actions as serializable events in the store history. Keeping payloads as plain data enables Redux DevTools time-travel and avoids stale references to mutable objects.",
+    "docUrl": "https://angular.dev/guide/state-management",
+    "topics": [
+      "ngrx",
+      "state-management"
+    ]
+  },
+  {
+    "id": 440,
+    "type": "theoretical",
+    "question": "What does a memoized selector in NgRx (createSelector) guarantee?",
+    "options": [
+      "It caches actions in localStorage",
+      "Its projector function re-runs only when one of its input selector results changes",
+      "It runs the reducer for every action",
+      "It subscribes to the store for you"
+    ],
+    "correctIndex": 1,
+    "explanation": "createSelector memoizes on its inputs: if the selected slices are unchanged by reference, the previous result is returned without re-running the projector. This keeps derived data cheap and referentially stable.",
+    "docUrl": "https://angular.dev/guide/state-management",
+    "topics": [
+      "ngrx",
+      "state-management",
+      "computed-signals"
+    ]
+  },
+  {
+    "id": 441,
+    "type": "theoretical",
+    "question": "What is the role of a [@trigger] binding value in a template element?",
+    "options": [
+      "It disables the animation for that element",
+      "It adds a CSS class with the trigger name",
+      "It binds a form control to the animation",
+      "It names the animation trigger state that the element's transitions are matched against"
+    ],
+    "correctIndex": 3,
+    "explanation": "Writing [@fade]=\"state\" connects the element to the fade trigger; the expression value selects which state() and transition() definitions apply.",
+    "docUrl": "https://angular.dev/guide/animations",
+    "topics": [
+      "animations",
+      "templates"
+    ]
+  },
+  {
+    "id": 442,
+    "type": "theoretical",
+    "question": "What do query() and stagger() inside an Angular animation control?",
+    "options": [
+      "query() selects child elements for keyframes, and stagger() offsets their animation delays sequentially",
+      "They preload lazy components",
+      "They order route guards",
+      "They batch HTTP requests"
+    ],
+    "correctIndex": 0,
+    "explanation": "query(':enter') collects entering child elements and applies the following steps to each; wrapping them in stagger('50ms', ...) delays each successive element's animation by 50ms.",
+    "docUrl": "https://angular.dev/guide/animations",
+    "topics": [
+      "animations",
+      "templates"
+    ]
+  },
+  {
+    "id": 443,
+    "type": "theoretical",
+    "question": "What is hydration mismatch risk in SSR, and how do developers usually avoid it?",
+    "options": [
+      "Mismatch is impossible because SSR disables change detection",
+      "If server-rendered DOM differs from the client's initial render, hydration can fail; guard browser-only code with isPlatformBrowser checks",
+      "Developers must render everything twice manually",
+      "Hydration only mismatches routes, not templates"
+    ],
+    "correctIndex": 1,
+    "explanation": "Hydration reuses server DOM and expects the client's first render to produce the same structure. Using PLATFORM_ID and isPlatformBrowser for browser-only APIs keeps the initial client render aligned with the server HTML.",
+    "docUrl": "https://angular.dev/guide/ssr",
+    "topics": [
+      "ssr",
+      "components"
+    ]
+  },
+  {
+    "id": 444,
+    "type": "theoretical",
+    "question": "What does TransferState do in a server-rendered Angular application?",
+    "options": [
+      "It transfers routes between server and client routers",
+      "It carries data fetched on the server (for example HTTP responses) over to the client so it is not refetched during hydration",
+      "It stores form state in cookies",
+      "It synchronizes WebSocket messages"
+    ],
+    "correctIndex": 1,
+    "explanation": "During SSR, HttpClient can store eligible responses in TransferState; on the client the same requests are served from that cache instead of hitting the network again during hydration.",
+    "docUrl": "https://angular.dev/guide/ssr",
+    "topics": [
+      "ssr",
+      "http-client",
+      "state-management"
+    ]
+  },
+  {
+    "id": 445,
+    "type": "theoretical",
+    "question": "What does the Angular DevTools profiler record?",
+    "options": [
+      "HTTP request timings only",
+      "The router's navigation history",
+      "Change-detection runs per component: how often each component was checked and how long frames took",
+      "Compiled template sizes"
+    ],
+    "correctIndex": 2,
+    "explanation": "The profiler captures change-detection execution over a recording session, highlighting components checked frequently or expensively — useful for spotting OnPush misses and unnecessary checks.",
+    "docUrl": "https://angular.dev/tools/devtools",
+    "topics": [
+      "devtools",
+      "change-detection"
+    ]
+  },
+  {
+    "id": 446,
+    "type": "theoretical",
+    "question": "How can Angular DevTools help when a directive does not seem to apply?",
+    "options": [
+      "It automatically adds the directive to the element",
+      "Its directive inspector shows directives present on the selected element with their inputs and state",
+      "It compiles templates in the browser",
+      "It lists all CSS classes in the app"
+    ],
+    "correctIndex": 1,
+    "explanation": "Selecting an element in DevTools lists the component and directives Angular created for it, with expandable properties. If your directive is absent from that list, the selector or import wiring is wrong.",
+    "docUrl": "https://angular.dev/tools/devtools",
+    "topics": [
+      "devtools",
+      "directives"
+    ]
+  },
+  {
+    "id": 447,
+    "type": "theoretical",
+    "question": "In template-driven forms, when does an NgModel control become touched or dirty?",
+    "options": [
+      "Touched after the user blurs the field or it is marked; dirty after the user edits the value",
+      "Touched only on submit",
+      "Dirty when the component property changes from code",
+      "Both are set when the form is reset"
+    ],
+    "correctIndex": 0,
+    "explanation": "Template-driven controls track interaction like reactive ones: user typing sets dirty, leaving the field sets touched. Programmatically changing the backing property updates the value but not dirty.",
+    "docUrl": "https://angular.dev/guide/forms",
+    "topics": [
+      "template-driven-forms",
+      "forms"
+    ]
+  },
+  {
+    "id": 448,
+    "type": "theoretical",
+    "question": "What does a non-nullable FormControl change about reactive form value types?",
+    "options": [
+      "It forces all validators to run synchronously",
+      "Its value type excludes null, and reset() requires or reuses an initial value instead of accepting null",
+      "It makes every control required",
+      "It disables patchValue on the group"
+    ],
+    "correctIndex": 1,
+    "explanation": "A non-nullable FormControl<T> reports value: T instead of T | null, so expressions get precise types. reset() then needs a value (or falls back to the initial value) rather than accepting null.",
+    "docUrl": "https://angular.dev/guide/reactive-forms",
+    "topics": [
+      "reactive-forms",
+      "forms"
+    ]
+  },
+  {
+    "id": 449,
+    "type": "theoretical",
+    "question": "What does Validators.compose([v1, v2]) produce?",
+    "options": [
+      "A validator that passes if any child passes",
+      "A single validator that runs both and merges their error objects, returning null if both pass",
+      "An async validator",
+      "A FormGroup containing two controls"
+    ],
+    "correctIndex": 1,
+    "explanation": "compose combines validator functions into one; errors from all failing validators are merged into a single ValidationErrors object.",
+    "docUrl": "https://angular.dev/guide/forms/validation",
+    "topics": [
+      "validators",
+      "reactive-forms"
+    ]
+  },
+  {
+    "id": 450,
+    "type": "theoretical",
+    "question": "When are async validators on a FormControl executed relative to synchronous validators?",
+    "options": [
+      "Async validators always run first",
+      "Only after synchronous validators pass; if sync validation already fails, async validators are skipped",
+      "Async validators run only on submit",
+      "They run in parallel in a random order"
+    ],
+    "correctIndex": 1,
+    "explanation": "Angular runs sync validators first; if they produce errors, the control is INVALID and async validators do not run. When sync passes, async validators run and the status becomes PENDING until they resolve.",
+    "docUrl": "https://angular.dev/guide/forms/validation",
+    "topics": [
+      "validators",
+      "reactive-forms",
+      "forms"
+    ]
+  },
+  {
+    "id": 451,
+    "type": "practical",
+    "question": "Given items = [{ id: 2, name: 'b' }, { id: 1, name: 'a' }] and this template:\n\n```\n@for (item of items; track item.id) { <span>{{ item.name }}</span> }\n```\n\nWhat renders?",
+    "options": [
+      "a then b",
+      "An error because ids must be sorted",
+      "b then a",
+      "1 then 2"
+    ],
+    "correctIndex": 2,
+    "explanation": "@for iterates in array order and uses track item.id only to identity-match views across updates. The rendered order follows the array: b first, then a.",
+    "docUrl": "https://angular.dev/guide/templates/control-flow",
+    "topics": [
+      "control-flow",
+      "templates"
+    ]
+  },
+  {
+    "id": 452,
+    "type": "practical",
+    "question": "Given this template with user = { name: 'Ada' }:\n\n```\n@let displayName = user.name.toUpperCase();\n<p>{{ displayName }}</p><p>{{ displayName }}</p>\n```\n\nWhat renders in both paragraphs?",
+    "options": [
+      "Ada in the first and ADA in the second",
+      "An error because @let must wrap elements",
+      "The literal text displayName",
+      "ADA"
+    ],
+    "correctIndex": 3,
+    "explanation": "@let declares a template-local alias for an expression, evaluated in the current view. displayName is 'ADA' everywhere it is referenced in that scope.",
+    "docUrl": "https://angular.dev/guide/templates/control-flow",
+    "topics": [
+      "templates",
+      "control-flow"
+    ]
+  },
+  {
+    "id": 453,
+    "type": "practical",
+    "question": "Given message = 'Hello World' and this template:\n\n```\n{{ message | lowercase | slice:0:5 }}\n```\n\nWhat renders?",
+    "options": [
+      "Hello",
+      " hello",
+      "HELLO",
+      "hello"
+    ],
+    "correctIndex": 3,
+    "explanation": "Pipes chain left to right: lowercase produces 'hello world', then slice:0:5 keeps the first five characters 'hello'.",
+    "docUrl": "https://angular.dev/guide/pipes",
+    "topics": [
+      "pipes",
+      "templates"
+    ]
+  },
+  {
+    "id": 454,
+    "type": "practical",
+    "question": "Given this template renders in the en-US locale:\n\n```\n{{ '2026-06-15T23:30:00Z' | date:'yyyy-MM-dd HH:mm':'UTC' }}\n```\n\nWhat text appears?",
+    "options": [
+      "2026-06-15 19:30",
+      "2026-06-16 23:30",
+      "2026-06-15 23:30",
+      "An error because date needs a Date object"
+    ],
+    "correctIndex": 2,
+    "explanation": "The date pipe accepts ISO strings and converts the instant to the given UTC time zone before formatting with the pattern. 23:30 UTC on 15 June formats exactly as shown.",
+    "docUrl": "https://angular.dev/guide/pipes",
+    "topics": [
+      "pipes",
+      "templates"
+    ]
+  },
+  {
+    "id": 455,
+    "type": "practical",
+    "question": "Given amount = 7.5 and this template:\n\n```\n{{ amount | currency:'USD':'symbol':'1.0-0' }}\n```\n\nWhat renders in en-US?",
+    "options": [
+      "$8",
+      "$7.50",
+      "USD7",
+      "$7"
+    ],
+    "correctIndex": 0,
+    "explanation": "digitsInfo '1.0-0' means at least one integer digit and zero fraction digits. 7.5 rounds to 8, shown with the $ symbol and no decimals.",
+    "docUrl": "https://angular.dev/guide/pipes",
+    "topics": [
+      "pipes",
+      "templates"
+    ]
+  },
+  {
+    "id": 456,
+    "type": "practical",
+    "question": "Given this code and template:\n\n```\nconst status$ = new Subject<string>();\nTemplate: {{ status$ | async }}\nstatus$.next('Ready');\n```\n\nWhat does the template show after the emission?",
+    "options": [
+      "Ready",
+      "Nothing until the Subject completes",
+      "The text 'undefined'",
+      "An error because async needs BehaviorSubject"
+    ],
+    "correctIndex": 0,
+    "explanation": "The async pipe subscribes and renders each emission; 'Ready' is shown as soon as the Subject emits it. It does not require a BehaviorSubject or completion.",
+    "docUrl": "https://angular.dev/guide/pipes",
+    "topics": [
+      "pipes",
+      "observables"
+    ]
+  },
+  {
+    "id": 457,
+    "type": "practical",
+    "question": "Given grade = 'B' and this template:\n\n```\n<div [ngSwitch]=\"grade\">\n  <span *ngSwitchCase=\"'A'\">Excellent</span>\n  <span *ngSwitchCase=\"'B'\">Good</span>\n  <span *ngSwitchDefault>Other</span>\n</div>\n```\n\nWhat renders?",
+    "options": [
+      "Excellent",
+      "Other",
+      "All three spans",
+      "Good"
+    ],
+    "correctIndex": 3,
+    "explanation": "ngSwitch renders the *ngSwitchCase whose value strictly equals the switch expression. 'B' matches the second case, so only Good appears.",
+    "docUrl": "https://angular.dev/guide/structural-directives",
+    "topics": [
+      "structural-directives",
+      "templates",
+      "control-flow"
+    ]
+  },
+  {
+    "id": 458,
+    "type": "practical",
+    "question": "Given this template:\n\n```\n<ng-template #row let-value=\"val\">{{ value }}</ng-template>\n<ng-container *ngTemplateOutlet=\"row; context: { val: 'loaded' }\"></ng-container>\n```\n\nWhat renders?",
+    "options": [
+      "An empty outlet because context needs let- on the host",
+      "loaded",
+      "The literal text val",
+      "An error because ngTemplateOutlet cannot pass strings"
+    ],
+    "correctIndex": 1,
+    "explanation": "ngTemplateOutlet instantiates #row with the given context object. The template's let-value=\"val\" binds the context's val entry, so 'loaded' renders.",
+    "docUrl": "https://angular.dev/guide/structural-directives",
+    "topics": [
+      "structural-directives",
+      "templates"
+    ]
+  },
+  {
+    "id": 459,
+    "type": "practical",
+    "question": "Given this custom structural directive host:\n\n```\n<ng-template appRepeat [appRepeatTimes]=\"2\"><li>Item</li></ng-template>\nAnd the directive calls viewContainer.createEmbeddedView(templateRef) twice in ngOnChanges first-time setup. How many <li> elements appear?\n```",
+    "options": [
+      "1, because embedded views share one copy",
+      "2",
+      "0, because createEmbeddedView needs ng-content",
+      "An error because structural directives cannot repeat templates"
+    ],
+    "correctIndex": 1,
+    "explanation": "Each createEmbeddedView call from the same TemplateRef creates an independent embedded view. Two calls render two copies of the <li>.",
+    "docUrl": "https://angular.dev/guide/structural-directives",
+    "topics": [
+      "structural-directives",
+      "directives"
+    ]
+  },
+  {
+    "id": 460,
+    "type": "practical",
+    "question": "Given this template:\n\n```\n<ng-container *ngIf=\"isLoading; else readyTemplate\">Loading</ng-container>\n<ng-template #readyTemplate>Ready</ng-template>\nWith isLoading = false, what renders?\n```",
+    "options": [
+      "Loading (the ng-container text is not itself rendered)",
+      "Both Loading and Ready",
+      "An error because else needs *ngIf on a real element",
+      "Ready"
+    ],
+    "correctIndex": 3,
+    "explanation": "ng-container renders no DOM element of its own; its content shows only when the condition is true. With false, the else template #readyTemplate is instantiated and shows Ready.",
+    "docUrl": "https://angular.dev/guide/templates",
+    "topics": [
+      "templates",
+      "structural-directives"
+    ]
+  },
+  {
+    "id": 461,
+    "type": "practical",
+    "question": "Given this FormBuilder setup:\n\n```\nconst form = fb.group({ email: fb.control('', [Validators.required]), age: fb.control(0) });\n```\n\nWhat is form.valid initially?",
+    "options": [
+      "true, because fb.control defaults to valid",
+      "An exception because fb.control needs nonNullable",
+      "false, because the required email control is empty",
+      "true until email is touched"
+    ],
+    "correctIndex": 2,
+    "explanation": "The required email control starts empty, so it is invalid and the group is invalid. Builder helpers do not change validator semantics.",
+    "docUrl": "https://angular.dev/guide/reactive-forms",
+    "topics": [
+      "reactive-forms",
+      "forms"
+    ]
+  },
+  {
+    "id": 462,
+    "type": "practical",
+    "question": "Given a required control that is untouched and invalid, with this template logic:\n\n```\n@if (control.touched && control.invalid) { <p>Required</p> }\n```\n\nWhat renders before any interaction?",
+    "options": [
+      "Nothing",
+      "Required",
+      "The control's value",
+      "An error because touched is read-only"
+    ],
+    "correctIndex": 0,
+    "explanation": "The @if condition requires touched to be true. A pristine untouched invalid control therefore shows no error message yet.",
+    "docUrl": "https://angular.dev/guide/reactive-forms",
+    "topics": [
+      "reactive-forms",
+      "validators",
+      "forms"
+    ]
+  },
+  {
+    "id": 463,
+    "type": "practical",
+    "question": "Given this nested array setup:\n\n```\nconst order = new FormGroup({ lines: new FormArray([new FormControl('pen')]) });\n(order.get('lines') as FormArray).push(new FormControl('book'));\n```\n\nWhat is order.value?",
+    "options": [
+      "{ lines: ['pen'] }",
+      "['pen', 'book']",
+      "{ lines: ['pen', 'book'] }",
+      "{ lines: 'penbook' }"
+    ],
+    "correctIndex": 2,
+    "explanation": "pushing a control into the lines FormArray appends it to the nested group value. The group's value is an object whose lines array is ['pen', 'book'].",
+    "docUrl": "https://angular.dev/guide/reactive-forms",
+    "topics": [
+      "reactive-forms",
+      "forms"
+    ]
+  },
+  {
+    "id": 464,
+    "type": "practical",
+    "question": "Given this template-driven input:\n\n```\n<input name=\"query\" [(ngModel)]=\"query\" (ngModelChange)=\"query = $event.trim()\">\nThe user types '  hi  ' (with spaces). What is query afterwards?\n```",
+    "options": [
+      "'hi'",
+      "'  hi  ' unchanged",
+      "undefined because ngModelChange is read-only",
+      "An error because two handlers cannot share ngModel"
+    ],
+    "correctIndex": 0,
+    "explanation": "ngModelChange emits on every keystroke-level update, and the handler trims the emitted string into query. Two-way ngModel plus an explicit ngModelChange handler is a supported combination.",
+    "docUrl": "https://angular.dev/guide/forms",
+    "topics": [
+      "template-driven-forms",
+      "forms",
+      "data-binding"
+    ]
+  },
+  {
+    "id": 465,
+    "type": "practical",
+    "question": "Given this template:\n\n```\n<a [routerLink]=\"['/search']\" [queryParams]=\"{ q: term, page: 1 }\">Go</a>\nWith term = 'angular', what href does the link produce?\n```",
+    "options": [
+      "/search/angular?page=1",
+      "/search (queryParams are ignored)",
+      "angular*q=1",
+      "/search?q=angular&page=1"
+    ],
+    "correctIndex": 3,
+    "explanation": "routerLink builds the path from the array, and queryParams appends encoded query-string entries. The resulting URL is /search?q=angular&page=1.",
+    "docUrl": "https://angular.dev/guide/routing",
+    "topics": [
+      "routing",
+      "templates"
+    ]
+  },
+  {
+    "id": 466,
+    "type": "practical",
+    "question": "Given a component activated at /product/9 and this code in ngOnInit:\n\n```\nconst id = this.route.snapshot.paramMap.get('id');\n```\n\nWhat is id?",
+    "options": [
+      "9 (a number)",
+      "'9' (a string)",
+      "undefined until paramMap emits",
+      "The whole snapshot"
+    ],
+    "correctIndex": 1,
+    "explanation": "snapshot.paramMap gives the current route parameters synchronously as strings. It is a point-in-time read, unlike the paramMap Observable that emits on later navigations.",
+    "docUrl": "https://angular.dev/guide/routing",
+    "topics": [
+      "routing",
+      "observables"
+    ]
+  },
+  {
+    "id": 467,
+    "type": "practical",
+    "question": "Given this guard:\n\n```\nexport const checkoutGuard: CanActivateFn = () => inject(AuthService).user$.pipe(map(user => user ? true : inject(Router).parseUrl('/login')));\n```\n\nFor a logged-out user, what happens?",
+    "options": [
+      "Navigation is blocked with no redirect",
+      "Navigation is redirected to /login when the auth stream emits null user",
+      "Navigation succeeds after the stream completes",
+      "The guard function throws an injection error"
+    ],
+    "correctIndex": 1,
+    "explanation": "Returning a UrlTree from a guard redirects instead of cancelling. Here map turns a null user into parseUrl('/login'), so the router navigates there; a logged-in user yields true and activation proceeds.",
+    "docUrl": "https://angular.dev/guide/routing/route-guards",
+    "topics": [
+      "guards",
+      "routing",
+      "rxjs"
+    ]
+  },
+  {
+    "id": 468,
+    "type": "practical",
+    "question": "Given this code:\n\n```\nthis.http.post<{ id: number }>('/api/users', { name: 'Ada' }).subscribe(res => console.log(res.id));\nThe server responds 201 with JSON body { \"id\": 5 }. What is logged, and what body was sent?\n```",
+    "options": [
+      "201, with no body sent",
+      "{ id: 5 } object printed, and query string name=Ada",
+      "An error because post needs HttpHeaders",
+      "5, with request body { name: 'Ada' } as JSON"
+    ],
+    "correctIndex": 3,
+    "explanation": "post sends the object serialized as JSON by default and emits the parsed response body. res.id is therefore 5.",
+    "docUrl": "https://angular.dev/guide/http",
+    "topics": [
+      "http-client",
+      "observables"
+    ]
+  },
+  {
+    "id": 469,
+    "type": "practical",
+    "question": "Given this interceptor:\n\n```\nexport const tenantInterceptor: HttpInterceptorFn = (req, next) =>\n  next(req.clone({ url: req.url + '?tenant=acme' }));\nA service calls http.get('/api/items'). What URL is requested?\n```",
+    "options": [
+      "/api/items?tenant=acme&tenant=acme",
+      "/api/items (url is read-only)",
+      "An error because clone cannot change url",
+      "/api/items?tenant=acme"
+    ],
+    "correctIndex": 3,
+    "explanation": "clone() can replace the url (or add params via HttpParams). The cloned request with the tenant query appended is what reaches the backend.",
+    "docUrl": "https://angular.dev/guide/http/interceptors",
+    "topics": [
+      "interceptors",
+      "http-client"
+    ]
+  },
+  {
+    "id": 470,
+    "type": "practical",
+    "question": "Given this code:\n\n```\nthis.http.get('/api/flaky').pipe(retry(2)).subscribe({ next: v => console.log('ok'), error: () => console.log('failed') });\n```\n\nThe server fails twice with 500, then succeeds. What is logged?",
+    "options": [
+      "ok",
+      "failed",
+      "ok, ok",
+      "Nothing, because retry needs catchError first"
+    ],
+    "correctIndex": 0,
+    "explanation": "retry(2) resubscribes to the cold HttpClient Observable up to two more times after errors. The third attempt succeeds, so next logs 'ok' once and no error reaches the subscriber.",
+    "docUrl": "https://angular.dev/guide/http",
+    "topics": [
+      "http-client",
+      "rxjs",
+      "observables"
+    ]
+  },
+  {
+    "id": 471,
+    "type": "practical",
+    "question": "Given a root-provided CounterService and this parent component:\n\n```\n@Component({ standalone: true, providers: [CounterService], template: '<app-child></app-child><app-child></app-child>' })\n```\n\nBoth children inject CounterService. How many instances do they share?",
+    "options": [
+      "One instance scoped to that parent component (shared by both children)",
+      "Two instances, one per child",
+      "Zero, because providers shadow root entirely",
+      "One global root instance shared app-wide"
+    ],
+    "correctIndex": 0,
+    "explanation": "A provider listed on a component creates an instance in that component's injector scope. Descendant children share that scoped instance, distinct from the root singleton used elsewhere.",
+    "docUrl": "https://angular.dev/guide/di",
+    "topics": [
+      "dependency-injection",
+      "services",
+      "components"
+    ]
+  },
+  {
+    "id": 472,
+    "type": "practical",
+    "question": "Given this child input:\n\n```\nwidth = input(0, { transform: numberAttribute });\nAnd parent template: <app-box width=\"42px\"></app-box>\nWhat is width() inside the child?\n```",
+    "options": [
+      "42",
+      "'42px'",
+      "An error because numberAttribute needs a binding",
+      "NaN"
+    ],
+    "correctIndex": 3,
+    "explanation": "numberAttribute converts the incoming value with Number(value). Number('42px') is NaN because the whole string must be numeric, so width() is NaN; a plain width=\"42\" would give 42.",
+    "docUrl": "https://angular.dev/tutorials/learn-angular/7-inputs-and-outputs",
+    "topics": [
+      "inputs-outputs",
+      "decorators",
+      "signals"
+    ]
+  },
+  {
+    "id": 473,
+    "type": "practical",
+    "question": "Given this child:\n\n```\nprice = input.required<number>();\ntotal = computed(() => this.price() * 2);\nAnd the parent binds [price]=\"10\", then later changes it to 15. What does total() return after the change?\n```",
+    "options": [
+      "20, because computed only runs once",
+      "undefined, because inputs cannot feed computed",
+      "10",
+      "30"
+    ],
+    "correctIndex": 3,
+    "explanation": "Computed signals track the input signals they read. When price changes to 15, total recomputes and returns 30.",
+    "docUrl": "https://angular.dev/guide/signals/computed",
+    "topics": [
+      "computed-signals",
+      "signals",
+      "inputs-outputs"
+    ]
+  },
+  {
+    "id": 474,
+    "type": "practical",
+    "question": "Given this code:\n\n```\nconst theme = signal('light');\nconst log: string[] = [];\neffect(() => { log.push(theme()); untracked(() => log.push('seen')); });\nAssuming an initial flush, then theme.set('dark') and another flush, what is log?\n```",
+    "options": [
+      "['light', 'seen']",
+      "['light', 'seen', 'dark', 'seen']",
+      "['dark', 'seen']",
+      "['light', 'dark']"
+    ],
+    "correctIndex": 1,
+    "explanation": "Reading theme() tracks it, so the effect runs initially and again after set('dark'). The untracked push does not add a dependency but still executes each run, giving both entries per run.",
+    "docUrl": "https://angular.dev/guide/effects",
+    "topics": [
+      "effects",
+      "signals"
+    ]
+  },
+  {
+    "id": 475,
+    "type": "practical",
+    "question": "Given a child component with a projected badge:\nParent: <app-card><span #badge>New</span></app-card>\n\n```\nChild: badge = contentChild<ElementRef>('badge');\nIn ngAfterContentInit, console.log(this.badge()?.nativeElement.textContent);\n```\n\nWhat is logged?",
+    "options": [
+      "undefined, because projected content is not queryable",
+      "'New'",
+      "The element's HTML tag name 'span'",
+      "An error because contentChild needs @ContentChild"
+    ],
+    "correctIndex": 1,
+    "explanation": "contentChild queries projected light-DOM content and resolves before ngAfterContentInit. The #badge span was projected by the parent, so its textContent 'New' is logged.",
+    "docUrl": "https://angular.dev/guide/components/viewchild",
+    "topics": [
+      "viewchild",
+      "content-projection",
+      "lifecycle-hooks"
+    ]
+  },
+  {
+    "id": 476,
+    "type": "practical",
+    "question": "Given a component class that logs in its constructor and in ngOnChanges, ngOnInit and ngDoCheck, created by a parent binding [title] on first render:\nWhat order is logged for the first render?",
+    "options": [
+      "ngOnInit, constructor, ngDoCheck, ngOnChanges",
+      "ngDoCheck, ngOnInit, constructor, ngOnChanges",
+      "constructor, ngOnChanges, ngOnInit, ngDoCheck",
+      "constructor, ngOnInit, ngDoCheck, ngOnChanges"
+    ],
+    "correctIndex": 2,
+    "explanation": "The instance is constructed first, then the initial input binding fires ngOnChanges, then ngOnInit runs once, and ngDoCheck runs on the same first check pass.",
+    "docUrl": "https://angular.dev/guide/lifecycle-hooks",
+    "topics": [
+      "lifecycle-hooks",
+      "inputs-outputs"
+    ]
+  },
+  {
+    "id": 477,
+    "type": "practical",
+    "question": "Given this code in a component:\n\n```\nngAfterViewChecked() { this.label = 'changed during check'; }\nTemplate: {{ label }}\n```\n\nWhat is likely to happen in development mode?",
+    "options": [
+      "Nothing, because ngAfterViewChecked runs after rendering safely",
+      "The view updates silently every frame",
+      "ExpressionChangedAfterItHasBeenCheckedError, because the binding changed after it was checked",
+      "ngOnInit runs again to reset label"
+    ],
+    "correctIndex": 2,
+    "explanation": "Writing a bound property in ngAfterViewChecked can make the rendered value differ from what the just-completed check saw. Angular's dev-mode check detects this and throws ExpressionChangedAfterItHasBeenCheckedError.",
+    "docUrl": "https://angular.dev/guide/lifecycle-hooks",
+    "topics": [
+      "lifecycle-hooks",
+      "change-detection"
+    ]
+  },
+  {
+    "id": 478,
+    "type": "practical",
+    "question": "Given this code:\n\n```\nconst subject = new ReplaySubject<number>(2);\nsubject.next(1); subject.next(2); subject.next(3);\nsubject.subscribe(v => console.log(v));\n```\n\nWhat is logged?",
+    "options": [
+      "1, 2, then 3",
+      "2 then 3",
+      "3 only",
+      "Nothing, because ReplaySubject needs a completion first"
+    ],
+    "correctIndex": 1,
+    "explanation": "ReplaySubject(2) buffers the last two emissions. A late subscriber immediately receives the buffered 2 and 3, in order.",
+    "docUrl": "https://angular.dev/guide/rx-library",
+    "topics": [
+      "subjects",
+      "rxjs",
+      "observables"
+    ]
+  },
+  {
+    "id": 479,
+    "type": "practical",
+    "question": "Given this code:\n\n```\nconst subject = new AsyncSubject<string>();\nsubject.subscribe(v => console.log('got', v));\nsubject.next('draft');\nsubject.next('final');\nconsole.log('before complete');\nsubject.complete();\n```\n\nWhat is logged, in order?",
+    "options": [
+      "got draft, got final",
+      "before complete, then got final",
+      "before complete only",
+      "got final, before complete"
+    ],
+    "correctIndex": 1,
+    "explanation": "AsyncSubject emits nothing until complete(), and then only its last value. The synchronous 'before complete' therefore logs first, followed by 'got final'.",
+    "docUrl": "https://angular.dev/guide/rx-library",
+    "topics": [
+      "subjects",
+      "rxjs"
+    ]
+  },
+  {
+    "id": 480,
+    "type": "practical",
+    "question": "Given this stream:\n\n```\nconst searches$ = new Subject<string>();\nsearches$.pipe(switchMap(q => of('results for ' + q))).subscribe(v => console.log(v));\nsearches$.next('a');\nsearches$.next('ab');\n```\n\nWhat is logged?",
+    "options": [
+      "results for ab only",
+      "results for a, results for ab, results for a",
+      "Nothing, because of() is synchronous in switchMap",
+      "results for a, then results for ab"
+    ],
+    "correctIndex": 3,
+    "explanation": "With synchronous inner Observables, each switchMap subscription completes before the next outer value arrives, so both results log. With async inners the first would be cancelled.",
+    "docUrl": "https://angular.dev/guide/rx-library",
+    "topics": [
+      "rxjs",
+      "observables"
+    ]
+  },
+  {
+    "id": 481,
+    "type": "practical",
+    "question": "Given combineLatest sources a$ emitting 1 then 2, and b$ emitting 'x' then 'y', subscribed before any emission:\nWhat combinations are emitted once both have emitted at least once?",
+    "options": [
+      "Only one array at the very end when both complete",
+      "Every value as a flat merged stream",
+      "Nothing until both complete, then one array",
+      "Each new emission from either source re-emits the latest pair: [1,'x'], then [2,'x'] or [1,'y'] depending on order (plus a final pair with the newest of each)"
+    ],
+    "correctIndex": 3,
+    "explanation": "combineLatest waits for every source to emit once, then emits a fresh array whenever any source emits, pairing it with the latest values of the others.",
+    "docUrl": "https://angular.dev/guide/rx-library",
+    "topics": [
+      "rxjs",
+      "observables"
+    ]
+  },
+  {
+    "id": 482,
+    "type": "practical",
+    "question": "Given this code:\n\n```\nforkJoin([of(1), of(2), of(3)]).subscribe(vals => console.log(vals));\n```\n\nWhat is logged?",
+    "options": [
+      "1, 2, 3 as three separate emissions",
+      "[1, 2, 3] as a single array",
+      "An error because forkJoin needs HttpClient",
+      "42 (the sum)"
+    ],
+    "correctIndex": 1,
+    "explanation": "forkJoin emits one array of the last values when all sources complete. With of(1), of(2), of(3) the single emission is [1, 2, 3].",
+    "docUrl": "https://angular.dev/guide/rx-library",
+    "topics": [
+      "rxjs",
+      "observables"
+    ]
+  },
+  {
+    "id": 483,
+    "type": "practical",
+    "question": "Given a search input wired as:\n\n```\nthis.search.valueChanges.pipe(debounceTime(300), distinctUntilChanged()).subscribe(q => this.load(q));\n```\n\nThe user types 'a', then 'an', then 'ang' quickly, pauses, deletes one character, then retypes it after another pause.\nWhen does load run?",
+    "options": [
+      "On every keystroke immediately",
+      "Only after the form is submitted",
+      "Never, because valueChanges needs a button",
+      "Once after the typing pause for 'ang', and again later if the debounced distinct value changes"
+    ],
+    "correctIndex": 3,
+    "explanation": "debounceTime collapses rapid keystrokes into one emission after 300 ms of quiet, and distinctUntilChanged suppresses a later emission equal to the previous debounced value.",
+    "docUrl": "https://angular.dev/guide/rx-library",
+    "topics": [
+      "rxjs",
+      "forms",
+      "reactive-forms"
+    ]
+  },
+  {
+    "id": 484,
+    "type": "practical",
+    "question": "Given this pure pipe and template:\n\n```\n@Pipe({ name: 'summary', standalone: true })\nexport class SummaryPipe { transform(items: string[]) { return items.join(','); } }\nTemplate: {{ items | summary }}\nitems.push('c') runs with no reassignment, then change detection runs again. What does the template show?\n```",
+    "options": [
+      "The new joined string including c",
+      "An error because pipes are impure by default",
+      "An empty string because push mutates the pipe input",
+      "The old joined string, because a pure pipe is not re-run for the same array reference"
+    ],
+    "correctIndex": 3,
+    "explanation": "Pure pipes re-run only when the input reference changes. Pushing into the same array keeps the reference, so the previously computed string stays on screen; assigning items = [...items, 'c'] would refresh it.",
+    "docUrl": "https://angular.dev/guide/pipes",
+    "topics": [
+      "pipes",
+      "change-detection"
+    ]
+  },
+  {
+    "id": 485,
+    "type": "practical",
+    "question": "Given an OnPush component field message = 'before' displayed in its template, and this code:\n\n```\nthis.cdr.detach();\nthis.message = 'after';\nthis.cdr.detectChanges();\n```\n\nWhat does the template show?",
+    "options": [
+      "after, because detectChanges runs the detached subtree manually",
+      "before, because detach disables all rendering",
+      "An error because detectChanges needs reattach first",
+      "Nothing, because detach removes the component from the DOM"
+    ],
+    "correctIndex": 0,
+    "explanation": "detach() removes the subtree from automatic change-detection traversals, but a manual detectChanges() still checks it synchronously. The updated message therefore renders.",
+    "docUrl": "https://angular.dev/guide/change-detection",
+    "topics": [
+      "change-detection",
+      "components"
+    ]
+  },
+  {
+    "id": 486,
+    "type": "practical",
+    "question": "Given this code in a zoned app:\n\n```\nthis.ngZone.runOutsideAngular(() => {\n  setInterval(() => { this.outsideTicks++; }, 1000);\n});\n```\n\nthis.outsideTicks is displayed in the template but never marked. What happens to the displayed value?",
+    "options": [
+      "It updates every second automatically",
+      "Angular throws because runOutsideAngular forbids timers",
+      "It stays stale, because work outside the zone does not trigger change detection",
+      "The component is destroyed after one second"
+    ],
+    "correctIndex": 2,
+    "explanation": "runOutsideAngular keeps the timer from scheduling zone callbacks, so no check is triggered. Mutating outsideTicks changes the field but the view does not refresh until something marks it for check.",
+    "docUrl": "https://angular.dev/guide/zone",
+    "topics": [
+      "zone-js",
+      "change-detection"
+    ]
+  },
+  {
+    "id": 487,
+    "type": "practical",
+    "question": "Given SSR with HttpClient transfer cache enabled and a service that GETs /api/config on both server and client:\nWhat does the client do for that GET during hydration?",
+    "options": [
+      "It always refetches and replaces the server value",
+      "It receives the server-cached response from TransferState without a second network request",
+      "It shows an error because HTTP is client-only",
+      "It posts the cached response back to the server"
+    ],
+    "correctIndex": 1,
+    "explanation": "Eligible GET responses are serialized into TransferState during server rendering. On the client, the same URL is answered from that cache during hydration instead of repeating the request.",
+    "docUrl": "https://angular.dev/guide/ssr",
+    "topics": [
+      "ssr",
+      "http-client"
+    ]
+  },
+  {
+    "id": 488,
+    "type": "practical",
+    "question": "Given this animation inside a list:\n\n```\ntransition('* => *', [\n  query(':enter', style({ opacity: 0 }), { optional: true }),\n  stagger(80, [animate('300ms', style({ opacity: 1 }))])\n])\n```\n\nThree items enter at once. What happens visually?",
+    "options": [
+      "All items animate together with no stagger",
+      "The entering items fade in one after another, delayed by 80ms each",
+      "The list is removed and re-entered",
+      "An error because query needs a trigger name"
+    ],
+    "correctIndex": 1,
+    "explanation": "query(':enter') selects the entering elements, and stagger offsets each child's animation by 80ms, producing a cascading fade-in.",
+    "docUrl": "https://angular.dev/guide/animations",
+    "topics": [
+      "animations",
+      "templates"
+    ]
+  },
+  {
+    "id": 489,
+    "type": "practical",
+    "question": "Given this NgRx effect:\n\n```\nload$ = createEffect(() =>\n  this.actions$.pipe(\n    ofType('[Users] Load'),\n    switchMap(() => this.userService.getAll().pipe(map(users => ({ type: '[Users] Load Success', users })), catchError(() => of({ type: '[Users] Load Fail' }))))\n  ));\nWhat does dispatching('[Users] Load') cause?\n```",
+    "options": [
+      "Only a console log, because effects cannot dispatch",
+      "A call to getAll(), followed by a Success or Fail action dispatched back to the store",
+      "The reducer runs synchronously with the users",
+      "An HTTP request made by the reducer"
+    ],
+    "correctIndex": 1,
+    "explanation": "The effect listens for the Load action, switches to the HTTP Observable, and maps its result into a new action. dispatch: true by default sends Success/Fail actions back through the store.",
+    "docUrl": "https://angular.dev/guide/state-management",
+    "topics": [
+      "ngrx",
+      "state-management",
+      "rxjs"
+    ]
+  },
+  {
+    "id": 490,
+    "type": "practical",
+    "question": "You run: ng generate pipe pipes/percent\nWhat files does the CLI create in a modern standalone project?",
+    "options": [
+      "A percent.component.ts with a template",
+      "A percent.pipe.ts with a standalone @Pipe class named 'percent'",
+      "A route for /percent",
+      "An NgModule declaring PercentPipe in declarations"
+    ],
+    "correctIndex": 1,
+    "explanation": "ng generate pipe scaffolds a PipeTransform class in a <name>.pipe.ts file, standalone by default in current CLI versions, ready to import into a component.",
+    "docUrl": "https://angular.dev/tools/cli",
+    "topics": [
+      "angular-cli",
+      "pipes",
+      "decorators"
+    ]
+  },
+  {
+    "id": 491,
+    "type": "practical",
+    "question": "Given this test:\n\n```\nconst service = TestBed.inject(DataService);\nconst spy = vi.spyOn(service, 'load').mockReturnValue(of('mocked'));\ncomponent.ngOnInit();\nexpect(spy).toHaveBeenCalled();\n```\n\nWhat does the spy assertion verify?",
+    "options": [
+      "That ngOnInit called DataService.load (on the injected singleton instance)",
+      "That the HTTP backend received a request",
+      "That load is a pure function",
+      "That TestBed created two service instances"
+    ],
+    "correctIndex": 0,
+    "explanation": "TestBed.inject returns the instance from the test environment injector — the same singleton the component receives. Spying on it therefore intercepts the component's call and the expectation confirms ngOnInit invoked it.",
+    "docUrl": "https://angular.dev/guide/testing",
+    "topics": [
+      "testing",
+      "services",
+      "dependency-injection"
+    ]
+  },
+  {
+    "id": 492,
+    "type": "practical",
+    "question": "Given this standalone component:\n\n```\n@Component({ standalone: true, imports: [CommonModule], template: '<p *ngIf=\"ready\">Ready</p>' })\nWith ready = true, what renders?\n```",
+    "options": [
+      "A compile error because *ngIf is banned in standalone components",
+      "Ready",
+      "Nothing, because CommonModule is legacy",
+      "The literal text *ngIf"
+    ],
+    "correctIndex": 1,
+    "explanation": "Standalone components can import NgModule classes such as CommonModule to gain their directives. *ngIf from CommonModule then works in this template, and ready = true shows Ready.",
+    "docUrl": "https://angular.dev/guide/standalone",
+    "topics": [
+      "standalone",
+      "modules",
+      "structural-directives"
+    ]
+  },
+  {
+    "id": 493,
+    "type": "practical",
+    "question": "Given this component:\n\n```\n@Component({ selector: 'app-editor', template: '<p>Editing</p>', host: { '(keydown.enter)': 'save()' } })\nexport class EditorComponent { save() { this.saved = true; } }\n```\n\nThe user presses Enter while focused anywhere inside the component host. What happens?",
+    "options": [
+      "Enter is typed into the paragraph text",
+      "The component is destroyed",
+      "An error because host events need @HostListener only",
+      "save() runs and saved becomes true"
+    ],
+    "correctIndex": 3,
+    "explanation": "The host metadata key '(keydown.enter)' registers an event binding on the host element with an Enter key filter. Pressing Enter bubbles to the host and invokes save().",
+    "docUrl": "https://angular.dev/guide/components/host-elements",
+    "topics": [
+      "host-binding",
+      "components",
+      "directives"
+    ]
+  },
+  {
+    "id": 494,
+    "type": "practical",
+    "question": "Given this service:\n\n```\n@Injectable({ providedIn: 'root' })\nexport class PollerService {\n  private intervalId = setInterval(() => this.tick(), 1000);\n  private destroyRef = inject(DestroyRef);\n  constructor() { this.destroyRef.onDestroy(() => clearInterval(this.intervalId)); }\n}\n```\n\nThe root injector is destroyed. What happens?",
+    "options": [
+      "The service is recreated automatically",
+      "The interval callback is cleared on destroy",
+      "The interval runs one final time during SSR",
+      "An error because DestroyRef is component-only"
+    ],
+    "correctIndex": 1,
+    "explanation": "DestroyRef.onDestroy registers teardown for the service's injector scope. When that scope is destroyed, the callback clears the interval, so tick() stops.",
+    "docUrl": "https://angular.dev/guide/lifecycle-hooks",
+    "topics": [
+      "lifecycle-hooks",
+      "services",
+      "dependency-injection"
+    ]
+  },
+  {
+    "id": 495,
+    "type": "practical",
+    "question": "Given this code:\n\n```\nconst threshold = signal(10, { equal: (a, b) => Math.abs(a - b) < 2 });\nconst seen: number[] = [];\neffect(() => seen.push(threshold()));\nAssuming effects flush, threshold.set(11) runs, then threshold.set(20). What is seen?\n```",
+    "options": [
+      "[10, 11, 20]",
+      "[10, 20]",
+      "[10]",
+      "[11, 20]"
+    ],
+    "correctIndex": 1,
+    "explanation": "The custom equal function treats 11 as equal to 10 (difference < 2), so consumers are not notified and the effect does not re-run. Setting 20 differs, updating the signal and re-running the effect.",
+    "docUrl": "https://angular.dev/guide/signals",
+    "topics": [
+      "signals",
+      "computed-signals"
+    ]
+  },
+  {
+    "id": 496,
+    "type": "practical",
+    "question": "Given this parent-child pair:\n\n```\nChild: value = model<string>('');\nParent template: <app-editor [(value)]=\"draft\"></app-editor>, draft = 'start'\nInside the child, value.set('typed') runs. What is draft in the parent afterwards?\n```",
+    "options": [
+      "'start', because parents cannot be written from children",
+      "The model signal object itself",
+      "'typed'",
+      "undefined, because model needs @Output"
+    ],
+    "correctIndex": 2,
+    "explanation": "A model() input is writable and automatically emits a valueChange output when set from inside. Two-way binding [(value)] assigns that emitted 'typed' back to the parent's draft.",
+    "docUrl": "https://angular.dev/guide/signals",
+    "topics": [
+      "signals",
+      "inputs-outputs"
+    ]
+  },
+  {
+    "id": 497,
+    "type": "practical",
+    "question": "Given this code:\n\n```\nconst control = new FormControl('');\nconst values: string[] = [];\ncontrol.valueChanges.subscribe(v => values.push(v));\ncontrol.setValue('a');\ncontrol.setValue('a');\ncontrol.setValue('b');\n```\n\nWhat is values?",
+    "options": [
+      "['a', 'b']",
+      "['a', 'a', 'b']",
+      "['a', 'b', 'b']",
+      "[] because valueChanges needs markAsDirty"
+    ],
+    "correctIndex": 1,
+    "explanation": "valueChanges emits on every setValue call with the default emitEvent: true, even when the new primitive equals the current one. Suppressing duplicates like the second 'a' requires an operator such as distinctUntilChanged().",
+    "docUrl": "https://angular.dev/guide/reactive-forms",
+    "topics": [
+      "reactive-forms",
+      "forms",
+      "observables"
+    ]
+  },
+  {
+    "id": 498,
+    "type": "practical",
+    "question": "Given this template:\n\n```\n@for (user of users; track user.id) {\n  <app-row [user]=\"user\" />\n}\n```\n\nusers is replaced by a new array with the same ids in reverse order, and each app-row is OnPush. What happens to the row components?",
+    "options": [
+      "Every row is destroyed and recreated",
+      "Rows keep their old positions because track is ignored after first render",
+      "Existing row instances are reused and reordered to match the new sequence",
+      "Angular throws a duplicate-key error"
+    ],
+    "correctIndex": 2,
+    "explanation": "Tracking by user.id keys embedded views by identity. Reversing the array reorders the existing row views (whose OnPush inputs receive the same object references) instead of recreating them.",
+    "docUrl": "https://angular.dev/guide/templates/control-flow",
+    "topics": [
+      "control-flow",
+      "components",
+      "change-detection"
+    ]
+  },
+  {
+    "id": 499,
+    "type": "practical",
+    "question": "Given this standalone component:\n\n```\n@Component({ standalone: true, imports: [UpperCasePipe], template: '{{ name | uppercase }}' })\nAnd name = 'ada'. What renders, and what happens if UpperCasePipe is removed from imports?\n```",
+    "options": [
+      "Nothing renders now because pipes need NgModule declarations",
+      "Removing the import only logs a warning",
+      "ada renders unchanged without the pipe",
+      "ADA renders now; removing the import makes the template fail to compile"
+    ],
+    "correctIndex": 3,
+    "explanation": "Importing the standalone UpperCasePipe makes the uppercase pipe available in this template, so 'ada' renders as 'ADA'. Without the import, the unknown pipe is a compile-time error.",
+    "docUrl": "https://angular.dev/guide/standalone",
+    "topics": [
+      "standalone",
+      "pipes",
+      "components"
+    ]
+  },
+  {
+    "id": 500,
+    "type": "practical",
+    "question": "Given an application bootstrapped with provideHttpClient(withInterceptors([authInterceptor, loggingInterceptor])) and a component that calls http.get('/api/me') without subscribing:\nWhat actually happens?",
+    "options": [
+      "Nothing is sent until something subscribes, because HttpClient returns a cold Observable",
+      "The request is sent immediately during bootstrap",
+      "authInterceptor runs once at startup",
+      "The GET is cached and replayed to future subscribers"
+    ],
+    "correctIndex": 0,
+    "explanation": "HttpClient requests are cold: creating the Observable does nothing. The interceptors and backend only run when subscribe() (or async pipe/toSignal) activates the stream.",
+    "docUrl": "https://angular.dev/guide/http",
+    "topics": [
+      "http-client",
+      "interceptors",
+      "observables"
     ]
   }
 ];

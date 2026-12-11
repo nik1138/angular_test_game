@@ -1,4 +1,6 @@
-// Angular questions (zh), from the standalone question bank.
+// Translated from i18n/en.js (standalone question bank).
+// type, topics and correctIndex are identical across locales; docUrl is
+// localized only for MDN pages (en-US -> zh-CN), identical otherwise.
 export const questions = [
   {
     "id": 1,
@@ -900,7 +902,7 @@ export const questions = [
   {
     "id": 51,
     "type": "practical",
-    "question": "当 show 为 false 时，此模板渲染什么？\n@if (show) {\n  <p>Visible</p>\n} @else {\n  <p>Hidden</p>\n}",
+    "question": "当 show 为 false 时，此模板渲染什么？\n\n```\n@if (show) {\n  <p>Visible</p>\n} @else {\n  <p>Hidden</p>\n}\n```",
     "options": [
       "Visible",
       "什么都不渲染",
@@ -918,7 +920,7 @@ export const questions = [
   {
     "id": 52,
     "type": "practical",
-    "question": "当 items 是空数组时，此模板渲染什么？\n@for (item of items; track item) {\n  <li>{{ item }}</li>\n} @empty {\n  <li>None</li>\n}",
+    "question": "当 items 是空数组时，此模板渲染什么？\n\n```\n@for (item of items; track item) {\n  <li>{{ item }}</li>\n} @empty {\n  <li>None</li>\n}\n```",
     "options": [
       "完全没有列表项",
       "文本为 None 的列表项",
@@ -936,7 +938,7 @@ export const questions = [
   {
     "id": 53,
     "type": "practical",
-    "question": "此代码运行后记录什么？\nconst count = signal(2);\nconst doubled = computed(() => count() * 2);\ncount.set(3);\nconsole.log(doubled());",
+    "question": "此代码运行后记录什么？\n\n```\nconst count = signal(2);\nconst doubled = computed(() => count() * 2);\ncount.set(3);\nconsole.log(doubled());\n```",
     "options": [
       "4",
       "6",
@@ -954,7 +956,7 @@ export const questions = [
   {
     "id": 54,
     "type": "practical",
-    "question": "name 变为 Grace 后，此 effect 可记录哪些值？\nconst name = signal('Ada');\neffect(() => console.log(name()));\nname.set('Grace');",
+    "question": "name 变为 Grace 后，此 effect 可记录哪些值？\n\n```\nconst name = signal('Ada');\neffect(() => console.log(name()));\nname.set('Grace');\n```",
     "options": [
       "仅 Grace",
       "仅 Ada",
@@ -972,7 +974,7 @@ export const questions = [
   {
     "id": 55,
     "type": "practical",
-    "question": "在默认 en US 区域设置下，此模板渲染什么？\n{{ '2026-01-02T12:00:00Z' | date : 'yyyy-MM-dd' : 'UTC' }}",
+    "question": "在默认 en US 区域设置下，此模板渲染什么？\n\n```\n{{ '2026-01-02T12:00:00Z' | date : 'yyyy-MM-dd' : 'UTC' }}\n```",
     "options": [
       "2026-01-02",
       "Jan 2, 2026",
@@ -990,7 +992,7 @@ export const questions = [
   {
     "id": 56,
     "type": "practical",
-    "question": "在默认 en US 区域设置下，此模板渲染什么？\n{{ 1234.5 | currency : 'USD' }}",
+    "question": "在默认 en US 区域设置下，此模板渲染什么？\n\n```\n{{ 1234.5 | currency : 'USD' }}\n```",
     "options": [
       "1234.5 USD",
       "$1,234.5",
@@ -1008,7 +1010,7 @@ export const questions = [
   {
     "id": 57,
     "type": "practical",
-    "question": "父组件必须为此组件提供什么？\n@Component({ selector: 'app-child', standalone: true, template: '<p>{{ label() }}</p>' })\nexport class ChildComponent {\n  label = input.required<string>();\n}",
+    "question": "父组件必须为此组件提供什么？\n\n```\n@Component({ selector: 'app-child', standalone: true, template: '<p>{{ label() }}</p>' })\nexport class ChildComponent {\n  label = input.required<string>();\n}\n```",
     "options": [
       "名为 label 的必需服务提供者",
       "必需的 [label] 输入绑定",
@@ -1027,7 +1029,7 @@ export const questions = [
   {
     "id": 58,
     "type": "practical",
-    "question": "哪个父模板绑定接收发出的值？\n@Component({ selector: 'app-child', standalone: true, template: '' })\nexport class ChildComponent {\n  saved = output<string>();\n  save() { this.saved.emit('ok'); }\n}",
+    "question": "哪个父模板绑定接收发出的值？\n\n```\n@Component({ selector: 'app-child', standalone: true, template: '' })\nexport class ChildComponent {\n  saved = output<string>();\n  save() { this.saved.emit('ok'); }\n}\n```",
     "options": [
       "[saved]=onSaved($event)",
       "(saved)=onSaved($event)",
@@ -1045,7 +1047,7 @@ export const questions = [
   {
     "id": 59,
     "type": "practical",
-    "question": "当 isActive 为 true 时渲染什么？\n<div [class.active]='isActive'>Panel</div>",
+    "question": "当 isActive 为 true 时渲染什么？\n\n```\n<div [class.active]='isActive'>Panel</div>\n```",
     "options": [
       "<div class='active'>Panel</div>",
       "<div active>Panel</div>",
@@ -1063,7 +1065,7 @@ export const questions = [
   {
     "id": 60,
     "type": "practical",
-    "question": "当 color 为 red 时，段落有什么样式？\n<p [style.color]='color'>Hi</p>",
+    "question": "当 color 为 red 时，段落有什么样式？\n\n```\n<p [style.color]='color'>Hi</p>\n```",
     "options": [
       "color: blue",
       "color: red",
@@ -1081,7 +1083,7 @@ export const questions = [
   {
     "id": 61,
     "type": "practical",
-    "question": "count 从 0 开始，点击一次后按钮文本是什么？\n<button (click)='count = count + 1'>{{ count }}</button>",
+    "question": "count 从 0 开始，点击一次后按钮文本是什么？\n\n```\n<button (click)='count = count + 1'>{{ count }}</button>\n```",
     "options": [
       "0",
       "表达式源代码 count = count + 1",
@@ -1099,7 +1101,7 @@ export const questions = [
   {
     "id": 62,
     "type": "practical",
-    "question": "当 items 等于 a 和 b 时，此重复模板渲染什么？\n@for (item of items; track $index) {\n  <span>{{ item }}</span>\n}",
+    "question": "当 items 等于 a 和 b 时，此重复模板渲染什么？\n\n```\n@for (item of items; track $index) {\n  <span>{{ item }}</span>\n}\n```",
     "options": [
       "一个包含 a,b 的 span",
       "两个分别包含 a 和 b 的 span",
@@ -1117,7 +1119,7 @@ export const questions = [
   {
     "id": 63,
     "type": "practical",
-    "question": "段落应用了哪些类？\n<p [ngClass]='{ warm: true, cool: false }'>Hi</p>",
+    "question": "段落应用了哪些类？\n\n```\n<p [ngClass]='{ warm: true, cool: false }'>Hi</p>\n```",
     "options": [
       "warm",
       "cool",
@@ -1135,7 +1137,7 @@ export const questions = [
   {
     "id": 64,
     "type": "practical",
-    "question": "此指令应用到元素时做什么？\n@Directive({ selector: '[appHighlight]', standalone: true, host: { '[style.background]': 'background' } })\nexport class HighlightDirective {\n  background = 'yellow';\n}",
+    "question": "此指令应用到元素时做什么？\n\n```\n@Directive({ selector: '[appHighlight]', standalone: true, host: { '[style.background]': 'background' } })\nexport class HighlightDirective {\n  background = 'yellow';\n}\n```",
     "options": [
       "为宿主元素添加黄色背景",
       "创建黄色子 div",
@@ -1153,7 +1155,7 @@ export const questions = [
   {
     "id": 65,
     "type": "practical",
-    "question": "此组件渲染什么？\n@Injectable({ providedIn: 'root' })\nexport class CounterService { value = 0; }\n@Component({ selector: 'app-demo', standalone: true, template: '{{ counter.value }}' })\nexport class DemoComponent {\n  constructor(public counter: CounterService) {}\n}",
+    "question": "此组件渲染什么？\n\n```\n@Injectable({ providedIn: 'root' })\nexport class CounterService { value = 0; }\n@Component({ selector: 'app-demo', standalone: true, template: '{{ counter.value }}' })\nexport class DemoComponent {\n  constructor(public counter: CounterService) {}\n}\n```",
     "options": [
       "undefined",
       "0",
@@ -1172,7 +1174,7 @@ export const questions = [
   {
     "id": 66,
     "type": "practical",
-    "question": "如果 DataService.load 返回 data，此组件初始化时记录什么？\nexport class DemoComponent implements OnInit {\n  private service = inject(DataService);\n  ngOnInit() { console.log(this.service.load()); }\n}",
+    "question": "如果 DataService.load 返回 data，此组件初始化时记录什么？\n\n```\nexport class DemoComponent implements OnInit {\n  private service = inject(DataService);\n  ngOnInit() { console.log(this.service.load()); }\n}\n```",
     "options": [
       "undefined",
       "DataService",
@@ -1191,7 +1193,7 @@ export const questions = [
   {
     "id": 67,
     "type": "practical",
-    "question": "此组件中何时记录 init？\nexport class DemoComponent implements OnInit {\n  ngOnInit() { console.log('init'); }\n}",
+    "question": "此组件中何时记录 init？\n\n```\nexport class DemoComponent implements OnInit {\n  ngOnInit() { console.log('init'); }\n}\n```",
     "options": [
       "组件类构造前",
       "仅组件销毁时",
@@ -1209,7 +1211,7 @@ export const questions = [
   {
     "id": 68,
     "type": "practical",
-    "question": "此生命周期方法的主要作用是什么？\nexport class DemoComponent implements OnDestroy {\n  private sub = interval(1000).subscribe(() => console.log('tick'));\n  ngOnDestroy() { this.sub.unsubscribe(); }\n}",
+    "question": "此生命周期方法的主要作用是什么？\n\n```\nexport class DemoComponent implements OnDestroy {\n  private sub = interval(1000).subscribe(() => console.log('tick'));\n  ngOnDestroy() { this.sub.unsubscribe(); }\n}\n```",
     "options": [
       "销毁后才开始记录",
       "组件销毁时停止 interval 订阅",
@@ -1227,7 +1229,7 @@ export const questions = [
   {
     "id": 69,
     "type": "practical",
-    "question": "ngAfterViewInit 中记录什么？\n@Component({ selector: 'app-demo', standalone: true, template: '<input #box>' })\nexport class DemoComponent {\n  box = viewChild<ElementRef<HTMLInputElement>>('box');\n  ngAfterViewInit() { console.log(this.box()?.nativeElement.tagName); }\n}",
+    "question": "ngAfterViewInit 中记录什么？\n\n```\n@Component({ selector: 'app-demo', standalone: true, template: '<input #box>' })\nexport class DemoComponent {\n  box = viewChild<ElementRef<HTMLInputElement>>('box');\n  ngAfterViewInit() { console.log(this.box()?.nativeElement.tagName); }\n}\n```",
     "options": [
       "undefined",
       "INPUT",
@@ -1246,7 +1248,7 @@ export const questions = [
   {
     "id": 70,
     "type": "practical",
-    "question": "投影到此卡片组件的内容是什么？\n@Component({ selector: 'app-card', standalone: true, template: '<section><ng-content></ng-content></section>' })\nexport class CardComponent {}\n用法：\n<app-card><b>Hi</b></app-card>",
+    "question": "投影到此卡片组件的内容是什么？\n\n```\n@Component({ selector: 'app-card', standalone: true, template: '<section><ng-content></ng-content></section>' })\nexport class CardComponent {}\n用法：\n<app-card><b>Hi</b></app-card>\n```",
     "options": [
       "<section><app-card><b>Hi</b></app-card></section>",
       "<section>Hi</section>，且粗体元素被移除",
@@ -1264,7 +1266,7 @@ export const questions = [
   {
     "id": 71,
     "type": "practical",
-    "question": "当 loading 为 true 时生成哪些宿主特性？\n@Component({ selector: 'app-demo', standalone: true, template: '', host: { '[attr.aria-busy]': 'loading', class: 'panel' } })\nexport class DemoComponent {\n  loading = true;\n}",
+    "question": "当 loading 为 true 时生成哪些宿主特性？\n\n```\n@Component({ selector: 'app-demo', standalone: true, template: '', host: { '[attr.aria-busy]': 'loading', class: 'panel' } })\nexport class DemoComponent {\n  loading = true;\n}\n```",
     "options": [
       "class='panel' 和 aria-busy='true'",
       "仅 class='loading'",
@@ -1283,7 +1285,7 @@ export const questions = [
   {
     "id": 72,
     "type": "practical",
-    "question": "关于此组件，哪项说法正确？\n@Component({ selector: 'app-demo', standalone: true, template: '<p>Hi</p>' })\nexport class DemoComponent {}",
+    "question": "关于此组件，哪项说法正确？\n\n```\n@Component({ selector: 'app-demo', standalone: true, template: '<p>Hi</p>' })\nexport class DemoComponent {}\n```",
     "options": [
       "使用前必须在 NgModule 中声明",
       "不能被其他独立组件导入",
@@ -1301,7 +1303,7 @@ export const questions = [
   {
     "id": 73,
     "type": "practical",
-    "question": "此模块中 exports 提供什么？\n@NgModule({ declarations: [DemoComponent], imports: [CommonModule], exports: [DemoComponent] })\nexport class DemoModule {}",
+    "question": "此模块中 exports 提供什么？\n\n```\n@NgModule({ declarations: [DemoComponent], imports: [CommonModule], exports: [DemoComponent] })\nexport class DemoModule {}\n```",
     "options": [
       "使导入 DemoModule 的模块可使用 DemoComponent",
       "使 CommonModule 对 DemoModule 隐藏",
@@ -1319,7 +1321,7 @@ export const questions = [
   {
     "id": 74,
     "type": "practical",
-    "question": "此管道记录什么？\n@Pipe({ name: 'shout', standalone: true })\nexport class ShoutPipe implements PipeTransform {\n  transform(value: string) { return value.toUpperCase(); }\n}\nconsole.log(new ShoutPipe().transform('hi'));",
+    "question": "此管道记录什么？\n\n```\n@Pipe({ name: 'shout', standalone: true })\nexport class ShoutPipe implements PipeTransform {\n  transform(value: string) { return value.toUpperCase(); }\n}\nconsole.log(new ShoutPipe().transform('hi'));\n```",
     "options": [
       "hi",
       "Hi",
@@ -1337,7 +1339,7 @@ export const questions = [
   {
     "id": 75,
     "type": "practical",
-    "question": "当 value$ 发出 Ready 后，async 管道渲染什么？\nvalue$ = of('Ready');\n模板：\n{{ value$ | async }}",
+    "question": "当 value$ 发出 Ready 后，async 管道渲染什么？\n\n```\nvalue$ = of('Ready');\n模板：\n{{ value$ | async }}\n```",
     "options": [
       "[object Object]",
       "Ready",
@@ -1355,7 +1357,7 @@ export const questions = [
   {
     "id": 76,
     "type": "practical",
-    "question": "未触及的必需邮箱控件，此模板渲染什么？\nform = new FormGroup({ email: new FormControl('', [Validators.required]) });\n模板：\n{{ form.get('email')?.valid }}",
+    "question": "未触及的必需邮箱控件，此模板渲染什么？\n\n```\nform = new FormGroup({ email: new FormControl('', [Validators.required]) });\n模板：\n{{ form.get('email')?.valid }}\n```",
     "options": [
       "true",
       "false",
@@ -1374,7 +1376,7 @@ export const questions = [
   {
     "id": 77,
     "type": "practical",
-    "question": "用户输入 a@b.com 后，段落中显示什么？\n<input name='email' [(ngModel)]='email' required>\n<p>{{ email }}</p>",
+    "question": "用户输入 a@b.com 后，段落中显示什么？\n\n```\n<input name='email' [(ngModel)]='email' required>\n<p>{{ email }}</p>\n```",
     "options": [
       "空字符串",
       "字面文本 ngModel",
@@ -1392,7 +1394,7 @@ export const questions = [
   {
     "id": 78,
     "type": "practical",
-    "question": "当前 URL 为 /orders 时应用哪个类？\n<a routerLink='/orders' routerLinkActive='active'>Orders</a>",
+    "question": "当前 URL 为 /orders 时应用哪个类？\n\n```\n<a routerLink='/orders' routerLinkActive='active'>Orders</a>\n```",
     "options": [
       "active",
       "routerLink",
@@ -1410,7 +1412,7 @@ export const questions = [
   {
     "id": 79,
     "type": "practical",
-    "question": "当 isLoggedIn 返回 false 时发生什么？\nexport const canOpen: CanActivateFn = () => inject(AuthService).isLoggedIn();",
+    "question": "当 isLoggedIn 返回 false 时发生什么？\n\n```\nexport const canOpen: CanActivateFn = () => inject(AuthService).isLoggedIn();\n```",
     "options": [
       "导航被取消",
       "守卫自动返回 UrlTree",
@@ -1428,7 +1430,7 @@ export const questions = [
   {
     "id": 80,
     "type": "practical",
-    "question": "此路由何时加载 AdminComponent 代码？\n{ path: 'admin', loadComponent: () => import('./admin.component').then(m => m.AdminComponent) }",
+    "question": "此路由何时加载 AdminComponent 代码？\n\n```\n{ path: 'admin', loadComponent: () => import('./admin.component').then(m => m.AdminComponent) }\n```",
     "options": [
       "仅单元测试期间",
       "每种情况下都在应用启动时",
@@ -1447,7 +1449,7 @@ export const questions = [
   {
     "id": 81,
     "type": "practical",
-    "question": "如果 API 返回三项数组，记录什么？\nthis.http.get<string[]>('/api/items').subscribe(items => console.log(items.length));",
+    "question": "如果 API 返回三项数组，记录什么？\n\n```\nthis.http.get<string[]>('/api/items').subscribe(items => console.log(items.length));\n```",
     "options": [
       "0",
       "1",
@@ -1465,7 +1467,7 @@ export const questions = [
   {
     "id": 82,
     "type": "practical",
-    "question": "此函数式拦截器传给下一处理器什么？\nexport const interceptor: HttpInterceptorFn = (req, next) => {\n  return next(req.clone({ setHeaders: { 'X-Test': '1' } }));\n};",
+    "question": "此函数式拦截器传给下一处理器什么？\n\n```\nexport const interceptor: HttpInterceptorFn = (req, next) => {\n  return next(req.clone({ setHeaders: { 'X-Test': '1' } }));\n};\n```",
     "options": [
       "未更改的原始请求",
       "带 X-Test 头的克隆请求",
@@ -1483,7 +1485,7 @@ export const questions = [
   {
     "id": 83,
     "type": "practical",
-    "question": "update 从普通 setTimeout 运行且不调用 markForCheck 时，可观察到什么？\n@Component({ standalone: true, template: '{{ value }}', changeDetection: ChangeDetectionStrategy.OnPush })\nexport class DemoComponent {\n  value = 'A';\n  update() { this.value = 'B'; }\n}",
+    "question": "update 从普通 setTimeout 运行且不调用 markForCheck 时，可观察到什么？\n\n```\n@Component({ standalone: true, template: '{{ value }}', changeDetection: ChangeDetectionStrategy.OnPush })\nexport class DemoComponent {\n  value = 'A';\n  update() { this.value = 'B'; }\n}\n```",
     "options": [
       "不做任何检查视图也会立即显示 B",
       "视图可能仍显示 A，直到组件被标记检查",
@@ -1501,7 +1503,7 @@ export const questions = [
   {
     "id": 84,
     "type": "practical",
-    "question": "此 zone 用法的作用是什么？\nthis.ngZone.runOutsideAngular(() => {\n  interval(1000).subscribe(() => console.log('tick'));\n});",
+    "question": "此 zone 用法的作用是什么？\n\n```\nthis.ngZone.runOutsideAngular(() => {\n  interval(1000).subscribe(() => console.log('tick'));\n});\n```",
     "options": [
       "interval 记录 tick，但本身不通过 Zone.js 安排 Angular 变更检测",
       "interval 从不运行",
@@ -1519,7 +1521,7 @@ export const questions = [
   {
     "id": 85,
     "type": "practical",
-    "question": "此 Subject 示例记录什么？\nconst s = new Subject<number>();\ns.subscribe(v => console.log('A', v));\ns.next(1);\ns.subscribe(v => console.log('B', v));\ns.next(2);",
+    "question": "此 Subject 示例记录什么？\n\n```\nconst s = new Subject<number>();\ns.subscribe(v => console.log('A', v));\ns.next(1);\ns.subscribe(v => console.log('B', v));\ns.next(2);\n```",
     "options": [
       "A 1, A 2, B 2",
       "A 1, B 1, A 2, B 2",
@@ -1537,7 +1539,7 @@ export const questions = [
   {
     "id": 86,
     "type": "practical",
-    "question": "此 BehaviorSubject 示例记录什么？\nconst s = new BehaviorSubject(0);\ns.next(1);\ns.subscribe(v => console.log(v));",
+    "question": "此 BehaviorSubject 示例记录什么？\n\n```\nconst s = new BehaviorSubject(0);\ns.next(1);\ns.subscribe(v => console.log(v));\n```",
     "options": [
       "0",
       "1",
@@ -1555,7 +1557,7 @@ export const questions = [
   {
     "id": 87,
     "type": "practical",
-    "question": "此组件中这些装饰器声明了什么？\n@Component({ selector: 'app-demo', standalone: true, template: '' })\nexport class DemoComponent {\n  @Input() label = '';\n  @Output() changed = new EventEmitter<string>();\n}",
+    "question": "此组件中这些装饰器声明了什么？\n\n```\n@Component({ selector: 'app-demo', standalone: true, template: '' })\nexport class DemoComponent {\n  @Input() label = '';\n  @Output() changed = new EventEmitter<string>();\n}\n```",
     "options": [
       "必需路由和管道",
       "输入属性和输出事件发射器",
@@ -1573,7 +1575,7 @@ export const questions = [
   {
     "id": 88,
     "type": "practical",
-    "question": "点击宿主元素时发生什么？\n@Directive({ selector: '[appClick]', standalone: true })\nexport class ClickDirective {\n  @HostListener('click') onClick() { console.log('clicked'); }\n}",
+    "question": "点击宿主元素时发生什么？\n\n```\n@Directive({ selector: '[appClick]', standalone: true })\nexport class ClickDirective {\n  @HostListener('click') onClick() { console.log('clicked'); }\n}\n```",
     "options": [
       "指令记录 clicked",
       "创建新组件",
@@ -1591,7 +1593,7 @@ export const questions = [
   {
     "id": 89,
     "type": "practical",
-    "question": "导入 SharedModule 的模块能做什么？\n@NgModule({ declarations: [SharedComponent], exports: [SharedComponent] })\nexport class SharedModule {}",
+    "question": "导入 SharedModule 的模块能做什么？\n\n```\n@NgModule({ declarations: [SharedComponent], exports: [SharedComponent] })\nexport class SharedModule {}\n```",
     "options": [
       "在其模板中使用 SharedComponent",
       "以不同名称重新声明 SharedComponent",
@@ -1609,7 +1611,7 @@ export const questions = [
   {
     "id": 90,
     "type": "practical",
-    "question": "此启动调用做什么？\nbootstrapApplication(AppComponent, { providers: [provideRouter(routes)] });",
+    "question": "此启动调用做什么？\n\n```\nbootstrapApplication(AppComponent, { providers: [provideRouter(routes)] });\n```",
     "options": [
       "创建一个包裹 AppComponent 的新 NgModule",
       "以路由器提供者启动独立根组件",
@@ -1645,7 +1647,7 @@ export const questions = [
   {
     "id": 92,
     "type": "practical",
-    "question": "相同输入重复变更检测时，transform 调用多少次？\n@Pipe({ name: 'tmp', pure: true })\nexport class TmpPipe implements PipeTransform {\n  transform(value: string) { console.log(value); return value; }\n}\n模板：\n{{ 'a' | tmp }}",
+    "question": "相同输入重复变更检测时，transform 调用多少次？\n\n```\n@Pipe({ name: 'tmp', pure: true })\nexport class TmpPipe implements PipeTransform {\n  transform(value: string) { console.log(value); return value; }\n}\n模板：\n{{ 'a' | tmp }}\n```",
     "options": [
       "输入变化前只调用一次",
       "每个变更检测周期调用一次",
@@ -1663,7 +1665,7 @@ export const questions = [
   {
     "id": 93,
     "type": "practical",
-    "question": "此指令选择器匹配哪个元素？\n@Directive({ selector: 'button[appSave]', standalone: true })\nexport class SaveDirective {}",
+    "question": "此指令选择器匹配哪个元素？\n\n```\n@Directive({ selector: 'button[appSave]', standalone: true })\nexport class SaveDirective {}\n```",
     "options": [
       "带 appSave 类的任意元素",
       "带 appSave 特性的任意按钮",
@@ -1681,7 +1683,7 @@ export const questions = [
   {
     "id": 94,
     "type": "practical",
-    "question": "当 user 为真值时，别名 u 指什么？\n<div *ngIf='user as u'>{{ u.name }}</div>",
+    "question": "当 user 为真值时，别名 u 指什么？\n\n```\n<div *ngIf='user as u'>{{ u.name }}</div>\n```",
     "options": [
       "ng-template 元素",
       "管道实例",
@@ -1699,7 +1701,7 @@ export const questions = [
   {
     "id": 95,
     "type": "practical",
-    "question": "此信号更新后记录什么？\nconst n = signal(1);\nn.update(v => v + 2);\nconsole.log(n());",
+    "question": "此信号更新后记录什么？\n\n```\nconst n = signal(1);\nn.update(v => v + 2);\nconsole.log(n());\n```",
     "options": [
       "1",
       "2",
@@ -1716,7 +1718,7 @@ export const questions = [
   {
     "id": 96,
     "type": "practical",
-    "question": "set 调用后记录什么？\nconst a = signal(1);\nconst b = signal(10);\nconst sum = computed(() => a() + b());\na.set(2);\nconsole.log(sum());",
+    "question": "set 调用后记录什么？\n\n```\nconst a = signal(1);\nconst b = signal(10);\nconst sum = computed(() => a() + b());\na.set(2);\nconsole.log(sum());\n```",
     "options": [
       "11",
       "12",
@@ -1734,7 +1736,7 @@ export const questions = [
   {
     "id": 97,
     "type": "practical",
-    "question": "此 effect 中清理回调何时运行？\neffect(onCleanup => {\n  const id = setInterval(() => {}, 1000);\n  onCleanup(() => clearInterval(id));\n});",
+    "question": "此 effect 中清理回调何时运行？\n\n```\neffect(onCleanup => {\n  const id = setInterval(() => {}, 1000);\n  onCleanup(() => clearInterval(id));\n});\n```",
     "options": [
       "仅页面关闭时",
       "effect 再次运行前或销毁时",
@@ -1752,7 +1754,7 @@ export const questions = [
   {
     "id": 98,
     "type": "practical",
-    "question": "此测试为何需要 detectChanges？\nTestBed.configureTestingModule({ imports: [DemoComponent] });\nconst fixture = TestBed.createComponent(DemoComponent);\nfixture.detectChanges();",
+    "question": "此测试为何需要 detectChanges？\n\n```\nTestBed.configureTestingModule({ imports: [DemoComponent] });\nconst fixture = TestBed.createComponent(DemoComponent);\nfixture.detectChanges();\n```",
     "options": [
       "把组件注册为服务",
       "运行变更检测，使模板渲染以便查询",
@@ -1771,7 +1773,7 @@ export const questions = [
   {
     "id": 99,
     "type": "practical",
-    "question": "此提供者在浏览器应用中启用什么？\nbootstrapApplication(AppComponent, { providers: [provideClientHydration()] });",
+    "question": "此提供者在浏览器应用中启用什么？\n\n```\nbootstrapApplication(AppComponent, { providers: [provideClientHydration()] });\n```",
     "options": [
       "禁用所有客户端渲染",
       "把组件转换为 NgModule",
@@ -1789,7 +1791,7 @@ export const questions = [
   {
     "id": 100,
     "type": "practical",
-    "question": "这两次信号修改后记录什么？\nconst items = signal<string[]>([]);\nitems.update(v => [...v, 'A']);\nitems.mutate(v => v.push('B'));\nconsole.log(items().join(','));",
+    "question": "这两次信号修改后记录什么？\n\n```\nconst items = signal<string[]>([]);\nitems.update(v => [...v, 'A']);\nitems.mutate(v => v.push('B'));\nconsole.log(items().join(','));\n```",
     "options": [
       "A",
       "B",
@@ -2726,7 +2728,7 @@ export const questions = [
   {
     "id": 151,
     "type": "practical",
-    "question": "Angular 创建该组件后，段落中会渲染什么？\nimport { Component, signal } from \"@angular/core\";\n@Component({ standalone: true, template: \"<p>{{ count() }}</p>\" })\nexport class DemoComponent {\n  count = signal(1);\n  constructor() { this.count.update(v => v + 2); this.count.update(v => v + 2); }\n}",
+    "question": "Angular 创建该组件后，段落中会渲染什么？\n\n```\nimport { Component, signal } from \"@angular/core\";\n@Component({ standalone: true, template: \"<p>{{ count() }}</p>\" })\nexport class DemoComponent {\n  count = signal(1);\n  constructor() { this.count.update(v => v + 2); this.count.update(v => v + 2); }\n}\n```",
     "options": [
       "<p>5</p>",
       "<p>3</p>",
@@ -2745,7 +2747,7 @@ export const questions = [
   {
     "id": 152,
     "type": "practical",
-    "question": "会记录什么输出？\nimport { computed, signal } from \"@angular/core\";\nconst count = signal(2);\nconst doubled = computed(() => count() * 2);\nconsole.log(doubled());\ncount.set(4);\nconsole.log(doubled());",
+    "question": "会记录什么输出？\n\n```\nimport { computed, signal } from \"@angular/core\";\nconst count = signal(2);\nconst doubled = computed(() => count() * 2);\nconsole.log(doubled());\ncount.set(4);\nconsole.log(doubled());\n```",
     "options": [
       "2 然后 4",
       "4 然后 4",
@@ -2763,7 +2765,7 @@ export const questions = [
   {
     "id": 153,
     "type": "practical",
-    "question": "effect 已经运行一次后再次调用 update()，会发生什么？\nimport { Component, effect, signal } from \"@angular/core\";\n@Component({ standalone: true, template: \"\" })\nexport class DemoComponent {\n  value = signal(0);\n  constructor() { effect((onCleanup) => { this.value(); const id = setInterval(() => console.log(\"tick\"), 1000); onCleanup(() => clearInterval(id)); }); }\n  update() { this.value.set(this.value() + 1); }\n}",
+    "question": "effect 已经运行一次后再次调用 update()，会发生什么？\n\n```\nimport { Component, effect, signal } from \"@angular/core\";\n@Component({ standalone: true, template: \"\" })\nexport class DemoComponent {\n  value = signal(0);\n  constructor() { effect((onCleanup) => { this.value(); const id = setInterval(() => console.log(\"tick\"), 1000); onCleanup(() => clearInterval(id)); }); }\n  update() { this.value.set(this.value() + 1); }\n}\n```",
     "options": [
       "第二个 interval 启动，第一个继续运行。",
       "effect 再次运行前，会先清除上一个 interval。",
@@ -2781,7 +2783,7 @@ export const questions = [
   {
     "id": 154,
     "type": "practical",
-    "question": "宿主组件会渲染什么？\nimport { Component } from \"@angular/core\";\n@Component({ selector: \"app-card\", standalone: true, template: \"<section><ng-content></ng-content></section>\" })\nexport class CardComponent {}\n@Component({ selector: \"app-host\", standalone: true, imports: [CardComponent], template: \"<app-card><b>Hi</b></app-card>\" })\nexport class HostComponent {}",
+    "question": "宿主组件会渲染什么？\n\n```\nimport { Component } from \"@angular/core\";\n@Component({ selector: \"app-card\", standalone: true, template: \"<section><ng-content></ng-content></section>\" })\nexport class CardComponent {}\n@Component({ selector: \"app-host\", standalone: true, imports: [CardComponent], template: \"<app-card><b>Hi</b></app-card>\" })\nexport class HostComponent {}\n```",
     "options": [
       "<section><b>Hi</b></section>",
       "<app-card><b>Hi</b></app-card>",
@@ -2800,7 +2802,7 @@ export const questions = [
   {
     "id": 155,
     "type": "practical",
-    "question": "ngAfterViewInit 中会记录什么输出？\nimport { AfterViewInit, Component, ElementRef, ViewChild } from \"@angular/core\";\n@Component({ standalone: true, template: \"<input #name value='Ada'>\" })\nexport class DemoComponent implements AfterViewInit {\n  @ViewChild('name') name?: ElementRef<HTMLInputElement>;\n  ngAfterViewInit() { console.log(this.name?.nativeElement.value); }\n}",
+    "question": "ngAfterViewInit 中会记录什么输出？\n\n```\nimport { AfterViewInit, Component, ElementRef, ViewChild } from \"@angular/core\";\n@Component({ standalone: true, template: \"<input #name value='Ada'>\" })\nexport class DemoComponent implements AfterViewInit {\n  @ViewChild('name') name?: ElementRef<HTMLInputElement>;\n  ngAfterViewInit() { console.log(this.name?.nativeElement.value); }\n}\n```",
     "options": [
       "Ada",
       "undefined",
@@ -2819,7 +2821,7 @@ export const questions = [
   {
     "id": 156,
     "type": "practical",
-    "question": "哪个 class 会被应用到组件的宿主元素？\nimport { Component, signal } from \"@angular/core\";\n@Component({ standalone: true, host: { \"[class.active]\": \"isActive()\" }, template: \"\" })\nexport class DemoComponent { isActive = signal(true); }",
+    "question": "哪个 class 会被应用到组件的宿主元素？\n\n```\nimport { Component, signal } from \"@angular/core\";\n@Component({ standalone: true, host: { \"[class.active]\": \"isActive()\" }, template: \"\" })\nexport class DemoComponent { isActive = signal(true); }\n```",
     "options": [
       "不应用任何 class。",
       "isActive",
@@ -2838,7 +2840,7 @@ export const questions = [
   {
     "id": 157,
     "type": "practical",
-    "question": "段落中会渲染什么？\nimport { Component, signal } from \"@angular/core\";\n@Component({ standalone: true, template: \"@if (user(); as u) { <p>{{ u }}</p> } @else { <p>None</p> }\" })\nexport class DemoComponent { user = signal(\"\"); }",
+    "question": "段落中会渲染什么？\n\n```\nimport { Component, signal } from \"@angular/core\";\n@Component({ standalone: true, template: \"@if (user(); as u) { <p>{{ u }}</p> } @else { <p>None</p> }\" })\nexport class DemoComponent { user = signal(\"\"); }\n```",
     "options": [
       "<p></p>",
       "<p>u</p>",
@@ -2856,7 +2858,7 @@ export const questions = [
   {
     "id": 158,
     "type": "practical",
-    "question": "模板会渲染什么？\nimport { Component, signal } from \"@angular/core\";\n@Component({ standalone: true, template: \"@for (item of items(); track item.id) { <span>{{ item.name }}</span> }\" })\nexport class DemoComponent {\n  items = signal([{ id: 1, name: \"A\" }, { id: 2, name: \"B\" }]);\n}",
+    "question": "模板会渲染什么？\n\n```\nimport { Component, signal } from \"@angular/core\";\n@Component({ standalone: true, template: \"@for (item of items(); track item.id) { <span>{{ item.name }}</span> }\" })\nexport class DemoComponent {\n  items = signal([{ id: 1, name: \"A\" }, { id: 2, name: \"B\" }]);\n}\n```",
     "options": [
       "<span>A</span><span>B</span>",
       "<span>1</span><span>2</span>",
@@ -2874,7 +2876,7 @@ export const questions = [
   {
     "id": 159,
     "type": "practical",
-    "question": "会记录什么输出？\nimport { FormControl, FormGroup } from \"@angular/forms\";\nconst form = new FormGroup({ name: new FormControl(\"Ada\") });\nconsole.log(form.value);\nform.controls.name.setValue(\"Grace\");\nconsole.log(form.getRawValue());",
+    "question": "会记录什么输出？\n\n```\nimport { FormControl, FormGroup } from \"@angular/forms\";\nconst form = new FormGroup({ name: new FormControl(\"Ada\") });\nconsole.log(form.value);\nform.controls.name.setValue(\"Grace\");\nconsole.log(form.getRawValue());\n```",
     "options": [
       "{ name: \"Ada\" } 然后 { name: \"Ada\" }",
       "{ name: null } 然后 { name: \"Grace\" }",
@@ -2892,7 +2894,7 @@ export const questions = [
   {
     "id": 160,
     "type": "practical",
-    "question": "用户在输入框中输入 milk 后，query 的值是什么？\nimport { Component } from \"@angular/core\";\nimport { FormsModule } from \"@angular/forms\";\n@Component({ standalone: true, imports: [FormsModule], template: \"<input name='q' [(ngModel)]='query'>\" })\nexport class DemoComponent { query = \"tea\"; }",
+    "question": "用户在输入框中输入 milk 后，query 的值是什么？\n\n```\nimport { Component } from \"@angular/core\";\nimport { FormsModule } from \"@angular/forms\";\n@Component({ standalone: true, imports: [FormsModule], template: \"<input name='q' [(ngModel)]='query'>\" })\nexport class DemoComponent { query = \"tea\"; }\n```",
     "options": [
       "tea",
       "一个 FormGroup 实例",
@@ -2910,7 +2912,7 @@ export const questions = [
   {
     "id": 161,
     "type": "practical",
-    "question": "会记录什么输出？\nimport { FormControl, Validators } from \"@angular/forms\";\nconst c = new FormControl(\"\", [Validators.required, Validators.minLength(3)]);\nconsole.log(c.errors);",
+    "question": "会记录什么输出？\n\n```\nimport { FormControl, Validators } from \"@angular/forms\";\nconst c = new FormControl(\"\", [Validators.required, Validators.minLength(3)]);\nconsole.log(c.errors);\n```",
     "options": [
       "null",
       "{ required: true }",
@@ -2929,7 +2931,7 @@ export const questions = [
   {
     "id": 162,
     "type": "practical",
-    "question": "会记录什么输出？\nimport { Observable } from \"rxjs\";\nconst obs$ = new Observable<number>(sub => { console.log(\"run\"); sub.next(1); sub.complete(); });\nobs$.subscribe(v => console.log(v));\nobs$.subscribe(v => console.log(v));",
+    "question": "会记录什么输出？\n\n```\nimport { Observable } from \"rxjs\";\nconst obs$ = new Observable<number>(sub => { console.log(\"run\"); sub.next(1); sub.complete(); });\nobs$.subscribe(v => console.log(v));\nobs$.subscribe(v => console.log(v));\n```",
     "options": [
       "run, 1, run, 1",
       "run, 1",
@@ -2947,7 +2949,7 @@ export const questions = [
   {
     "id": 163,
     "type": "practical",
-    "question": "会记录什么输出？\nimport { Subject } from \"rxjs\";\nconst subject = new Subject<number>();\nsubject.subscribe(v => console.log(\"A\", v));\nsubject.next(1);\nsubject.subscribe(v => console.log(\"B\", v));\nsubject.next(2);",
+    "question": "会记录什么输出？\n\n```\nimport { Subject } from \"rxjs\";\nconst subject = new Subject<number>();\nsubject.subscribe(v => console.log(\"A\", v));\nsubject.next(1);\nsubject.subscribe(v => console.log(\"B\", v));\nsubject.next(2);\n```",
     "options": [
       "A 1, B 1, A 2, B 2",
       "A 2, B 2",
@@ -2966,7 +2968,7 @@ export const questions = [
   {
     "id": 164,
     "type": "practical",
-    "question": "会记录什么输出？\nimport { BehaviorSubject } from \"rxjs\";\nconst subject = new BehaviorSubject<number>(0);\nsubject.subscribe(v => console.log(v));\nsubject.next(2);",
+    "question": "会记录什么输出？\n\n```\nimport { BehaviorSubject } from \"rxjs\";\nconst subject = new BehaviorSubject<number>(0);\nsubject.subscribe(v => console.log(v));\nsubject.next(2);\n```",
     "options": [
       "只有 2",
       "只有 0",
@@ -2984,7 +2986,7 @@ export const questions = [
   {
     "id": 165,
     "type": "practical",
-    "question": "会记录什么输出？\nimport { ReplaySubject } from \"rxjs\";\nconst subject = new ReplaySubject<number>(1);\nsubject.next(1);\nsubject.next(2);\nsubject.subscribe(v => console.log(v));",
+    "question": "会记录什么输出？\n\n```\nimport { ReplaySubject } from \"rxjs\";\nconst subject = new ReplaySubject<number>(1);\nsubject.next(1);\nsubject.next(2);\nsubject.subscribe(v => console.log(v));\n```",
     "options": [
       "1 然后 2",
       "什么都不输出",
@@ -3002,7 +3004,7 @@ export const questions = [
   {
     "id": 166,
     "type": "practical",
-    "question": "会记录什么输出？\nimport { of } from \"rxjs\";\nimport { filter, map } from \"rxjs/operators\";\nof(1, 2, 3, 4).pipe(filter(n => n % 2 === 0), map(n => n * 10)).subscribe(v => console.log(v));",
+    "question": "会记录什么输出？\n\n```\nimport { of } from \"rxjs\";\nimport { filter, map } from \"rxjs/operators\";\nof(1, 2, 3, 4).pipe(filter(n => n % 2 === 0), map(n => n * 10)).subscribe(v => console.log(v));\n```",
     "options": [
       "20 然后 40",
       "10 然后 20 然后 30 然后 40",
@@ -3020,7 +3022,7 @@ export const questions = [
   {
     "id": 167,
     "type": "practical",
-    "question": "组件销毁后会发生什么？\nimport { Component, DestroyRef, inject } from \"@angular/core\";\nimport { takeUntilDestroyed } from \"@angular/core/rxjs-interop\";\nimport { interval } from \"rxjs\";\n@Component({ standalone: true, template: \"\" })\nexport class DemoComponent {\n  private destroyRef = inject(DestroyRef);\n  constructor() { interval(1000).pipe(takeUntilDestroyed(this.destroyRef)).subscribe(() => console.log(\"tick\")); }\n}",
+    "question": "组件销毁后会发生什么？\n\n```\nimport { Component, DestroyRef, inject } from \"@angular/core\";\nimport { takeUntilDestroyed } from \"@angular/core/rxjs-interop\";\nimport { interval } from \"rxjs\";\n@Component({ standalone: true, template: \"\" })\nexport class DemoComponent {\n  private destroyRef = inject(DestroyRef);\n  constructor() { interval(1000).pipe(takeUntilDestroyed(this.destroyRef)).subscribe(() => console.log(\"tick\")); }\n}\n```",
     "options": [
       "interval 会一直持续到浏览器标签页关闭。",
       "订阅完成，不再记录后续的 tick。",
@@ -3038,7 +3040,7 @@ export const questions = [
   {
     "id": 168,
     "type": "practical",
-    "question": "哪个注入器向 DemoComponent 提供 LoggerService？\nimport { Component, Injectable } from \"@angular/core\";\n@Injectable({ providedIn: \"root\" })\nexport class LoggerService {}\n@Component({ standalone: true, providers: [LoggerService], template: \"\" })\nexport class DemoComponent { constructor(readonly logger: LoggerService) {} }",
+    "question": "哪个注入器向 DemoComponent 提供 LoggerService？\n\n```\nimport { Component, Injectable } from \"@angular/core\";\n@Injectable({ providedIn: \"root\" })\nexport class LoggerService {}\n@Component({ standalone: true, providers: [LoggerService], template: \"\" })\nexport class DemoComponent { constructor(readonly logger: LoggerService) {} }\n```",
     "options": [
       "根注入器，因为 providedIn root 始终优先。",
       "没有注入器，因为独立组件不能有 providers。",
@@ -3057,7 +3059,7 @@ export const questions = [
   {
     "id": 169,
     "type": "practical",
-    "question": "段落中会渲染什么？\nimport { Component } from \"@angular/core\";\nimport { NgIf } from \"@angular/common\";\n@Component({ standalone: true, imports: [NgIf], template: \"<p *ngIf='true'>OK</p>\" })\nexport class DemoComponent {}",
+    "question": "段落中会渲染什么？\n\n```\nimport { Component } from \"@angular/core\";\nimport { NgIf } from \"@angular/common\";\n@Component({ standalone: true, imports: [NgIf], template: \"<p *ngIf='true'>OK</p>\" })\nexport class DemoComponent {}\n```",
     "options": [
       "什么都不渲染，因为独立组件不能导入 NgIf。",
       "编译错误，因为 *ngIf 需要一个变量。",
@@ -3076,7 +3078,7 @@ export const questions = [
   {
     "id": 170,
     "type": "practical",
-    "question": "当父组件使用 <app-child label=\"Hello\"></app-child> 时，子组件会渲染什么？\nimport { Component, input } from \"@angular/core\";\n@Component({ selector: \"app-child\", standalone: true, template: \"<p>{{ label() }}</p>\" })\nexport class ChildComponent { label = input(\"default\"); }",
+    "question": "当父组件使用 <app-child label=\"Hello\"></app-child> 时，子组件会渲染什么？\n\n```\nimport { Component, input } from \"@angular/core\";\n@Component({ selector: \"app-child\", standalone: true, template: \"<p>{{ label() }}</p>\" })\nexport class ChildComponent { label = input(\"default\"); }\n```",
     "options": [
       "<p>Hello</p>",
       "<p>default</p>",
@@ -3095,7 +3097,7 @@ export const questions = [
   {
     "id": 171,
     "type": "practical",
-    "question": "点击按钮时会发出什么载荷？\nimport { Component, output } from \"@angular/core\";\n@Component({ selector: \"app-child\", standalone: true, template: \"<button (click)='save.emit(1)'>Save</button>\" })\nexport class ChildComponent { save = output<number>(); }",
+    "question": "点击按钮时会发出什么载荷？\n\n```\nimport { Component, output } from \"@angular/core\";\n@Component({ selector: \"app-child\", standalone: true, template: \"<button (click)='save.emit(1)'>Save</button>\" })\nexport class ChildComponent { save = output<number>(); }\n```",
     "options": [
       "undefined",
       "DOM 点击事件",
@@ -3113,7 +3115,7 @@ export const questions = [
   {
     "id": 172,
     "type": "practical",
-    "question": "如果父组件绑定 [(value)]=\"name\"，且子组件调用 this.value.set(\"Ada\")，name 会变成什么？\nimport { Component, model } from \"@angular/core\";\nimport { FormsModule } from \"@angular/forms\";\n@Component({ selector: \"app-child\", standalone: true, imports: [FormsModule], template: \"<input [(ngModel)]='value'>\" })\nexport class ChildComponent { value = model(\"\"); }",
+    "question": "如果父组件绑定 [(value)]=\"name\"，且子组件调用 this.value.set(\"Ada\")，name 会变成什么？\n\n```\nimport { Component, model } from \"@angular/core\";\nimport { FormsModule } from \"@angular/forms\";\n@Component({ selector: \"app-child\", standalone: true, imports: [FormsModule], template: \"<input [(ngModel)]='value'>\" })\nexport class ChildComponent { value = model(\"\"); }\n```",
     "options": [
       "空字符串",
       "Ada",
@@ -3132,7 +3134,7 @@ export const questions = [
   {
     "id": 173,
     "type": "practical",
-    "question": "ngAfterViewInit 中会记录什么输出？\nimport { AfterViewInit, Component, ElementRef, signal, ViewChild } from \"@angular/core\";\n@Component({ standalone: true, template: \"@if (show()) { <p #p>Hi</p> }\" })\nexport class DemoComponent implements AfterViewInit {\n  show = signal(true);\n  @ViewChild('p') p?: ElementRef<HTMLElement>;\n  ngAfterViewInit() { console.log(this.p?.nativeElement.textContent); }\n}",
+    "question": "ngAfterViewInit 中会记录什么输出？\n\n```\nimport { AfterViewInit, Component, ElementRef, signal, ViewChild } from \"@angular/core\";\n@Component({ standalone: true, template: \"@if (show()) { <p #p>Hi</p> }\" })\nexport class DemoComponent implements AfterViewInit {\n  show = signal(true);\n  @ViewChild('p') p?: ElementRef<HTMLElement>;\n  ngAfterViewInit() { console.log(this.p?.nativeElement.textContent); }\n}\n```",
     "options": [
       "undefined",
       "空字符串",
@@ -3151,7 +3153,7 @@ export const questions = [
   {
     "id": 174,
     "type": "practical",
-    "question": "定时器触发并经过一次变更检测后，段落包含什么？\nimport { ChangeDetectionStrategy, ChangeDetectorRef, Component } from \"@angular/core\";\n@Component({ standalone: true, changeDetection: ChangeDetectionStrategy.OnPush, template: \"<p>{{ value }}</p>\" })\nexport class DemoComponent {\n  value = \"A\";\n  constructor(cd: ChangeDetectorRef) { setTimeout(() => { this.value = \"B\"; cd.markForCheck(); }, 0); }\n}",
+    "question": "定时器触发并经过一次变更检测后，段落包含什么？\n\n```\nimport { ChangeDetectionStrategy, ChangeDetectorRef, Component } from \"@angular/core\";\n@Component({ standalone: true, changeDetection: ChangeDetectionStrategy.OnPush, template: \"<p>{{ value }}</p>\" })\nexport class DemoComponent {\n  value = \"A\";\n  constructor(cd: ChangeDetectorRef) { setTimeout(() => { this.value = \"B\"; cd.markForCheck(); }, 0); }\n}\n```",
     "options": [
       "<p>B</p>",
       "<p>A</p>",
@@ -3169,7 +3171,7 @@ export const questions = [
   {
     "id": 175,
     "type": "practical",
-    "question": "没有 Zone.js 时会渲染什么？\nimport { bootstrapApplication, Component, provideExperimentalZonelessChangeDetection, signal } from \"@angular/core\";\n@Component({ standalone: true, template: \"<p>{{ count() }}</p>\" })\nexport class AppComponent { count = signal(0); constructor() { this.count.set(7); } }\nbootstrapApplication(AppComponent, { providers: [provideExperimentalZonelessChangeDetection()] });",
+    "question": "没有 Zone.js 时会渲染什么？\n\n```\nimport { bootstrapApplication, Component, provideExperimentalZonelessChangeDetection, signal } from \"@angular/core\";\n@Component({ standalone: true, template: \"<p>{{ count() }}</p>\" })\nexport class AppComponent { count = signal(0); constructor() { this.count.set(7); } }\nbootstrapApplication(AppComponent, { providers: [provideExperimentalZonelessChangeDetection()] });\n```",
     "options": [
       "<p>0</p>",
       "不渲染段落，因为无区域模式会忽略 signal。",
@@ -3188,7 +3190,7 @@ export const questions = [
   {
     "id": 176,
     "type": "practical",
-    "question": "GET 请求何时发送？\nimport { HttpClient } from \"@angular/common/http\";\nimport { Component } from \"@angular/core\";\n@Component({ standalone: true, template: \"\" })\nexport class DemoComponent {\n  constructor(private http: HttpClient) { this.http.get<unknown[]>(\"/api/users\").subscribe(users => console.log(users.length)); }\n}",
+    "question": "GET 请求何时发送？\n\n```\nimport { HttpClient } from \"@angular/common/http\";\nimport { Component } from \"@angular/core\";\n@Component({ standalone: true, template: \"\" })\nexport class DemoComponent {\n  constructor(private http: HttpClient) { this.http.get<unknown[]>(\"/api/users\").subscribe(users => console.log(users.length)); }\n}\n```",
     "options": [
       "声明 DemoComponent 时。",
       "编译应用时。",
@@ -3206,7 +3208,7 @@ export const questions = [
   {
     "id": 177,
     "type": "practical",
-    "question": "下一个处理函数会接收到什么？\nimport { HttpInterceptorFn } from \"@angular/common/http\";\nexport const authInterceptor: HttpInterceptorFn = (req, next) => next(req.clone({ setHeaders: { Authorization: \"Bearer t\" } }));",
+    "question": "下一个处理函数会接收到什么？\n\n```\nimport { HttpInterceptorFn } from \"@angular/common/http\";\nexport const authInterceptor: HttpInterceptorFn = (req, next) => next(req.clone({ setHeaders: { Authorization: \"Bearer t\" } }));\n```",
     "options": [
       "没有 Authorization 头部的原始请求。",
       "Promise，而不是 Observable。",
@@ -3224,7 +3226,7 @@ export const questions = [
   {
     "id": 178,
     "type": "practical",
-    "question": "该守卫返回 false 时会发生什么？\nimport { CanDeactivateFn } from \"@angular/router\";\nexport const canLeave: CanDeactivateFn<{ canLeave(): boolean }> = (component) => component.canLeave();",
+    "question": "该守卫返回 false 时会发生什么？\n\n```\nimport { CanDeactivateFn } from \"@angular/router\";\nexport const canLeave: CanDeactivateFn<{ canLeave(): boolean }> = (component) => component.canLeave();\n```",
     "options": [
       "导航被取消。",
       "导航自动继续到上一个路由。",
@@ -3242,7 +3244,7 @@ export const questions = [
   {
     "id": 179,
     "type": "practical",
-    "question": "./admin.component 何时获取？\nexport const routes = [{ path: \"admin\", loadComponent: () => import(\"./admin.component\").then(m => m.AdminComponent) }];",
+    "question": "./admin.component 何时获取？\n\n```\nexport const routes = [{ path: \"admin\", loadComponent: () => import(\"./admin.component\").then(m => m.AdminComponent) }];\n```",
     "options": [
       "每个应用启动时。",
       "仅在 TypeScript 编译期间。",
@@ -3261,7 +3263,7 @@ export const questions = [
   {
     "id": 180,
     "type": "practical",
-    "question": "给定 title = \"Hi\"，<p>{{ title | exclaim }}</p> 会渲染什么？\nimport { Pipe, PipeTransform } from \"@angular/core\";\n@Pipe({ name: \"exclaim\", standalone: true })\nexport class ExclaimPipe implements PipeTransform { transform(value: string) { return value + \"!\"; } }",
+    "question": "给定 title = \"Hi\"，<p>{{ title | exclaim }}</p> 会渲染什么？\n\n```\nimport { Pipe, PipeTransform } from \"@angular/core\";\n@Pipe({ name: \"exclaim\", standalone: true })\nexport class ExclaimPipe implements PipeTransform { transform(value: string) { return value + \"!\"; } }\n```",
     "options": [
       "<p>Hi</p>",
       "<p>Hi!</p>",
@@ -3279,7 +3281,7 @@ export const questions = [
   {
     "id": 181,
     "type": "practical",
-    "question": "点击时执行 push() 且没有重新赋值数组，纯管道的 transform 会在变更检测时再次运行吗？\nimport { Component, Pipe, PipeTransform } from \"@angular/core\";\n@Pipe({ name: \"join\", standalone: true })\nexport class JoinPipe implements PipeTransform { transform(value: string[]) { console.log(\"run\"); return value.join(\",\"); } }\n@Component({ standalone: true, imports: [JoinPipe], template: \"{{ items | join }}\" })\nexport class DemoComponent { items = [\"A\"]; push() { this.items.push(\"B\"); } }",
+    "question": "点击时执行 push() 且没有重新赋值数组，纯管道的 transform 会在变更检测时再次运行吗？\n\n```\nimport { Component, Pipe, PipeTransform } from \"@angular/core\";\n@Pipe({ name: \"join\", standalone: true })\nexport class JoinPipe implements PipeTransform { transform(value: string[]) { console.log(\"run\"); return value.join(\",\"); } }\n@Component({ standalone: true, imports: [JoinPipe], template: \"{{ items | join }}\" })\nexport class DemoComponent { items = [\"A\"]; push() { this.items.push(\"B\"); } }\n```",
     "options": [
       "会，因为变更检测总是重新运行纯管道。",
       "会，因为数组按内容比较。",
@@ -3297,7 +3299,7 @@ export const questions = [
   {
     "id": 182,
     "type": "practical",
-    "question": "段落会获得什么内联样式？\nimport { Directive } from \"@angular/core\";\n@Directive({ selector: \"[highlight]\", standalone: true, host: { \"[style.background]\": \"color\" } })\nexport class HighlightDirective { color = \"yellow\"; }\ntemplate: \"<p highlight>Hi</p>\"",
+    "question": "段落会获得什么内联样式？\n\n```\nimport { Directive } from \"@angular/core\";\n@Directive({ selector: \"[highlight]\", standalone: true, host: { \"[style.background]\": \"color\" } })\nexport class HighlightDirective { color = \"yellow\"; }\ntemplate: \"<p highlight>Hi</p>\"\n```",
     "options": [
       "background: yellow",
       "background: color",
@@ -3316,7 +3318,7 @@ export const questions = [
   {
     "id": 183,
     "type": "practical",
-    "question": "模板会渲染什么？\nimport { Directive, TemplateRef, ViewContainerRef } from \"@angular/core\";\n@Directive({ selector: \"[appIf]\", standalone: true })\nexport class AppIfDirective {\n  constructor(vc: ViewContainerRef, tpl: TemplateRef<unknown>) { vc.createEmbeddedView(tpl); }\n}\ntemplate: \"<p *appIf>Shown</p>\"",
+    "question": "模板会渲染什么？\n\n```\nimport { Directive, TemplateRef, ViewContainerRef } from \"@angular/core\";\n@Directive({ selector: \"[appIf]\", standalone: true })\nexport class AppIfDirective {\n  constructor(vc: ViewContainerRef, tpl: TemplateRef<unknown>) { vc.createEmbeddedView(tpl); }\n}\ntemplate: \"<p *appIf>Shown</p>\"\n```",
     "options": [
       "什么都不渲染，因为没有提供条件。",
       "编译错误，因为 *appIf 需要一个值。",
@@ -3335,7 +3337,7 @@ export const questions = [
   {
     "id": 184,
     "type": "practical",
-    "question": "在组件宿主元素上点击两次后会渲染什么？\nimport { Component, signal } from \"@angular/core\";\n@Component({ standalone: true, host: { \"(click)\": \"count.set(count() + 1)\" }, template: \"<p>{{ count() }}</p>\" })\nexport class DemoComponent { count = signal(0); }",
+    "question": "在组件宿主元素上点击两次后会渲染什么？\n\n```\nimport { Component, signal } from \"@angular/core\";\n@Component({ standalone: true, host: { \"(click)\": \"count.set(count() + 1)\" }, template: \"<p>{{ count() }}</p>\" })\nexport class DemoComponent { count = signal(0); }\n```",
     "options": [
       "<p>0</p>",
       "编译错误，因为 host 不能监听 click。",
@@ -3354,7 +3356,7 @@ export const questions = [
   {
     "id": 185,
     "type": "practical",
-    "question": "会记录什么输出？\nimport { computed, signal } from \"@angular/core\";\nconst a = signal(1);\nconst b = signal(2);\nconst sum = computed(() => a() + b());\na.set(5);\nconsole.log(sum());",
+    "question": "会记录什么输出？\n\n```\nimport { computed, signal } from \"@angular/core\";\nconst a = signal(1);\nconst b = signal(2);\nconst sum = computed(() => a() + b());\na.set(5);\nconsole.log(sum());\n```",
     "options": [
       "3",
       "6",
@@ -3372,7 +3374,7 @@ export const questions = [
   {
     "id": 186,
     "type": "practical",
-    "question": "假设 effect 已在初始阶段刷新，调用 update() 并再次刷新后会记录什么输出？\nimport { Component, effect, signal } from \"@angular/core\";\n@Component({ standalone: true, template: \"\" })\nexport class DemoComponent {\n  a = signal(1);\n  b = signal(10);\n  constructor() { effect(() => console.log(this.a() + this.b())); }\n  update() { this.b.set(2); }\n}",
+    "question": "假设 effect 已在初始阶段刷新，调用 update() 并再次刷新后会记录什么输出？\n\n```\nimport { Component, effect, signal } from \"@angular/core\";\n@Component({ standalone: true, template: \"\" })\nexport class DemoComponent {\n  a = signal(1);\n  b = signal(10);\n  constructor() { effect(() => console.log(this.a() + this.b())); }\n  update() { this.b.set(2); }\n}\n```",
     "options": [
       "11 然后 3",
       "11 然后 11",
@@ -3390,7 +3392,7 @@ export const questions = [
   {
     "id": 187,
     "type": "practical",
-    "question": "会记录什么输出？\nimport { signal } from \"@angular/core\";\nconst items = signal([\"A\"]);\nitems.update(list => [...list, \"B\"]);\nconsole.log(items().length, items().join(\"\"));",
+    "question": "会记录什么输出？\n\n```\nimport { signal } from \"@angular/core\";\nconst items = signal([\"A\"]);\nitems.update(list => [...list, \"B\"]);\nconsole.log(items().length, items().join(\"\"));\n```",
     "options": [
       "1 A",
       "编译错误，因为 signal 不能保存数组。",
@@ -3408,7 +3410,7 @@ export const questions = [
   {
     "id": 188,
     "type": "practical",
-    "question": "会记录什么输出？\nimport { toSignal } from \"@angular/core/rxjs-interop\";\nimport { Subject } from \"rxjs\";\nconst subject = new Subject<number>();\nconst value = toSignal(subject, { initialValue: 0 });\nconsole.log(value()); subject.next(3); console.log(value());",
+    "question": "会记录什么输出？\n\n```\nimport { toSignal } from \"@angular/core/rxjs-interop\";\nimport { Subject } from \"rxjs\";\nconst subject = new Subject<number>();\nconst value = toSignal(subject, { initialValue: 0 });\nconsole.log(value()); subject.next(3); console.log(value());\n```",
     "options": [
       "undefined 然后 3",
       "编译错误，因为 toSignal 需要 EffectRef。",
@@ -3427,7 +3429,7 @@ export const questions = [
   {
     "id": 189,
     "type": "practical",
-    "question": "会记录什么输出？\nimport { of } from \"rxjs\";\nimport { switchMap } from \"rxjs/operators\";\nof(1, 2).pipe(switchMap(n => of(n * 10))).subscribe(v => console.log(v));",
+    "question": "会记录什么输出？\n\n```\nimport { of } from \"rxjs\";\nimport { switchMap } from \"rxjs/operators\";\nof(1, 2).pipe(switchMap(n => of(n * 10))).subscribe(v => console.log(v));\n```",
     "options": [
       "10",
       "1 然后 2",
@@ -3445,7 +3447,7 @@ export const questions = [
   {
     "id": 190,
     "type": "practical",
-    "question": "会记录什么输出？\nimport { of } from \"rxjs\";\nimport { concatMap } from \"rxjs/operators\";\nof(1, 2).pipe(concatMap(n => of(n, n + 1))).subscribe(v => console.log(v));",
+    "question": "会记录什么输出？\n\n```\nimport { of } from \"rxjs\";\nimport { concatMap } from \"rxjs/operators\";\nof(1, 2).pipe(concatMap(n => of(n, n + 1))).subscribe(v => console.log(v));\n```",
     "options": [
       "1, 2, 2, 3",
       "1, 2",
@@ -3463,7 +3465,7 @@ export const questions = [
   {
     "id": 191,
     "type": "practical",
-    "question": "会记录什么输出？\nimport { of } from \"rxjs\";\nimport { shareReplay } from \"rxjs/operators\";\nconst src$ = of(1).pipe(shareReplay(1));\nsrc$.subscribe(v => console.log(\"A\", v));\nsrc$.subscribe(v => console.log(\"B\", v));",
+    "question": "会记录什么输出？\n\n```\nimport { of } from \"rxjs\";\nimport { shareReplay } from \"rxjs/operators\";\nconst src$ = of(1).pipe(shareReplay(1));\nsrc$.subscribe(v => console.log(\"A\", v));\nsrc$.subscribe(v => console.log(\"B\", v));\n```",
     "options": [
       "只有 A 1",
       "A 1 然后 B 1 然后 A 1",
@@ -3481,7 +3483,7 @@ export const questions = [
   {
     "id": 192,
     "type": "practical",
-    "question": "五秒后会记录什么输出？\nimport { interval } from \"rxjs\";\nconst sub = interval(1000).subscribe(v => console.log(v));\nsub.unsubscribe();",
+    "question": "五秒后会记录什么输出？\n\n```\nimport { interval } from \"rxjs\";\nconst sub = interval(1000).subscribe(v => console.log(v));\nsub.unsubscribe();\n```",
     "options": [
       "0, 1, 2, 3, 4",
       "没有输出",
@@ -3499,7 +3501,7 @@ export const questions = [
   {
     "id": 193,
     "type": "practical",
-    "question": "会记录什么输出？\nimport { FormControl } from \"@angular/forms\";\nconst c = new FormControl(\"\");\nconsole.log(c.valid, c.invalid);",
+    "question": "会记录什么输出？\n\n```\nimport { FormControl } from \"@angular/forms\";\nconst c = new FormControl(\"\");\nconsole.log(c.valid, c.invalid);\n```",
     "options": [
       "true false",
       "true true",
@@ -3517,7 +3519,7 @@ export const questions = [
   {
     "id": 194,
     "type": "practical",
-    "question": "会记录什么输出？\nimport { FormControl } from \"@angular/forms\";\nconst c = new FormControl(\"A\");\nconsole.log(c.pristine);\nc.markAsDirty();\nconsole.log(c.dirty);",
+    "question": "会记录什么输出？\n\n```\nimport { FormControl } from \"@angular/forms\";\nconst c = new FormControl(\"A\");\nconsole.log(c.pristine);\nc.markAsDirty();\nconsole.log(c.dirty);\n```",
     "options": [
       "先 true 后 true",
       "先 false 后 true",
@@ -3535,7 +3537,7 @@ export const questions = [
   {
     "id": 195,
     "type": "practical",
-    "question": "会记录什么输出？\nimport { FormControl } from \"@angular/forms\";\nconst c = new FormControl(\"A\");\nc.markAsTouched();\nconsole.log(c.touched, c.untouched);",
+    "question": "会记录什么输出？\n\n```\nimport { FormControl } from \"@angular/forms\";\nconst c = new FormControl(\"A\");\nc.markAsTouched();\nconsole.log(c.touched, c.untouched);\n```",
     "options": [
       "false true",
       "false false",
@@ -3553,7 +3555,7 @@ export const questions = [
   {
     "id": 196,
     "type": "practical",
-    "question": "会记录什么输出？\nimport { FormControl } from \"@angular/forms\";\nconst c = new FormControl(\"A\", { nonNullable: true });\nc.reset(\"B\");\nconsole.log(c.value);",
+    "question": "会记录什么输出？\n\n```\nimport { FormControl } from \"@angular/forms\";\nconst c = new FormControl(\"A\", { nonNullable: true });\nc.reset(\"B\");\nconsole.log(c.value);\n```",
     "options": [
       "null",
       "A",
@@ -3571,7 +3573,7 @@ export const questions = [
   {
     "id": 197,
     "type": "practical",
-    "question": "会记录什么输出？\nimport { FormArray, FormControl } from \"@angular/forms\";\nconst fa = new FormArray([new FormControl(\"A\", { nonNullable: true })]);\nfa.push(new FormControl(\"B\", { nonNullable: true }));\nconsole.log(fa.length, fa.getRawValue().join(\"\"));",
+    "question": "会记录什么输出？\n\n```\nimport { FormArray, FormControl } from \"@angular/forms\";\nconst fa = new FormArray([new FormControl(\"A\", { nonNullable: true })]);\nfa.push(new FormControl(\"B\", { nonNullable: true }));\nconsole.log(fa.length, fa.getRawValue().join(\"\"));\n```",
     "options": [
       "1 A",
       "2 AB",
@@ -3589,7 +3591,7 @@ export const questions = [
   {
     "id": 198,
     "type": "practical",
-    "question": "点击 Go 后会记录什么输出？\nimport { Component } from \"@angular/core\";\n@Component({ standalone: true, template: \"<input #box value='Hi'> <button (click)='log(box.value)'>Go</button>\" })\nexport class DemoComponent { log(value: string) { console.log(value); } }",
+    "question": "点击 Go 后会记录什么输出？\n\n```\nimport { Component } from \"@angular/core\";\n@Component({ standalone: true, template: \"<input #box value='Hi'> <button (click)='log(box.value)'>Go</button>\" })\nexport class DemoComponent { log(value: string) { console.log(value); } }\n```",
     "options": [
       "Hi",
       "undefined",
@@ -3608,7 +3610,7 @@ export const questions = [
   {
     "id": 199,
     "type": "practical",
-    "question": "段落会渲染什么？\nimport { NgClass } from \"@angular/common\";\nimport { Component } from \"@angular/core\";\n@Component({ standalone: true, imports: [NgClass], template: \"<p [ngClass]='{ active: isActive }'>Hi</p>\" })\nexport class DemoComponent { isActive = true; }",
+    "question": "段落会渲染什么？\n\n```\nimport { NgClass } from \"@angular/common\";\nimport { Component } from \"@angular/core\";\n@Component({ standalone: true, imports: [NgClass], template: \"<p [ngClass]='{ active: isActive }'>Hi</p>\" })\nexport class DemoComponent { isActive = true; }\n```",
     "options": [
       "<p>Hi</p>",
       "<p class=\"isActive\">Hi</p>",
@@ -3627,7 +3629,7 @@ export const questions = [
   {
     "id": 200,
     "type": "practical",
-    "question": "detectChanges 后会记录什么输出？\nimport { Component, signal } from \"@angular/core\";\nimport { TestBed } from \"@angular/core/testing\";\n@Component({ standalone: true, template: \"<p>{{ count() }}</p>\" })\nexport class DemoComponent { count = signal(1); }\nTestBed.configureTestingModule({ imports: [DemoComponent] });\nconst fixture = TestBed.createComponent(DemoComponent);\nfixture.componentInstance.count.set(2);\nfixture.detectChanges();\nconsole.log(fixture.nativeElement.textContent.trim());",
+    "question": "detectChanges 后会记录什么输出？\n\n```\nimport { Component, signal } from \"@angular/core\";\nimport { TestBed } from \"@angular/core/testing\";\n@Component({ standalone: true, template: \"<p>{{ count() }}</p>\" })\nexport class DemoComponent { count = signal(1); }\nTestBed.configureTestingModule({ imports: [DemoComponent] });\nconst fixture = TestBed.createComponent(DemoComponent);\nfixture.componentInstance.count.set(2);\nfixture.detectChanges();\nconsole.log(fixture.nativeElement.textContent.trim());\n```",
     "options": [
       "1",
       "错误，因为独立组件不能导入到 TestBed。",
@@ -4346,15 +4348,15 @@ export const questions = [
   {
     "id": 240,
     "type": "theoretical",
-    "question": "@Injectable({ providedIn: \"root\" }) 是什么意思？",
+    "question": "除了 'root'，@Injectable 的 providedIn 还能取哪些值，各自作用域是什么？",
     "options": [
-      "在每个注入器中创建新实例。",
-      "该服务只能由根组件使用。",
-      "它是根注入器中可摇树的全应用单例。",
-      "该服务需要 NgModule 的 providers 数组。"
+      "'platform' 无效，只有 'root'",
+      "'platform' 把服务限定在平台注入器，'any' 限定为每个应用一个实例",
+      "'any' 每次注入都新建一个实例",
+      "'platform' 把服务限定在每个懒加载模块"
     ],
-    "correctIndex": 2,
-    "explanation": "providedIn root 使该服务在被使用时可通过根注入器以单例方式提供。如果没有注入它，编译器可以将其摇除。",
+    "correctIndex": 1,
+    "explanation": "除了 'root'（应用环境注入器）之外，Angular 还支持 'platform'，即页面上多个应用共享的平台级注入器；以及 'any'，为每个应用实例创建一个实例，适合不应重复的平台级服务。未被注入的 'root' 服务也可以被摇除。",
     "docUrl": "https://angular.dev/guide/di",
     "topics": [
       "dependency-injection",
@@ -4548,7 +4550,7 @@ export const questions = [
   {
     "id": 251,
     "type": "practical",
-    "question": "给定以下响应式表单设置：\nconst control = new FormControl(\"\", [Validators.required, Validators.minLength(3)]);\ncontrol.setValue(\"ab\");\ncontrol.status 和 control.errors?.[\"minlength\"]?.requiredLength 分别是什么？",
+    "question": "给定以下响应式表单设置：\n\n```\nconst control = new FormControl(\"\", [Validators.required, Validators.minLength(3)]);\ncontrol.setValue(\"ab\");\n```\n\ncontrol.status 和 control.errors?.[\"minlength\"]?.requiredLength 分别是什么？",
     "options": [
       "VALID 和 3",
       "INVALID 和 3",
@@ -4567,7 +4569,7 @@ export const questions = [
   {
     "id": 252,
     "type": "practical",
-    "question": "给定以下验证器和控件：\nfunction noSpaces(control: AbstractControl) {\n  return String(control.value).includes(\" \") ? { spaces: true } : null;\n}\nconst c = new FormControl(\"two words\", [noSpaces]);\nc.errors 包含什么？",
+    "question": "给定以下验证器和控件：\n\n```\nfunction noSpaces(control: AbstractControl) {\n  return String(control.value).includes(\" \") ? { spaces: true } : null;\n}\nconst c = new FormControl(\"two words\", [noSpaces]);\n```\n\nc.errors 包含什么？",
     "options": [
       "{ spaces: true }",
       "null",
@@ -4585,7 +4587,7 @@ export const questions = [
   {
     "id": 253,
     "type": "practical",
-    "question": "给定以下路由配置和导航：\nconst routes: Routes = [\n  { path: \"\", pathMatch: \"full\", component: HomeComponent },\n  { path: \"docs\", component: DocsComponent }\n];\nrouter.navigateByUrl(\"/docs\");\nRouterOutlet 会激活哪个组件？",
+    "question": "给定以下路由配置和导航：\n\n```\nconst routes: Routes = [\n  { path: \"\", pathMatch: \"full\", component: HomeComponent },\n  { path: \"docs\", component: DocsComponent }\n];\nrouter.navigateByUrl(\"/docs\");\n```\n\nRouterOutlet 会激活哪个组件？",
     "options": [
       "HomeComponent，因为空路径列在前面",
       "都不激活，因为空路径会阻塞后面的所有路由",
@@ -4603,7 +4605,7 @@ export const questions = [
   {
     "id": 254,
     "type": "practical",
-    "question": "给定以下配置：\nconst routes: Routes = [\n  { path: \"old\", redirectTo: \"new\", pathMatch: \"full\" },\n  { path: \"new\", component: NewComponent }\n];\nrouter.navigateByUrl(\"/old\");\n结果的 URL 和组件是什么？",
+    "question": "给定以下配置：\n\n```\nconst routes: Routes = [\n  { path: \"old\", redirectTo: \"new\", pathMatch: \"full\" },\n  { path: \"new\", component: NewComponent }\n];\nrouter.navigateByUrl(\"/old\");\n```\n\n结果的 URL 和组件是什么？",
     "options": [
       "/new 保持不变并激活 NewComponent",
       "/old 保持不变并激活 NewComponent",
@@ -4620,7 +4622,7 @@ export const questions = [
   {
     "id": 255,
     "type": "practical",
-    "question": "给定以下守卫和路由：\nconst authGuard: CanActivateFn = () => inject(Router).parseUrl(\"/login\");\nconst routes: Routes = [{ path: \"admin\", component: AdminComponent, canActivate: [authGuard] }];\nrouter.navigateByUrl(\"/admin\");\n会发生什么？",
+    "question": "给定以下守卫和路由：\n\n```\nconst authGuard: CanActivateFn = () => inject(Router).parseUrl(\"/login\");\nconst routes: Routes = [{ path: \"admin\", component: AdminComponent, canActivate: [authGuard] }];\nrouter.navigateByUrl(\"/admin\");\n会发生什么？\n```",
     "options": [
       "AdminComponent 被激活，URL 保持 /admin",
       "守卫抛出错误，因为不允许 UrlTree",
@@ -4638,7 +4640,7 @@ export const questions = [
   {
     "id": 256,
     "type": "practical",
-    "question": "给定以下配置：\nconst canLoadAdmin: CanMatchFn = () => false;\nconst routes: Routes = [\n  { path: \"admin\", component: AdminComponent, canMatch: [canLoadAdmin] },\n  { path: \"admin\", component: BackupComponent }\n];\nrouter.navigateByUrl(\"/admin\");\n哪个组件被激活？",
+    "question": "给定以下配置：\n\n```\nconst canLoadAdmin: CanMatchFn = () => false;\nconst routes: Routes = [\n  { path: \"admin\", component: AdminComponent, canMatch: [canLoadAdmin] },\n  { path: \"admin\", component: BackupComponent }\n];\nrouter.navigateByUrl(\"/admin\");\n哪个组件被激活？\n```",
     "options": [
       "BackupComponent",
       "AdminComponent",
@@ -4656,7 +4658,7 @@ export const questions = [
   {
     "id": 257,
     "type": "practical",
-    "question": "给定以下路由：\nconst routes: Routes = [\n  { path: \"settings\", loadComponent: () => import(\"./settings/settings.component\").then(m => m.SettingsComponent) }\n];\nSettingsComponent 代码块何时请求？",
+    "question": "给定以下路由：\n\n```\nconst routes: Routes = [\n  { path: \"settings\", loadComponent: () => import(\"./settings/settings.component\").then(m => m.SettingsComponent) }\n];\n```\n\nSettingsComponent 代码块何时请求？",
     "options": [
       "应用启动期间",
       "每次 HTTP 响应时",
@@ -4675,7 +4677,7 @@ export const questions = [
   {
     "id": 258,
     "type": "practical",
-    "question": "给定以下路由：\nconst routes: Routes = [\n  { path: \"admin\", loadChildren: () => import(\"./admin/admin.routes\").then(m => m.ADMIN_ROUTES) }\n];\nADMIN_ROUTES 必须包含什么？",
+    "question": "给定以下路由：\n\n```\nconst routes: Routes = [\n  { path: \"admin\", loadChildren: () => import(\"./admin/admin.routes\").then(m => m.ADMIN_ROUTES) }\n];\n```\n\nADMIN_ROUTES 必须包含什么？",
     "options": [
       "单个独立组件类",
       "admin 功能的 Route 对象数组",
@@ -4693,7 +4695,7 @@ export const questions = [
   {
     "id": 259,
     "type": "practical",
-    "question": "给定以下拦截器和设置：\nconst logInterceptor: HttpInterceptorFn = (req, next) => {\n  console.log(\"before\");\n  return next(req).pipe(tap(() => console.log(\"after\")));\n};\nbootstrapApplication(AppComponent, { providers: [provideHttpClient(withInterceptors([logInterceptor]))] });\n成功 GET 请求时的日志顺序是什么？",
+    "question": "给定以下拦截器和设置：\n\n```\nconst logInterceptor: HttpInterceptorFn = (req, next) => {\n  console.log(\"before\");\n  return next(req).pipe(tap(() => console.log(\"after\")));\n};\nbootstrapApplication(AppComponent, { providers: [provideHttpClient(withInterceptors([logInterceptor]))] });\n```\n\n成功 GET 请求时的日志顺序是什么？",
     "options": [
       "after，然后 before",
       "只有 after",
@@ -4712,7 +4714,7 @@ export const questions = [
   {
     "id": 260,
     "type": "practical",
-    "question": "给定以下拦截器：\nconst authInterceptor: HttpInterceptorFn = (req, next) => {\n  const copy = req.clone({ setHeaders: { Authorization: \"Bearer token\" } });\n  return next(copy);\n};\n服务器接收到什么？",
+    "question": "给定以下拦截器：\n\n```\nconst authInterceptor: HttpInterceptorFn = (req, next) => {\n  const copy = req.clone({ setHeaders: { Authorization: \"Bearer token\" } });\n  return next(copy);\n};\n服务器接收到什么？\n```",
     "options": [
       "带有 Authorization 头部的原始 URL",
       "包含令牌的新 URL",
@@ -4730,7 +4732,7 @@ export const questions = [
   {
     "id": 261,
     "type": "practical",
-    "question": "给定以下代码：\nhttp.get<{ name: string }>(\"/api/user\").subscribe(user => console.log(user.name));\nHttpClient 默认假定什么并发出什么？",
+    "question": "给定以下代码：\n\n```\nhttp.get<{ name: string }>(\"/api/user\").subscribe(user => console.log(user.name));\n```\n\nHttpClient 默认假定什么并发出什么？",
     "options": [
       "发出原始 XMLHttpRequest，从不解析 JSON。",
       "省略 observe 时发出 HttpResponse。",
@@ -4748,7 +4750,7 @@ export const questions = [
   {
     "id": 262,
     "type": "practical",
-    "question": "给定以下代码：\nlet params = new HttpParams().set(\"page\", \"1\");\nparams = params.set(\"page\", \"2\");\nhttp.get(\"/api/items\", { params }).subscribe();\n发送哪个查询字符串？",
+    "question": "给定以下代码：\n\n```\nlet params = new HttpParams().set(\"page\", \"1\");\nparams = params.set(\"page\", \"2\");\nhttp.get(\"/api/items\", { params }).subscribe();\n```\n\n发送哪个查询字符串？",
     "options": [
       "?page=1&page=2",
       "?page=2",
@@ -4765,7 +4767,7 @@ export const questions = [
   {
     "id": 263,
     "type": "practical",
-    "question": "CLI 生成的 main.ts 包含：\nimport { bootstrapApplication } from \"@angular/platform-browser\";\n\nbootstrapApplication(AppComponent)\n  .catch(err => console.error(err));\n这段代码做什么？",
+    "question": "CLI 生成的 main.ts 包含：\n\n```\nimport { bootstrapApplication } from \"@angular/platform-browser\";\n\nbootstrapApplication(AppComponent)\n  .catch(err => console.error(err));\n这段代码做什么？\n```",
     "options": [
       "在 AppModule 中声明 AppComponent",
       "以 JIT 模式在运行时编译模板",
@@ -4783,7 +4785,7 @@ export const questions = [
   {
     "id": 264,
     "type": "practical",
-    "question": "给定以下独立组件的 TestBed 设置：\nawait TestBed.configureTestingModule({\n  imports: [CounterComponent]\n}).compileComponents();\nconst fixture = TestBed.createComponent(CounterComponent);\n为什么 CounterComponent 在 imports 中？",
+    "question": "给定以下独立组件的 TestBed 设置：\n\n```\nawait TestBed.configureTestingModule({\n  imports: [CounterComponent]\n}).compileComponents();\nconst fixture = TestBed.createComponent(CounterComponent);\n```\n\n为什么 CounterComponent 在 imports 中？",
     "options": [
       "因为独立组件通过 imports 声明依赖",
       "因为每个被测试组件都必须在 TestBed 中声明",
@@ -4801,7 +4803,7 @@ export const questions = [
   {
     "id": 265,
     "type": "practical",
-    "question": "给定以下 spec 代码：\nservice.load().subscribe(value => results.push(value));\nconst req = httpMock.expectOne(\"/api/items\");\nreq.flush([1, 2]);\nflush 后 results 中是什么？",
+    "question": "给定以下 spec 代码：\n\n```\nservice.load().subscribe(value => results.push(value));\nconst req = httpMock.expectOne(\"/api/items\");\nreq.flush([1, 2]);\n```\n\nflush 后 results 中是什么？",
     "options": [
       "[]，因为 subscribe 只在 flush 后运行",
       "HttpErrorResponse",
@@ -4819,7 +4821,7 @@ export const questions = [
   {
     "id": 266,
     "type": "practical",
-    "question": "给定以下状态辅助代码：\nconst count = signal(0);\nconst doubled = computed(() => count() * 2);\ncount.set(3);\ndoubled() 返回什么？",
+    "question": "给定以下状态辅助代码：\n\n```\nconst count = signal(0);\nconst doubled = computed(() => count() * 2);\ncount.set(3);\ndoubled() 返回什么？\n```",
     "options": [
       "0",
       "6",
@@ -4838,7 +4840,7 @@ export const questions = [
   {
     "id": 267,
     "type": "practical",
-    "question": "给定以下组件状态代码：\nconst todos = signal([{ id: 1, done: false }]);\ntodos.update(items => items.map(item => item.id === 1 ? { ...item, done: true } : item));\ntodos()[0].done 是什么？",
+    "question": "给定以下组件状态代码：\n\n```\nconst todos = signal([{ id: 1, done: false }]);\ntodos.update(items => items.map(item => item.id === 1 ? { ...item, done: true } : item));\ntodos()[0].done 是什么？\n```",
     "options": [
       "false，因为 signal 是不可变的",
       "undefined",
@@ -4856,7 +4858,7 @@ export const questions = [
   {
     "id": 268,
     "type": "practical",
-    "question": "给定以下 NgRx reducer：\nconst initial = { count: 0 };\nconst reducer = createReducer(\n  initial,\n  on(increment, state => ({ count: state.count + 1 }))\n);\nreducer({ count: 5 }, increment()) 返回什么？",
+    "question": "给定以下 NgRx reducer：\n\n```\nconst initial = { count: 0 };\nconst reducer = createReducer(\n  initial,\n  on(increment, state => ({ count: state.count + 1 }))\n);\nreducer({ count: 5 }, increment()) 返回什么？\n```",
     "options": [
       "{ count: 6 }",
       "{ count: 5 }",
@@ -4874,7 +4876,7 @@ export const questions = [
   {
     "id": 269,
     "type": "practical",
-    "question": "给定以下选择器：\nexport const selectTotal = createSelector(\n  selectItems,\n  items => items.reduce((sum, item) => sum + item.price, 0)\n);\n投影函数何时重新运行？",
+    "question": "给定以下选择器：\n\n```\nexport const selectTotal = createSelector(\n  selectItems,\n  items => items.reduce((sum, item) => sum + item.price, 0)\n);\n```\n\n投影函数何时重新运行？",
     "options": [
       "每个 Angular 变更检测周期",
       "仅在创建存储时",
@@ -4892,7 +4894,7 @@ export const questions = [
   {
     "id": 270,
     "type": "practical",
-    "question": "给定以下动画和绑定：\nconst fade = trigger(\"fade\", [\n  transition(\":enter\", [style({ opacity: 0 }), animate(300, style({ opacity: 1 }))])\n]);\n@Component({ animations: [fade], template: \"<div [@fade]></div>\" })\nclass CardComponent {}\n动画何时运行？",
+    "question": "给定以下动画和绑定：\n\n```\nconst fade = trigger(\"fade\", [\n  transition(\":enter\", [style({ opacity: 0 }), animate(300, style({ opacity: 1 }))])\n]);\n@Component({ animations: [fade], template: \"<div [@fade]></div>\" })\nclass CardComponent {}\n动画何时运行？\n```",
     "options": [
       "组件类被构造时",
       "div 进入视图时",
@@ -4910,7 +4912,7 @@ export const questions = [
   {
     "id": 271,
     "type": "practical",
-    "question": "给定以下模板绑定：\n<div [@slide]=\"state\"></div>\n<button (click)=\"state = state === 1 ? 2 : 1\">Toggle</button>\n该绑定生效需要什么？",
+    "question": "给定以下模板绑定：\n\n```\n<div [@slide]=\"state\"></div>\n<button (click)=\"state = state === 1 ? 2 : 1\">Toggle</button>\n```\n\n该绑定生效需要什么？",
     "options": [
       "仅需在任意位置导入 BrowserAnimationsModule",
       "名为 slide 的 CSS class",
@@ -4928,7 +4930,7 @@ export const questions = [
   {
     "id": 272,
     "type": "practical",
-    "question": "给定以下组件代码：\n@Component({\n  template: \"@if (browser) { <span>client</span> } @else { <span>server</span> }\"\n})\nexport class DemoComponent {\n  readonly browser = isPlatformBrowser(inject(PLATFORM_ID));\n}\n服务器渲染什么？",
+    "question": "给定以下组件代码：\n\n```\n@Component({\n  template: \"@if (browser) { <span>client</span> } @else { <span>server</span> }\"\n})\nexport class DemoComponent {\n  readonly browser = isPlatformBrowser(inject(PLATFORM_ID));\n}\n服务器渲染什么？\n```",
     "options": [
       "server",
       "client",
@@ -4947,7 +4949,7 @@ export const questions = [
   {
     "id": 273,
     "type": "practical",
-    "question": "给定组件中的以下回调：\nconstructor() {\n  afterNextRender(() => console.log(\"rendered\"));\n}\n服务器端渲染期间会发生什么？",
+    "question": "给定组件中的以下回调：\n\n```\nconstructor() {\n  afterNextRender(() => console.log(\"rendered\"));\n}\n```\n\n服务器端渲染期间会发生什么？",
     "options": [
       "该回调仅在服务器上运行一次",
       "该回调在服务器上运行两次",
@@ -4965,7 +4967,7 @@ export const questions = [
   {
     "id": 274,
     "type": "practical",
-    "question": "给定以下组件模板：\n@Component({\n  template: \"@for (name of names; track name) { <p>{{ name }}</p> }\"\n})\nclass NamesComponent { names = [\"Ada\", \"Lin\"]; }\n会渲染什么？",
+    "question": "给定以下组件模板：\n\n```\n@Component({\n  template: \"@for (name of names; track name) { <p>{{ name }}</p> }\"\n})\nclass NamesComponent { names = [\"Ada\", \"Lin\"]; }\n会渲染什么？\n```",
     "options": [
       "一个空的 p 元素",
       "<p>Ada</p><p>Lin</p>",
@@ -4983,7 +4985,7 @@ export const questions = [
   {
     "id": 275,
     "type": "practical",
-    "question": "给定以下模板：\n@if (score >= 90) {\n  <span>A</span>\n} @else if (score >= 80) {\n  <span>B</span>\n} @else {\n  <span>C</span>\n}\n当 score 为 85 时渲染什么？",
+    "question": "给定以下模板：\n\n```\n@if (score >= 90) {\n  <span>A</span>\n} @else if (score >= 80) {\n  <span>B</span>\n} @else {\n  <span>C</span>\n}\n```\n\n当 score 为 85 时渲染什么？",
     "options": [
       "A",
       "C",
@@ -5001,7 +5003,7 @@ export const questions = [
   {
     "id": 276,
     "type": "practical",
-    "question": "给定以下组件：\n@Component({\n  selector: \"app-demo\",\n  template: \"{{ count() }}\"\n})\nexport class DemoComponent { readonly count = signal(2); }\nAngular DevTools 的哪个视图可以检查组件输入、signal 值和源代码？",
+    "question": "给定以下组件：\n\n```\n@Component({\n  selector: \"app-demo\",\n  template: \"{{ count() }}\"\n})\nexport class DemoComponent { readonly count = signal(2); }\n```\n\nAngular DevTools 的哪个视图可以检查组件输入、signal 值和源代码？",
     "options": [
       "Elements 面板中的组件检查器",
       "Network 面板",
@@ -5020,7 +5022,7 @@ export const questions = [
   {
     "id": 277,
     "type": "practical",
-    "question": "在已安装 Angular DevTools 的浏览器控制台中：\nconst el = document.querySelector(\"app-demo\");\nconst instance = ng.getComponent(el);\ninstance 代表什么？",
+    "question": "在已安装 Angular DevTools 的浏览器控制台中：\n\n```\nconst el = document.querySelector(\"app-demo\");\nconst instance = ng.getComponent(el);\n```\n\ninstance 代表什么？",
     "options": [
       "仅 HTML 元素",
       "已编译的 CSS 样式表",
@@ -5038,7 +5040,7 @@ export const questions = [
   {
     "id": 278,
     "type": "practical",
-    "question": "给定以下启动调用：\nbootstrapApplication(AppComponent, {\n  providers: [provideRouter(routes)]\n});\nAngular 19 及更高版本中，AppComponent 默认需要什么？",
+    "question": "给定以下启动调用：\n\n```\nbootstrapApplication(AppComponent, {\n  providers: [provideRouter(routes)]\n});\n```\n\nAngular 19 及更高版本中，AppComponent 默认需要什么？",
     "options": [
       "必须在 AppModule 中声明",
       "必须是独立的",
@@ -5056,7 +5058,7 @@ export const questions = [
   {
     "id": 279,
     "type": "practical",
-    "question": "给定以下代码：\nconst count = signal(1);\ncount.update(value => value + 2);\nconsole.log(count());\n会记录什么输出？",
+    "question": "给定以下代码：\n\n```\nconst count = signal(1);\ncount.update(value => value + 2);\nconsole.log(count());\n会记录什么输出？\n```",
     "options": [
       "1",
       "2",
@@ -5073,7 +5075,7 @@ export const questions = [
   {
     "id": 280,
     "type": "practical",
-    "question": "给定以下代码：\nconst price = signal(10);\nconst total = computed(() => price() * 2);\nprice.set(12);\nconsole.log(total());\n会记录什么输出？",
+    "question": "给定以下代码：\n\n```\nconst price = signal(10);\nconst total = computed(() => price() * 2);\nprice.set(12);\nconsole.log(total());\n会记录什么输出？\n```",
     "options": [
       "24",
       "20",
@@ -5091,7 +5093,7 @@ export const questions = [
   {
     "id": 281,
     "type": "practical",
-    "question": "给定以下 effect：\nconst user = signal(\"Ada\");\nconst debug = signal(true);\neffect(() => {\n  console.log(user(), untracked(() => debug()));\n});\n哪个 signal 的变化会再次触发该 effect？",
+    "question": "给定以下 effect：\n\n```\nconst user = signal(\"Ada\");\nconst debug = signal(true);\neffect(() => {\n  console.log(user(), untracked(() => debug()));\n});\n```\n\n哪个 signal 的变化会再次触发该 effect？",
     "options": [
       "只有 debug",
       "user 和 debug 两者",
@@ -5109,7 +5111,7 @@ export const questions = [
   {
     "id": 282,
     "type": "practical",
-    "question": "给定以下流：\nof(1, 2)\n  .pipe(switchMap(value => of(value * 10)))\n  .subscribe(console.log);\n会记录什么输出？",
+    "question": "给定以下流：\n\n```\nof(1, 2)\n  .pipe(switchMap(value => of(value * 10)))\n  .subscribe(console.log);\n会记录什么输出？\n```",
     "options": [
       "只有 10",
       "先 10 后 20",
@@ -5127,7 +5129,7 @@ export const questions = [
   {
     "id": 283,
     "type": "practical",
-    "question": "给定以下代码：\nconst subject = new BehaviorSubject(1);\nsubject.next(2);\nsubject.subscribe(value => console.log(value));\n订阅时记录什么输出？",
+    "question": "给定以下代码：\n\n```\nconst subject = new BehaviorSubject(1);\nsubject.next(2);\nsubject.subscribe(value => console.log(value));\n```\n\n订阅时记录什么输出？",
     "options": [
       "什么都不输出",
       "1",
@@ -5145,7 +5147,7 @@ export const questions = [
   {
     "id": 284,
     "type": "practical",
-    "question": "给定以下表单模型：\nconst form = new FormGroup({\n  name: new FormControl(\"Ada\")\n});\nconsole.log(form.get(\"name\")?.value);\n会记录什么输出？",
+    "question": "给定以下表单模型：\n\n```\nconst form = new FormGroup({\n  name: new FormControl(\"Ada\")\n});\nconsole.log(form.get(\"name\")?.value);\n会记录什么输出？\n```",
     "options": [
       "Ada",
       "undefined",
@@ -5163,7 +5165,7 @@ export const questions = [
   {
     "id": 285,
     "type": "practical",
-    "question": "给定表单内的以下模板：\n<input name=\"email\" [(ngModel)]=\"email\" required>\n移除 name 后会发生什么？",
+    "question": "给定表单内的以下模板：\n\n```\n<input name=\"email\" [(ngModel)]=\"email\" required>\n```\n\n移除 name 后会发生什么？",
     "options": [
       "绑定仍然有效，因为 ngModel 是独立的",
       "Angular 自动创建 FormGroup",
@@ -5181,7 +5183,7 @@ export const questions = [
   {
     "id": 286,
     "type": "practical",
-    "question": "给定以下纯管道用法：\n@Pipe({ name: \"first\" })\nclass FirstPipe implements PipeTransform {\n  transform(values: string[]) { return values[0]; }\n}\nTemplate: \"{{ items | first }}\"\n执行 items.push(\"new\") 后会发生什么？",
+    "question": "给定以下纯管道用法：\n\n```\n@Pipe({ name: \"first\" })\nclass FirstPipe implements PipeTransform {\n  transform(values: string[]) { return values[0]; }\n}\nTemplate: \"{{ items | first }}\"\n执行 items.push(\"new\") 后会发生什么？\n```",
     "options": [
       "文本立即更新，因为数组是可变的",
       "文本保持不变，直到 items 被赋予新数组引用",
@@ -5199,7 +5201,7 @@ export const questions = [
   {
     "id": 287,
     "type": "practical",
-    "question": "给定以下指令：\n@Directive({\n  selector: \"[appHighlight]\",\n  host: { \"[class.highlight]\": \"true\" }\n})\nexport class HighlightDirective {}\n带有 appHighlight 的元素会发生什么？",
+    "question": "给定以下指令：\n\n```\n@Directive({\n  selector: \"[appHighlight]\",\n  host: { \"[class.highlight]\": \"true\" }\n})\nexport class HighlightDirective {}\n```\n\n带有 appHighlight 的元素会发生什么？",
     "options": [
       "它们获得点击监听器",
       "它们从 DOM 中被移除",
@@ -5218,7 +5220,7 @@ export const questions = [
   {
     "id": 288,
     "type": "practical",
-    "question": "给定以下模板：\n<ul>\n  <li *ngFor=\"let item of items; index as i\">{{ i }}: {{ item }}</li>\n</ul>\n如果 items 为 [\"a\", \"b\"]，会渲染什么？",
+    "question": "给定以下模板：\n\n```\n<ul>\n  <li *ngFor=\"let item of items; index as i\">{{ i }}: {{ item }}</li>\n</ul>\n```\n\n如果 items 为 [\"a\", \"b\"]，会渲染什么？",
     "options": [
       "<li>0: a</li><li>1: b</li>",
       "<li>a</li><li>b</li>",
@@ -5237,7 +5239,7 @@ export const questions = [
   {
     "id": 289,
     "type": "practical",
-    "question": "给定以下绑定：\n<div [ngClass]=\"{ active: isActive, disabled: isDisabled }\"></div>\n如果 isActive 为 true、isDisabled 为 false，会应用哪些 class？",
+    "question": "给定以下绑定：\n\n```\n<div [ngClass]=\"{ active: isActive, disabled: isDisabled }\"></div>\n```\n\n如果 isActive 为 true、isDisabled 为 false，会应用哪些 class？",
     "options": [
       "仅 disabled",
       "active 和 disabled",
@@ -5255,7 +5257,7 @@ export const questions = [
   {
     "id": 290,
     "type": "practical",
-    "question": "给定以下组件代码：\n@Component({\n  template: \"{{ name }}\"\n})\nclass DemoComponent {\n  name: string | null = null;\n}\n会渲染什么文本？",
+    "question": "给定以下组件代码：\n\n```\n@Component({\n  template: \"{{ name }}\"\n})\nclass DemoComponent {\n  name: string | null = null;\n}\n会渲染什么文本？\n```",
     "options": [
       "null",
       "空文本",
@@ -5273,7 +5275,7 @@ export const questions = [
   {
     "id": 291,
     "type": "practical",
-    "question": "给定以下模板：\n@Component({ template: '<button (click)=\"save($event)\">Save</button>' })\nclass DemoComponent {\n  save(event: Event) { console.log(event.type); }\n}\n点击后会记录什么输出？",
+    "question": "给定以下模板：\n\n```\n@Component({ template: '<button (click)=\"save($event)\">Save</button>' })\nclass DemoComponent {\n  save(event: Event) { console.log(event.type); }\n}\n```\n\n点击后会记录什么输出？",
     "options": [
       "undefined",
       "Save",
@@ -5292,7 +5294,7 @@ export const questions = [
   {
     "id": 292,
     "type": "practical",
-    "question": "给定以下模板：\n<app-profile></app-profile>\n@Component({\n  selector: \"app-profile\",\n  template: \"{{ user }}\"\n})\nclass ProfileComponent {\n  @Input({ required: true }) user = \"\";\n}\n模板编译期间会发生什么？",
+    "question": "给定以下模板：\n\n```\n<app-profile></app-profile>\n@Component({\n  selector: \"app-profile\",\n  template: \"{{ user }}\"\n})\nclass ProfileComponent {\n  @Input({ required: true }) user = \"\";\n}\n```\n\n模板编译期间会发生什么？",
     "options": [
       "Angular 报告缺少必填输入 user",
       "Angular 因 user 有默认值而渲染空文本",
@@ -5311,7 +5313,7 @@ export const questions = [
   {
     "id": 293,
     "type": "practical",
-    "question": "给定以下组件：\nclass DemoComponent implements OnInit, OnDestroy {\n  ngOnInit() { console.log(\"init\"); }\n  ngOnDestroy() { console.log(\"destroy\"); }\n}\n创建并随后移除该组件时，会记录哪些日志？",
+    "question": "给定以下组件：\n\n```\nclass DemoComponent implements OnInit, OnDestroy {\n  ngOnInit() { console.log(\"init\"); }\n  ngOnDestroy() { console.log(\"destroy\"); }\n}\n```\n\n创建并随后移除该组件时，会记录哪些日志？",
     "options": [
       "仅 destroy",
       "每次变更检测都记录 init，并记录一次 destroy",
@@ -5329,7 +5331,7 @@ export const questions = [
   {
     "id": 294,
     "type": "practical",
-    "question": "给定以下服务：\n@Injectable({ providedIn: \"root\" })\nexport class CacheService {\n  hits = 0;\n}\n两个独立组件注入 CacheService。它们会得到什么？",
+    "question": "给定以下服务：\n\n```\n@Injectable({ providedIn: \"root\" })\nexport class CacheService {\n  hits = 0;\n}\n```\n\n两个独立组件注入 CacheService。它们会得到什么？",
     "options": [
       "两个无关的实例",
       "同一根注入器实例",
@@ -5347,7 +5349,7 @@ export const questions = [
   {
     "id": 295,
     "type": "practical",
-    "question": "给定以下 NgModule：\n@NgModule({\n  imports: [CommonModule],\n  exports: [CommonModule, CardComponent],\n  declarations: [CardComponent]\n})\nexport class SharedModule {}\n导入 SharedModule 的模块可以使用什么？",
+    "question": "给定以下 NgModule：\n\n```\n@NgModule({\n  imports: [CommonModule],\n  exports: [CommonModule, CardComponent],\n  declarations: [CardComponent]\n})\nexport class SharedModule {}\n```\n\n导入 SharedModule 的模块可以使用什么？",
     "options": [
       "仅 CardComponent，不能使用 CommonModule 指令",
       "除非也导入 CommonModule，否则什么都不能用",
@@ -5365,7 +5367,7 @@ export const questions = [
   {
     "id": 296,
     "type": "practical",
-    "question": "给定以下组件：\n@Component({ template: \"<p #message>Hi</p>\" })\nclass DemoComponent {\n  message = viewChild.required<ElementRef>(\"message\");\n}\n何时可以安全地首次读取 message()？",
+    "question": "给定以下组件：\n\n```\n@Component({ template: \"<p #message>Hi</p>\" })\nclass DemoComponent {\n  message = viewChild.required<ElementRef>(\"message\");\n}\n何时可以安全地首次读取 message()？\n```",
     "options": [
       "视图已初始化之后",
       "构造函数中",
@@ -5383,7 +5385,7 @@ export const questions = [
   {
     "id": 297,
     "type": "practical",
-    "question": "给定以下指令：\n@Directive({\n  selector: \"[appActive]\",\n  host: { \"[class.active]\": \"isActive\" }\n})\nclass ActiveDirective { isActive = true; }\n宿主会应用什么 class？",
+    "question": "给定以下指令：\n\n```\n@Directive({\n  selector: \"[appActive]\",\n  host: { \"[class.active]\": \"isActive\" }\n})\nclass ActiveDirective { isActive = true; }\n```\n\n宿主会应用什么 class？",
     "options": [
       "没有 class，因为宿主绑定需要 signal",
       "点击后才应用 active",
@@ -5401,7 +5403,7 @@ export const questions = [
   {
     "id": 298,
     "type": "practical",
-    "question": "给定以下输入和模板：\nclass ToggleComponent {\n  @Input({ transform: booleanAttribute }) enabled = false;\n}\n@Component({ template: \"<app-toggle enabled></app-toggle>\" })\nclass HostComponent {}\nToggleComponent 中 enabled 的值是什么？",
+    "question": "给定以下输入和模板：\n\n```\nclass ToggleComponent {\n  @Input({ transform: booleanAttribute }) enabled = false;\n}\n@Component({ template: \"<app-toggle enabled></app-toggle>\" })\nclass HostComponent {}\n```\n\nToggleComponent 中 enabled 的值是什么？",
     "options": [
       "false",
       "true",
@@ -5420,7 +5422,7 @@ export const questions = [
   {
     "id": 299,
     "type": "practical",
-    "question": "给定以下启动提供者：\nbootstrapApplication(AppComponent, {\n  providers: [provideZoneChangeDetection({ eventCoalescing: true })]\n});\neventCoalescing 改变了什么？",
+    "question": "给定以下启动提供者：\n\n```\nbootstrapApplication(AppComponent, {\n  providers: [provideZoneChangeDetection({ eventCoalescing: true })]\n});\n```\n\neventCoalescing 改变了什么？",
     "options": [
       "禁用所有变更检测。",
       "强制每个 DOM 事件进行一次变更检测。",
@@ -5438,7 +5440,7 @@ export const questions = [
   {
     "id": 300,
     "type": "practical",
-    "question": "给定以下子组件：\n@Component({ template: '<button (click)=\"save.emit(1)\">Save</button>' })\nclass ChildComponent { @Output() save = new EventEmitter<number>(); }\n父模板：<app-child (save)=\"total += $event\"></app-child>\n如果 total 初始为 0 且按钮被点击，total 是什么？",
+    "question": "给定以下子组件：\n\n```\n@Component({ template: '<button (click)=\"save.emit(1)\">Save</button>' })\nclass ChildComponent { @Output() save = new EventEmitter<number>(); }\n父模板：<app-child (save)=\"total += $event\"></app-child>\n```\n\n如果 total 初始为 0 且按钮被点击，total 是什么？",
     "options": [
       "1",
       "0",
@@ -5452,6 +5454,3654 @@ export const questions = [
       "inputs-outputs",
       "components",
       "data-binding"
+    ]
+  },
+  {
+    "id": 301,
+    "type": "theoretical",
+    "question": "ViewEncapsulation.ShadowDom 对组件样式有什么作用？",
+    "options": [
+      "禁用所有组件样式，直到它们被添加到 index.html",
+      "将组件样式复制到共享的全局样式表",
+      "在组件的 shadow DOM 树内部限定样式的作用域，使样式不会泄漏到其他组件",
+      "使组件样式应用于文档中的每个元素"
+    ],
+    "correctIndex": 2,
+    "explanation": "ShadowDom 封装将样式附加到组件的 shadow 边界。与模拟的默认封装不同，shadow 树外部的选择器不会受其影响，全局样式也不会简单地流入其中。",
+    "docUrl": "https://angular.dev/guide/components",
+    "topics": [
+      "components",
+      "decorators"
+    ]
+  },
+  {
+    "id": 302,
+    "type": "theoretical",
+    "question": "模板中的模板引用变量（例如 #box）是什么？",
+    "options": [
+      "根据元素的文本自动创建的组件属性",
+      "指向元素或指令实例的命名句柄，可在同一模板的其他位置使用",
+      "Angular 应用于该元素的 CSS 类",
+      "每个子组件都可用的路由参数"
+    ],
+    "correctIndex": 1,
+    "explanation": "模板引用变量使用 #name 声明，可在该模板中传递给事件处理函数或属性绑定。除非指令用 exportAs 导出了不同值，否则其值就是该元素本身。",
+    "docUrl": "https://angular.dev/guide/templates",
+    "topics": [
+      "templates",
+      "data-binding"
+    ]
+  },
+  {
+    "id": 303,
+    "type": "theoretical",
+    "question": "什么时候应使用 [attr.aria-label] 这样的属性绑定，而不是属性绑定（property binding）？",
+    "options": [
+      "每当值来自组件属性时",
+      "当设置没有对应 DOM 属性的 HTML 属性时，或属性值必须为字符串时",
+      "仅在由 NgModel 管理的表单内",
+      "仅用于组件宿主元素上的属性"
+    ],
+    "correctIndex": 1,
+    "explanation": "属性绑定设置 DOM 属性；属性（attribute）绑定设置字面 HTML 属性。没有匹配属性的属性，或必须渲染为字符串的 aria/data 属性，需要使用 [attr.name]。",
+    "docUrl": "https://angular.dev/guide/templates",
+    "topics": [
+      "templates",
+      "data-binding"
+    ]
+  },
+  {
+    "id": 304,
+    "type": "theoretical",
+    "question": "[style.width.px] 这样的样式绑定中的单位后缀有什么作用？",
+    "options": [
+      "将值从像素转换为百分比",
+      "按宽度像素数重复该样式",
+      "绑定 width 属性，而不是 CSS 样式",
+      "在将数值应用于样式之前，为其追加单位 px"
+    ],
+    "correctIndex": 3,
+    "explanation": "[style.prop.unit] 中的 .unit 后缀使 Angular 在绑定值为数值时追加该单位。没有它，数字没有单位，浏览器可能会忽略该声明。",
+    "docUrl": "https://angular.dev/tutorials/learn-angular/3-data-binding",
+    "topics": [
+      "data-binding",
+      "templates"
+    ]
+  },
+  {
+    "id": 305,
+    "type": "theoretical",
+    "question": "双向绑定 [(value)] 会解糖（desugar）为什么？",
+    "options": [
+      "属性绑定 [value] 加上与之匹配的 (valueChange) 输出的事件绑定",
+      "一个 ngModel 指令加一个名为 value 的表单控件",
+      "一个显示或隐藏该元素的结构型指令",
+      "两个属性绑定，一个用于读取，一个用于写入"
+    ],
+    "correctIndex": 0,
+    "explanation": "香蕉盒（banana-in-a-box）语法将 [value] 属性绑定与 (valueChange) 事件绑定组合起来。因此自定义双向绑定需要一个输入和一个名为 <input>Change 的对应输出。",
+    "docUrl": "https://angular.dev/tutorials/learn-angular/3-data-binding",
+    "topics": [
+      "data-binding",
+      "inputs-outputs"
+    ]
+  },
+  {
+    "id": 306,
+    "type": "theoretical",
+    "question": "对于 ngTemplateOutlet，可选的上下文对象提供什么？",
+    "options": [
+      "outlet 组件的路由参数",
+      "模板的新依赖注入作用域",
+      "通过 ng-template 中声明的 let- 变量暴露给模板的值",
+      "模板插入位置之前的 DOM 元素"
+    ],
+    "correctIndex": 2,
+    "explanation": "ngTemplateOutlet 会实例化所引用的模板并传入一个上下文对象。模板为每个希望接收的上下文条目声明一个 let- 变量。",
+    "docUrl": "https://angular.dev/guide/structural-directives",
+    "topics": [
+      "structural-directives",
+      "templates"
+    ]
+  },
+  {
+    "id": 307,
+    "type": "theoretical",
+    "question": "从未被实例化的 ng-template 的内容会怎样？",
+    "options": [
+      "它会作为可见注释渲染在页面中",
+      "由于模板未被使用，Angular 会抛出错误",
+      "它会被解析，但不会渲染到 DOM 中",
+      "它会替换声明该模板的元素"
+    ],
+    "correctIndex": 2,
+    "explanation": "ng-template 只定义一个可复用的模板片段。在结构型指令或 ngTemplateOutlet 基于它创建嵌入视图之前，DOM 中不会出现任何内容。",
+    "docUrl": "https://angular.dev/guide/structural-directives",
+    "topics": [
+      "structural-directives",
+      "templates"
+    ]
+  },
+  {
+    "id": 308,
+    "type": "theoretical",
+    "question": "在 *ngFor 搭配 let i = index 这类微语法中，该声明绑定什么？",
+    "options": [
+      "一个在多次渲染之间保持不变的名为 i 的组件字段",
+      "应用于 items 的名为 index 的管道",
+      "绑定到嵌入视图上下文值 index 的本地模板变量 i",
+      "路由器使用的路由索引"
+    ],
+    "correctIndex": 2,
+    "explanation": "结构型指令微语法将 let-x = y 展开为绑定到嵌入视图上下文中 y 条目的本地变量。first、last、even 和 odd 等其他上下文值也可以同样绑定。",
+    "docUrl": "https://angular.dev/guide/structural-directives",
+    "topics": [
+      "structural-directives",
+      "directives"
+    ]
+  },
+  {
+    "id": 309,
+    "type": "theoretical",
+    "question": "自定义结构型指令类必须注入什么，才能基于其模板创建嵌入视图？",
+    "options": [
+      "HttpClient 和 Router，以便获取视图",
+      "仅 ChangeDetectorRef 和 NgZone",
+      "宿主模板的 TemplateRef 和插入点所在的 ViewContainerRef",
+      "仅 ElementRef 和 Renderer2"
+    ],
+    "correctIndex": 2,
+    "explanation": "结构型指令通过 TemplateRef 接收模板，通过 ViewContainerRef 接收容器。然后它调用容器上的 createEmbeddedView 来渲染模板副本。",
+    "docUrl": "https://angular.dev/guide/structural-directives",
+    "topics": [
+      "structural-directives",
+      "directives"
+    ]
+  },
+  {
+    "id": 310,
+    "type": "theoretical",
+    "question": "*ngFor 中旧版 trackBy 函数的作用是什么，@for 中的 track 表达式又有什么作用？",
+    "options": [
+      "在渲染前对条目排序",
+      "为每个条目提供稳定标识，使现有 DOM 和视图状态可以复用",
+      "限制一次渲染的条目数量",
+      "从集合中移除重复条目"
+    ],
+    "correctIndex": 1,
+    "explanation": "trackBy（以及 @for 的 track）按键而不是按位置标识更新过程中的条目。因此重排时会移动现有视图而不是重新创建，从而保留焦点和内部状态。",
+    "docUrl": "https://angular.dev/guide/structural-directives",
+    "topics": [
+      "structural-directives",
+      "control-flow"
+    ]
+  },
+  {
+    "id": 311,
+    "type": "theoretical",
+    "question": "[ngStyle] 接受什么并应用到其宿主元素？",
+    "options": [
+      "逗号分隔的类名列表",
+      "外部样式表的 URL",
+      "将 CSS 属性映射到值的对象（或 null），随对象变化更新样式",
+      "仅名为 color 的单个样式属性"
+    ],
+    "correctIndex": 2,
+    "explanation": "NgStyle 将每个键/值对作为内联样式应用，并随绑定对象变化更新元素。键可包含 width.px 这样的单位后缀，null 会清除先前设置的样式。",
+    "docUrl": "https://angular.dev/guide/attribute-directives",
+    "topics": [
+      "attribute-directives",
+      "data-binding"
+    ]
+  },
+  {
+    "id": 312,
+    "type": "theoretical",
+    "question": "value | slice:1:3 这样的管道表达式中冒号分隔的参数是什么？",
+    "options": [
+      "在输入值之后传递给管道 transform 方法的其他参数",
+      "与管道名匹配的命名选项",
+      "管道消费的路由参数",
+      "应用于输出的 CSS 伪类"
+    ],
+    "correctIndex": 0,
+    "explanation": "管道名之后的参数用冒号分隔，并按顺序在管道值之后传递给 transform(value, ...args)。它们是模板表达式，因此可以引用组件状态。",
+    "docUrl": "https://angular.dev/guide/pipes",
+    "topics": [
+      "pipes",
+      "templates"
+    ]
+  },
+  {
+    "id": 313,
+    "type": "theoretical",
+    "question": "非纯管道（pure: false）尽管每次变更检测都要运行，何时有用？",
+    "options": [
+      "让管道只在启动时运行一次",
+      "阻止 Angular 检查该组件",
+      "在模板中覆盖管道名称",
+      "用于输入引用从不变、却必须刷新的时间或流值"
+    ],
+    "correctIndex": 3,
+    "explanation": "纯管道仅在其输入引用变化时重新运行，适合不可变数据。非纯管道在每个变更检测周期都会被重新求值，适合当前时间或 async 管道结果等值，但有性能代价。",
+    "docUrl": "https://angular.dev/guide/pipes",
+    "topics": [
+      "pipes",
+      "change-detection"
+    ]
+  },
+  {
+    "id": 314,
+    "type": "theoretical",
+    "question": "currency 等数字管道的 digitsInfo 参数（如 '1.2-2'）是什么形式？",
+    "options": [
+      "用于格式化时间戳的日期模式",
+      "最小整数位数 . 最小小数位数 - 最大小数位数",
+      "请求的 HTTP 重试次数",
+      "管道接受的值的范围"
+    ],
+    "correctIndex": 1,
+    "explanation": "digitsInfo 的形式为 minIntegerDigits.minFractionDigits-maxFractionDigits。例如 '1.2-2' 表示至少一位整数位，四舍五入后恰好两位小数。",
+    "docUrl": "https://angular.dev/guide/pipes",
+    "topics": [
+      "pipes",
+      "templates"
+    ]
+  },
+  {
+    "id": 315,
+    "type": "theoretical",
+    "question": "titlecase 管道对 'the quick brown' 这样的字符串做什么？",
+    "options": [
+      "将字符串中的每个字母大写",
+      "将每个单词的首字母大写，并将其余字母小写",
+      "只将第一个单词大写",
+      "颠倒单词顺序"
+    ],
+    "correctIndex": 1,
+    "explanation": "TitleCasePipe 按区域设置的单词边界对每个单词做标题式大小写。它将每个单词的其余部分小写，不同于只大写首字母的转换。",
+    "docUrl": "https://angular.dev/guide/pipes",
+    "topics": [
+      "pipes"
+    ]
+  },
+  {
+    "id": 316,
+    "type": "theoretical",
+    "question": "对于懒加载服务，providedIn: 'root' 与 providedIn: 'any' 有什么区别？",
+    "options": [
+      "'any' 每次注入都新建一个实例",
+      "'root' 限定作用域为单个组件",
+      "'any' 在最先加载它的注入器中注册该服务，而 'root' 始终使用根注入器",
+      "'any' 为该服务禁用依赖注入"
+    ],
+    "correctIndex": 2,
+    "explanation": "providedIn: 'any' 行为类似 'root'，但注册在第一个加载该服务的注入器中，包括懒加载特性注入器。因此它可能每个懒加载上下文创建一个独立实例，而不是应用范围的单一单例。",
+    "docUrl": "https://angular.dev/guide/di",
+    "topics": [
+      "dependency-injection",
+      "services",
+      "lazy-loading"
+    ]
+  },
+  {
+    "id": 317,
+    "type": "theoretical",
+    "question": "inject() 函数可以在构造函数之外哪里调用？",
+    "options": [
+      "仅在构造之后类的方法内",
+      "仅在构造函数内，任何其他地方都不行",
+      "在字段初始化器中，或在注入上下文中运行的函数内，例如路由守卫",
+      "仅在模板中"
+    ],
+    "correctIndex": 2,
+    "explanation": "inject() 在注入上下文中调用时解析依赖：构造函数、字段初始化器，或守卫、拦截器、effect 等框架回调。之后在该上下文之外调用会抛出错误。",
+    "docUrl": "https://angular.dev/guide/di",
+    "topics": [
+      "dependency-injection",
+      "services"
+    ]
+  },
+  {
+    "id": 318,
+    "type": "theoretical",
+    "question": "什么时候用 InjectionToken 来提供依赖很有用？",
+    "options": [
+      "替换路由配置中的路由",
+      "将服务标记为 providedIn root",
+      "声明组件输入",
+      "依赖没有可当作令牌的类时，例如配置值或接口"
+    ],
+    "correctIndex": 3,
+    "explanation": "InjectionToken<T> 是用于没有类构造函数的运行时令牌，如普通对象或接口类型的配置。提供者将值注册到该令牌下，消费者注入该令牌。",
+    "docUrl": "https://angular.dev/guide/di",
+    "topics": [
+      "dependency-injection",
+      "services"
+    ]
+  },
+  {
+    "id": 319,
+    "type": "theoretical",
+    "question": "inject(Token, { optional: true }) 中的 optional: true 选项在无提供者时会做什么？",
+    "options": [
+      "返回 null 而不抛出错误",
+      "自动创建一个新实例",
+      "将依赖设为单例",
+      "将提供者标记为懒加载"
+    ],
+    "correctIndex": 0,
+    "explanation": "设置 optional: true 后，若找不到提供者，inject 返回 null，而不是抛出 NullInjectorError。这对应于可选依赖的旧版 @Optional() 装饰器。",
+    "docUrl": "https://angular.dev/guide/di",
+    "topics": [
+      "dependency-injection",
+      "decorators"
+    ]
+  },
+  {
+    "id": 320,
+    "type": "theoretical",
+    "question": "{ provide: Logger, useFactory: () => createLogger() } 这样的提供者注册了什么？",
+    "options": [
+      "Angular 无参数实例化的类",
+      "从另一个令牌复用的现有实例",
+      "返回函数其返回值作为 Logger 依赖的工厂函数",
+      "包含 Logger 的懒加载模块"
+    ],
+    "correctIndex": 2,
+    "explanation": "useFactory 注册一个函数；Angular 调用它（在注入上下文中，因此可注入其他令牌），并将返回值作为依赖。要实例化类用 useClass，要提供现有值用 useValue。",
+    "docUrl": "https://angular.dev/guide/di",
+    "topics": [
+      "dependency-injection",
+      "services"
+    ]
+  },
+  {
+    "id": 321,
+    "type": "theoretical",
+    "question": "providers 数组中的 { provide: NewToken, useExisting: OldToken } 做什么？",
+    "options": [
+      "将 NewToken 注册为解析到与 OldToken 相同实例的别名",
+      "在应用启动时复制 OldToken 的值",
+      "在应用各处替换 OldToken",
+      "首次使用时懒加载 OldToken"
+    ],
+    "correctIndex": 0,
+    "explanation": "useExisting 将一个令牌设为另一提供者的别名。两个令牌都解析到完全相同的实例，当类库期望的令牌已被你的应用提供时很方便。",
+    "docUrl": "https://angular.dev/guide/di",
+    "topics": [
+      "dependency-injection",
+      "services"
+    ]
+  },
+  {
+    "id": 322,
+    "type": "theoretical",
+    "question": "对同一令牌的提供者设置 multi: true 有什么作用？",
+    "options": [
+      "为每个提供者创建独立的子注入器",
+      "将令牌限于懒加载路由",
+      "将所有注册值收集为注入为单个依赖的一个数组",
+      "使最后的注册覆盖较早的注册"
+    ],
+    "correctIndex": 2,
+    "explanation": "设置 multi: true 后，同一令牌的多个提供者会合并为一个数组。拦截器通常这样注册，因此多个拦截器可以共存于 HTTP_INTERCEPTORS 之下。",
+    "docUrl": "https://angular.dev/guide/di",
+    "topics": [
+      "dependency-injection",
+      "interceptors"
+    ]
+  },
+  {
+    "id": 323,
+    "type": "theoretical",
+    "question": "若组件在其自身 providers 数组中列出某服务，而不是使用 providedIn: 'root'，会有什么变化？",
+    "options": [
+      "该组件及其后代获得自有实例，遮盖根实例",
+      "该服务对子组件不可用",
+      "Angular 每次渲染都新建实例",
+      "该服务被全局注册到整个应用"
+    ],
+    "correctIndex": 0,
+    "explanation": "组件上的提供者会在该组件的注入器作用域中创建实例。后代共享它，但每个接收组件作用域提供者的兄弟组件得到独立实例，而不是根单例。",
+    "docUrl": "https://angular.dev/guide/di",
+    "topics": [
+      "dependency-injection",
+      "components"
+    ]
+  },
+  {
+    "id": 324,
+    "type": "theoretical",
+    "question": "@ContentChild 用于查询什么？",
+    "options": [
+      "仅组件自身模板内的元素",
+      "父组件投影的、匹配查询的内容，其可用时机早于视图内容",
+      "路由器管理的路由组件",
+      "结构型指令创建的 DOM 节点"
+    ],
+    "correctIndex": 1,
+    "explanation": "@ContentChild（以及 contentChild signal 查询）查找父组件投影到组件标签之间的节点。由于该内容来自父组件，在 ngAfterContentInit 时即可用，早于视图完全初始化。",
+    "docUrl": "https://angular.dev/guide/components/viewchild",
+    "topics": [
+      "viewchild",
+      "content-projection"
+    ]
+  },
+  {
+    "id": 325,
+    "type": "theoretical",
+    "question": "ngAfterContentInit 在什么之后运行，用途是什么？",
+    "options": [
+      "视图子元素渲染完成后；用于读取 DOM",
+      "Angular 初始化投影内容之后；钩子中可读取 @ContentChild 结果",
+      "组件正在被销毁时；用于清理",
+      "在构造函数之前运行"
+    ],
+    "correctIndex": 1,
+    "explanation": "投影（内容）子元素在 ngAfterContentInit 之前初始化，因此此处是可靠读取 @ContentChild 查询的第一个安全点。",
+    "docUrl": "https://angular.dev/guide/lifecycle-hooks",
+    "topics": [
+      "lifecycle-hooks",
+      "content-projection"
+    ]
+  },
+  {
+    "id": 326,
+    "type": "theoretical",
+    "question": "什么时候应实现 ngDoCheck，而不是依赖 ngOnChanges？",
+    "options": [
+      "每个组件的每个输入都应如此",
+      "仅用于替代 ngOnInit",
+      "当需要检测可变集合或其他 Angular 无法通过引用察觉的变化时",
+      "当组件仅使用 signal 时"
+    ],
+    "correctIndex": 2,
+    "explanation": "ngOnChanges 仅在输入引用变化时触发。ngDoCheck 在每个变更检测周期运行，结合 IterableDiffer 可检测数组 push 等就地变异。",
+    "docUrl": "https://angular.dev/guide/lifecycle-hooks",
+    "topics": [
+      "lifecycle-hooks",
+      "inputs-outputs"
+    ]
+  },
+  {
+    "id": 327,
+    "type": "theoretical",
+    "question": "传入 ngOnChanges 的 SimpleChanges 对象对每个变化的输入包含什么？",
+    "options": [
+      "仅新值和输入的 DOM 元素",
+      "变化的路由参数列表",
+      "组件的完整模板 HTML",
+      "先前值和当前值，以及初始绑定时的 firstChange 标志"
+    ],
+    "correctIndex": 3,
+    "explanation": "ngOnChanges 为每个变化的输入接收一个 SimpleChange，包含 previousValue、currentValue，且首次赋值时 firstChange === true。输入引用不变时它不会再次触发。",
+    "docUrl": "https://angular.dev/guide/lifecycle-hooks",
+    "topics": [
+      "lifecycle-hooks",
+      "inputs-outputs"
+    ]
+  },
+  {
+    "id": 328,
+    "type": "theoretical",
+    "question": "为什么在 ngAfterViewChecked 中写入绑定状态有风险？",
+    "options": [
+      "Angular 禁止生命周期钩子中的一切副作用",
+      "它使 ngOnInit 永远无法运行",
+      "它可能安排另一次检查并触发 ExpressionChangedAfterItHasBeenChecked 错误或循环",
+      "它删除组件模板"
+    ],
+    "correctIndex": 2,
+    "explanation": "检查期间变异绑定会使渲染值与刚结束的检查所见的值不同。Angular 在开发模式下检测到这一点并抛出 ExpressionChangedAfterItHasBeenCheckedError。",
+    "docUrl": "https://angular.dev/guide/lifecycle-hooks",
+    "topics": [
+      "lifecycle-hooks",
+      "change-detection"
+    ]
+  },
+  {
+    "id": 329,
+    "type": "theoretical",
+    "question": "与实现 ngOnDestroy 相比，DestroyRef.onDestroy(callback) 保证什么？",
+    "options": [
+      "它在组件构造函数之前运行",
+      "它在每次变更检测时运行",
+      "回调在关联注入器或组件被销毁时运行，无需实现接口",
+      "它替代了取消订阅流的需要"
+    ],
+    "correctIndex": 2,
+    "explanation": "向 DestroyRef 注册是编写清理逻辑的函数式、易组合等价方式。takeUntilDestroyed 建立在此之上，回调在注入上下文被销毁时运行。",
+    "docUrl": "https://angular.dev/guide/lifecycle-hooks",
+    "topics": [
+      "lifecycle-hooks",
+      "dependency-injection"
+    ]
+  },
+  {
+    "id": 330,
+    "type": "theoretical",
+    "question": "用作输入转换（如 booleanAttribute）的函数必须满足什么？",
+    "options": [
+      "它返回输入值的 Observable",
+      "它必须是组件类上的方法",
+      "它接受绑定的字符串值，在赋值前返回转换后的输入类型",
+      "它在每次检查时于 ngOnInit 之后运行"
+    ],
+    "correctIndex": 2,
+    "explanation": "输入转换是纯函数，在传入值存入输入前对其应用。booleanAttribute 将裸属性（空字符串）转换为 true，将字面字符串 'false' 转换为 false，模拟 HTML 布尔属性。",
+    "docUrl": "https://angular.dev/guide/decorators",
+    "topics": [
+      "decorators",
+      "inputs-outputs"
+    ]
+  },
+  {
+    "id": 331,
+    "type": "theoretical",
+    "question": "model() signal 自动声明了什么额外输出？",
+    "options": [
+      "自动生成的表单控件",
+      "组件的新路由",
+      "宿主元素的 ChangeDetectorRef",
+      "每当在组件内部设置 model 值时发出的 <name>Change 输出"
+    ],
+    "correctIndex": 3,
+    "explanation": "model() 创建可写 signal 输入，外加一个以输入名加 Change 命名的配套输出（例如 value 与 valueChange）。这种配对使 [(value)] 能与 signal 一起用于双向绑定。",
+    "docUrl": "https://angular.dev/guide/signals",
+    "topics": [
+      "signals",
+      "inputs-outputs"
+    ]
+  },
+  {
+    "id": 332,
+    "type": "theoretical",
+    "question": "带绑定输入的组件，正确生命周期顺序以什么开始？",
+    "options": [
+      "构造函数，然后 ngOnChanges，然后 ngOnInit，然后 ngDoCheck",
+      "ngOnInit，然后构造函数，然后 ngOnChanges",
+      "ngAfterViewInit，然后 ngOnInit，然后 ngOnChanges",
+      "ngOnDestroy，然后 ngDoCheck，然后 ngOnInit"
+    ],
+    "correctIndex": 0,
+    "explanation": "Angular 构造实例，应用首批输入绑定（触发 ngOnChanges），调用 ngOnInit，然后在内容和视图钩子之前的每次检查都运行 ngDoCheck。",
+    "docUrl": "https://angular.dev/guide/lifecycle-hooks",
+    "topics": [
+      "lifecycle-hooks",
+      "inputs-outputs"
+    ]
+  },
+  {
+    "id": 333,
+    "type": "theoretical",
+    "question": "对于 OnPush 组件，为什么不改变引用的情况下变异 @Input 对象的属性无法更新视图？",
+    "options": [
+      "Angular 深度冻结所有输入对象",
+      "OnPush 组件从不重新渲染",
+      "子组件必须手动调用 ngOnChanges",
+      "OnPush 比较输入引用；相同引用被视为未变化"
+    ],
+    "correctIndex": 3,
+    "explanation": "OnPush 假定输入不可变：引用相同时，Angular 跳过对该子树检查。更新要渲染，必须产生新对象引用（或标记为检查）。",
+    "docUrl": "https://angular.dev/guide/change-detection",
+    "topics": [
+      "change-detection",
+      "inputs-outputs"
+    ]
+  },
+  {
+    "id": 334,
+    "type": "theoretical",
+    "question": "ChangeDetectorRef.detach() 做什么？",
+    "options": [
+      "将组件永久从 DOM 分离",
+      "取消组件中所有 Observable 的订阅",
+      "将组件切换为 Default 策略",
+      "将组件子树从自动变更检测中移除，直到调用 reattach()"
+    ],
+    "correctIndex": 3,
+    "explanation": "detach() 将子树排除在变更检测遍历之外，但 detectChanges() 仍可手动同步运行它。reattach() 恢复子树自动检查。",
+    "docUrl": "https://angular.dev/guide/change-detection",
+    "topics": [
+      "change-detection",
+      "components"
+    ]
+  },
+  {
+    "id": 335,
+    "type": "theoretical",
+    "question": "在启用 Zone 的应用中，NgZone 的 onStable 事件通知什么？",
+    "options": [
+      "signal 不再在应用任何位置变化",
+      "路由器完成一次导航",
+      "HTTP 请求返回状态 200",
+      "Angular zone 变为稳定：没有待处理的微任务、定时器或任务剩余"
+    ],
+    "correctIndex": 3,
+    "explanation": "onStable 在 zone 的任务计数排空、Angular 空闲时发出。测试和类库用它得知 zone 内的异步工作已完成。",
+    "docUrl": "https://angular.dev/guide/zone",
+    "topics": [
+      "zone-js",
+      "change-detection"
+    ]
+  },
+  {
+    "id": 336,
+    "type": "theoretical",
+    "question": "传给 signal(initial, { equal }) 的自定义相等函数控制什么？",
+    "options": [
+      "signal 如何序列化为 JSON",
+      "signal 是否可在模板中读取",
+      "服务器使用的初始值",
+      "设置值是否算一次变化并通知消费者"
+    ],
+    "correctIndex": 3,
+    "explanation": "默认 signal 用 Object.is 比较。自定义 equal 函数可在新值被视为等价时抑制通知，防止下游 computed 和 effect 重新运行。",
+    "docUrl": "https://angular.dev/guide/signals",
+    "topics": [
+      "signals",
+      "computed-signals"
+    ]
+  },
+  {
+    "id": 337,
+    "type": "theoretical",
+    "question": "linkedSignal 比普通可写 signal 多了什么？",
+    "options": [
+      "一个可写 signal，其值在源变化时根据源表达式重置",
+      "只能在 effect 中读取的 signal",
+      "与 URL 的自动同步",
+      "由 localStorage 支持的 signal"
+    ],
+    "correctIndex": 0,
+    "explanation": "linkedSignal(source, computation) 可在本地写入，但源值变化时根据源重新计算，适用于从输入派生的可编辑状态。普通 signal 从不自行重新同步。",
+    "docUrl": "https://angular.dev/guide/signals",
+    "topics": [
+      "signals",
+      "inputs-outputs"
+    ]
+  },
+  {
+    "id": 338,
+    "type": "theoretical",
+    "question": "toObservable(signalRef) 返回什么，什么时候发出值？",
+    "options": [
+      "解析为 signal 初始值的 Promise",
+      "仅在手动订阅时发出值的 Observable",
+      "仅发出一次、signal 完成时发出的 Observable",
+      "signal 变化时发出其值的 Observable"
+    ],
+    "correctIndex": 3,
+    "explanation": "toObservable 在注入上下文中将可写/只读 signal 桥接到 RxJS 流。它在订阅时发出当前值，每次变化再发出，并在上下文销毁时完成。",
+    "docUrl": "https://angular.dev/guide/signals",
+    "topics": [
+      "signals",
+      "observables"
+    ]
+  },
+  {
+    "id": 339,
+    "type": "theoretical",
+    "question": "afterRenderEffect 与 effect() 有何不同？",
+    "options": [
+      "它的回调在当前组件渲染到 DOM 后运行",
+      "它在引导期间于构造函数之前运行",
+      "它完全替代变更检测",
+      "它在 SSR 期间于服务器运行"
+    ],
+    "correctIndex": 0,
+    "explanation": "afterRenderEffect 安排工作在渲染后运行，因此可安全地进行依赖已完成视图的 DOM 读取和写入。普通 effect() 在渲染外运行，不保证看到更新后的 DOM。",
+    "docUrl": "https://angular.dev/guide/effects",
+    "topics": [
+      "effects",
+      "signals",
+      "lifecycle-hooks"
+    ]
+  },
+  {
+    "id": 340,
+    "type": "theoretical",
+    "question": "RxJS defer 操作符对生产者的处理与 of(...) 有什么不同？",
+    "options": [
+      "它将所有发出延迟一个 tick",
+      "它为每次订阅重新调用 Observable 工厂",
+      "它在所有观察者之间共享一次订阅",
+      "它不发出任何值就完成"
+    ],
+    "correctIndex": 1,
+    "explanation": "defer 为每个订阅者调用工厂，因此每次订阅都获得独立的创建逻辑，适用于生产者依赖订阅时刻而非创建时刻状态的情形。",
+    "docUrl": "https://angular.dev/guide/rx-library",
+    "topics": [
+      "rxjs",
+      "observables"
+    ]
+  },
+  {
+    "id": 341,
+    "type": "theoretical",
+    "question": "shareReplay({ bufferSize: 1, refCount: true }) 中 refCount: true 改变什么？",
+    "options": [
+      "将回放限制为一秒的值",
+      "保证任意时刻恰好只有一个订阅者",
+      "订阅者数降为零时源取消订阅并重置回放缓冲",
+      "禁用迟到订阅者的回放"
+    ],
+    "correctIndex": 2,
+    "explanation": "设置 refCount 后，共享源在第一个订阅者到达时连接，最后一个离开时断开并清空缓冲值。不设置时，第一个订阅者到达后源会永久保持订阅。",
+    "docUrl": "https://angular.dev/guide/rx-library",
+    "topics": [
+      "rxjs",
+      "observables"
+    ]
+  },
+  {
+    "id": 342,
+    "type": "theoretical",
+    "question": "AsyncSubject 向订阅者发出什么？",
+    "options": [
+      "像 Subject 一样立即发出每个值",
+      "仅在完成时发出完成前的最后一个值，且只发出一次",
+      "初始值加上其后的所有值",
+      "出错前什么都不发，出错时发错误"
+    ],
+    "correctIndex": 1,
+    "explanation": "AsyncSubject 只缓冲最新值，仅在调用 complete() 时发出。订阅已完成的 AsyncSubject 仍能收到该最终值。",
+    "docUrl": "https://angular.dev/guide/rx-library",
+    "topics": [
+      "subjects",
+      "rxjs",
+      "observables"
+    ]
+  },
+  {
+    "id": 343,
+    "type": "theoretical",
+    "question": "内层 Observable 活跃时，exhaustMap 如何处理新的源值？",
+    "options": [
+      "在当前内层 Observable 完成前忽略它们",
+      "取消当前内层 Observable",
+      "排队并按顺序运行",
+      "并发合并它们"
+    ],
+    "correctIndex": 0,
+    "explanation": "exhaustMap 在忙时丢弃源发出，与 switchMap（取消当前）、concatMap（排队）不同。它适合登录点击等情形：请求进行期间的重复点击应被忽略。",
+    "docUrl": "https://angular.dev/guide/rx-library",
+    "topics": [
+      "rxjs",
+      "observables"
+    ]
+  },
+  {
+    "id": 344,
+    "type": "theoretical",
+    "question": "@ViewChildren 返回的 QueryList 除匹配条目外还暴露什么？",
+    "options": [
+      "每个子元素对应的父组件实例",
+      "每个匹配元素的路由数据",
+      "创建每个子元素的注入器",
+      "匹配视图集合变化时发出的 changes Observable"
+    ],
+    "correctIndex": 3,
+    "explanation": "QueryList 是匹配视图实例/指令的可迭代对象，并带有 changes 流。订阅 changes 可在子元素被动态添加或删除时得到通知，而不仅仅在查询时。",
+    "docUrl": "https://angular.dev/guide/components/viewchild",
+    "topics": [
+      "viewchild",
+      "components"
+    ]
+  },
+  {
+    "id": 345,
+    "type": "theoretical",
+    "question": "@HostListener('window:resize') 与普通 'resize' 宿主监听器有何不同？",
+    "options": [
+      "仅在服务器端渲染时触发",
+      "自动触发两次变更检测",
+      "监听 window 对象而不是宿主元素",
+      "第一次 resize 后移除监听器"
+    ],
+    "correctIndex": 2,
+    "explanation": "HostListener 目标可加 window: 或 document: 前缀，以便在宿主元素之外监听。普通名称监听指令应用到的元素。",
+    "docUrl": "https://angular.dev/guide/components/host-elements",
+    "topics": [
+      "host-binding",
+      "directives"
+    ]
+  },
+  {
+    "id": 346,
+    "type": "theoretical",
+    "question": "在 @for 中 track $index 时，从列表中间移除条目会怎样？",
+    "options": [
+      "Angular 抛出重复键错误",
+      "被移除视图的本地状态移动到下一个条目",
+      "视图按位置匹配，幸存视图以移位后的条目值复用",
+      "Angular 每次检查都重建所有视图"
+    ],
+    "correctIndex": 2,
+    "explanation": "按 $index 跟踪将视图绑定到位置而非身份。移除中间元素后视图按索引复用，因此每个视图的本地状态留在槽位上而非条目上。",
+    "docUrl": "https://angular.dev/guide/templates/control-flow",
+    "topics": [
+      "control-flow",
+      "templates"
+    ]
+  },
+  {
+    "id": 347,
+    "type": "theoretical",
+    "question": "默认模拟（emulated）封装相对于全局 CSS 在组件样式上有何关键好处？",
+    "options": [
+      "组件样式按生成的属性限定作用域，只应用于该组件视图内",
+      "样式存于 shadow DOM，与文档样式完全隔离",
+      "样式被编译为 TypeScript 类",
+      "样式被内联到模板 HTML"
+    ],
+    "correctIndex": 0,
+    "explanation": "模拟封装用唯一属性重写选择器，并将样式放入文档 head。它防止大多数意外泄漏，同时保留正常 CSS 继承和工具行为。",
+    "docUrl": "https://angular.dev/guide/components",
+    "topics": [
+      "components",
+      "templates"
+    ]
+  },
+  {
+    "id": 348,
+    "type": "theoretical",
+    "question": "组件级 styles 数组与 @Component 中的 styleUrl/styles 有什么不同？",
+    "options": [
+      "数组中的样式是整个应用范围的全局样式",
+      "样式数组不能使用预处理器文件",
+      "功能上没有区别——三者都是为该组件附加 CSS；选择只关乎组织方式",
+      "数组中的样式仅在服务器上应用"
+    ],
+    "correctIndex": 2,
+    "explanation": "styles、styleUrl 和 styleUrls 都定义单个组件的作用域样式。styleUrl 是单个外部样式表的现代简写；数组形式适合内联样式块。",
+    "docUrl": "https://angular.dev/guide/components",
+    "topics": [
+      "components",
+      "decorators"
+    ]
+  },
+  {
+    "id": 349,
+    "type": "theoretical",
+    "question": "在服务中 inject(DestroyRef) 能让该服务做什么？",
+    "options": [
+      "注册在服务注入器作用域销毁时运行的清理",
+      "自动订阅路由变化",
+      "在根注入器中提供该服务",
+      "将 HTTP 响应缓存至销毁"
+    ],
+    "correctIndex": 0,
+    "explanation": "DestroyRef 在任意注入上下文中可用，包括服务。服务使用 onDestroy 回调在其注入器销毁时取消订阅或释放资源。",
+    "docUrl": "https://angular.dev/guide/lifecycle-hooks",
+    "topics": [
+      "lifecycle-hooks",
+      "dependency-injection",
+      "services"
+    ]
+  },
+  {
+    "id": 350,
+    "type": "theoretical",
+    "question": "为什么在 effect() 中读取未被追踪的普通属性可能错过更新？",
+    "options": [
+      "因为 effect 只追踪 signal 读取；普通属性不创建响应式依赖",
+      "effect 每组件只运行一次",
+      "Angular 禁止 effect 中使用普通属性",
+      "effect 只追踪用 update() 设置的属性"
+    ],
+    "correctIndex": 0,
+    "explanation": "响应性来自读取 signal（或调用 signal 输入）。普通字段不会通知 effect 或 computed 值，因此读取它们的 effect 在其变化时不会重新运行。",
+    "docUrl": "https://angular.dev/guide/effects",
+    "topics": [
+      "effects",
+      "signals"
+    ]
+  },
+  {
+    "id": 351,
+    "type": "practical",
+    "question": "给定以下响应式表单：\n\n```\nconst form = new FormGroup({ name: new FormControl('Ada'), age: new FormControl(36) });\nform.patchValue({ age: 37 });\n```\n\nform.value 是什么？",
+    "options": [
+      "{ name: 'Ada', age: 36 }",
+      "{ age: 37 }",
+      "错误，因为 patchValue 只给了一个键",
+      "{ name: 'Ada', age: 37 }"
+    ],
+    "correctIndex": 3,
+    "explanation": "patchValue 只设置提供的键，其余控件保持不变。与 setValue 不同，它不要求组内每个控件都有值。",
+    "docUrl": "https://angular.dev/guide/reactive-forms",
+    "topics": [
+      "reactive-forms",
+      "forms"
+    ]
+  },
+  {
+    "id": 352,
+    "type": "practical",
+    "question": "给定以下 FormArray：\n\n```\nconst tags = new FormArray([new FormControl('a')]);\ntags.push(new FormControl('b'));\ntags.removeAt(0);\n```\n\ntags.value 包含什么？",
+    "options": [
+      "['a']",
+      "['a', 'b']",
+      "[]",
+      "['b']"
+    ],
+    "correctIndex": 3,
+    "explanation": "push 追加一个控件，removeAt(0) 移除第一个控件。只剩下原先第二个值 'b'。",
+    "docUrl": "https://angular.dev/guide/reactive-forms",
+    "topics": [
+      "reactive-forms",
+      "forms"
+    ]
+  },
+  {
+    "id": 353,
+    "type": "practical",
+    "question": "给定以下控件：\n\n```\nconst code = new FormControl('AB12', [Validators.pattern(/^[A-Z]{2}[0-9]{2}$/)]);\n```\n\ncode.valid 是什么？",
+    "options": [
+      "false，带有 pattern 错误",
+      "false，带有 required 错误",
+      "抛出异常，因为 pattern 需要字符串",
+      "true"
+    ],
+    "correctIndex": 3,
+    "explanation": "值 'AB12' 匹配两个大写字母后跟两个数字，因此 pattern 验证器通过。对于不匹配的值，它会报告 { pattern: ... } 错误。",
+    "docUrl": "https://angular.dev/guide/forms/validation",
+    "topics": [
+      "validators",
+      "reactive-forms"
+    ]
+  },
+  {
+    "id": 354,
+    "type": "practical",
+    "question": "给定一个仅有异步验证器且尚未解析完成的 FormControl，检查进行中 control.status 是什么？",
+    "options": [
+      "PENDING",
+      "VALID",
+      "INVALID",
+      "DISABLED"
+    ],
+    "correctIndex": 0,
+    "explanation": "异步验证器运行期间，控件状态为 PENDING。它们以 null 或错误解析后，状态变为 VALID 或 INVALID。",
+    "docUrl": "https://angular.dev/guide/forms/validation",
+    "topics": [
+      "validators",
+      "reactive-forms",
+      "forms"
+    ]
+  },
+  {
+    "id": 355,
+    "type": "practical",
+    "question": "给定以下模板驱动表单：\n\n```\n<form #f=\"ngForm\" (ngSubmit)=\"save(f)\">\n  <input name=\"city\" [(ngModel)]=\"city\" required>\n  <button>Save</button>\n</form>\n```\n\ncity 为 'Paris' 且用户提交时，save 接收的 f.valid 和 f.value 是什么？",
+    "options": [
+      "false 和 {}",
+      "true 和 { ngModel: 'Paris' }",
+      "true 和 { city: 'Paris' }",
+      "undefined，因为 ngModel 需要 FormGroup"
+    ],
+    "correctIndex": 2,
+    "explanation": "ngForm 将带名称的 ngModel 控件按每个输入的名称归入其值对象。required 的 city 非空时表单有效，其值为 { city: 'Paris' }。",
+    "docUrl": "https://angular.dev/guide/forms",
+    "topics": [
+      "template-driven-forms",
+      "forms"
+    ]
+  },
+  {
+    "id": 356,
+    "type": "practical",
+    "question": "给定以下响应式表单：\n\n```\nconst form = new FormGroup({ a: new FormControl('x'), b: new FormControl('y') });\nform.get('b')?.disable();\n```\n\nform.value 是什么？",
+    "options": [
+      "{ a: 'x', b: 'y' }",
+      "{ a: 'x' }",
+      "{ b: 'y' }",
+      "错误，因为禁用的控件不能位于组中"
+    ],
+    "correctIndex": 1,
+    "explanation": "禁用的控件被排除在 FormGroup.value 之外（但仍可通过 getRawValue() 得到）。因此值只包含启用的控件 a。",
+    "docUrl": "https://angular.dev/guide/reactive-forms",
+    "topics": [
+      "reactive-forms",
+      "forms"
+    ]
+  },
+  {
+    "id": 357,
+    "type": "practical",
+    "question": "给定以下 FormGroup：\n\n```\nconst form = new FormGroup({ name: new FormControl(''), city: new FormControl('') });\n调用 form.setValue({ name: 'Ada' }) 会发生什么？\n```",
+    "options": [
+      "抛出错误，因为缺少 city 的值",
+      "设置 name 并静默保持 city 不变",
+      "将两个控件都设置为 'Ada'",
+      "将整个表单标记为禁用"
+    ],
+    "correctIndex": 0,
+    "explanation": "setValue 要求每个控件都有值；缺少键会抛错。patchValue 是允许部分对象的宽容替代。",
+    "docUrl": "https://angular.dev/guide/reactive-forms",
+    "topics": [
+      "reactive-forms",
+      "forms"
+    ]
+  },
+  {
+    "id": 358,
+    "type": "practical",
+    "question": "给定以下嵌套响应式表单：\n\n```\nconst form = new FormGroup({ address: new FormGroup({ city: new FormControl('Rome') }) });\nform.get('address.city')?.value 返回什么？\n```",
+    "options": [
+      "'address.city'",
+      "{ city: 'Rome' }",
+      "'Rome'",
+      "undefined，因为 get 只能在顶层工作"
+    ],
+    "correctIndex": 2,
+    "explanation": "get() 接受穿过嵌套组和数组的点路径，并返回该路径处的控件。此处它到达 address 组内的 city 控件。",
+    "docUrl": "https://angular.dev/guide/reactive-forms",
+    "topics": [
+      "reactive-forms",
+      "forms"
+    ]
+  },
+  {
+    "id": 359,
+    "type": "practical",
+    "question": "给定 URL /user/42 激活的路由组件和以下代码：\n\n```\nconstructor(private route: ActivatedRoute) {}\nthis.route.paramMap.subscribe(p => console.log(p.get('id')));\n会记录什么？\n```",
+    "options": [
+      "作为数字的 42",
+      "'user'",
+      "'42'",
+      "undefined，因为 paramMap 只提供查询参数"
+    ],
+    "correctIndex": 2,
+    "explanation": "路径中的路由参数通过 ActivatedRoute.paramMap 以字符串形式暴露。对于 /user/42，id 参数是字符串 '42'；需要运算时用 Number() 转换。",
+    "docUrl": "https://angular.dev/guide/routing",
+    "topics": [
+      "routing",
+      "observables"
+    ]
+  },
+  {
+    "id": 360,
+    "type": "practical",
+    "question": "给定导航到 /search?q=angular&page=2 和以下代码：\n\n```\nthis.route.queryParamMap.subscribe(p => console.log(p.get('q')));\n会记录什么？\n```",
+    "options": [
+      "'q=angular'",
+      "2",
+      "undefined，因为查询参数需要 HttpParams",
+      "'angular'"
+    ],
+    "correctIndex": 3,
+    "explanation": "ActivatedRoute.queryParamMap 将 '?' 后的查询字符串暴露为字符串的 ParamMap。因此 q 参数得到 'angular'。",
+    "docUrl": "https://angular.dev/guide/routing",
+    "topics": [
+      "routing"
+    ]
+  },
+  {
+    "id": 361,
+    "type": "practical",
+    "question": "给定以下路由和已激活组件：\n\n```\n{ path: 'user/:id', component: UserComponent, data: { title: 'Profile' } }\nthis.route.data.subscribe(d => console.log(d['title']));\n会记录什么？\n```",
+    "options": [
+      "UserComponent 实例",
+      "'Profile'",
+      "'user/:id'",
+      "undefined，因为 data 必须来自 resolver"
+    ],
+    "correctIndex": 1,
+    "explanation": "路由上声明的静态数据与任何已解析值一起通过 ActivatedRoute.data 传递。此处 title 条目是字符串 'Profile'。",
+    "docUrl": "https://angular.dev/guide/routing",
+    "topics": [
+      "routing",
+      "guards"
+    ]
+  },
+  {
+    "id": 362,
+    "type": "practical",
+    "question": "给定按顺序的以下路由：\n\n```\nconst routes: Routes = [\n  { path: 'home', component: HomeComponent },\n  { path: '**', redirectTo: 'home' }\n];\n```\n\n用户导航到 /no/such/page。会发生什么？",
+    "options": [
+      "显示错误，因为没有路由匹配",
+      "直接匹配 HomeComponent 而不重定向",
+      "停留在原始浏览器 URL",
+      "重定向到 /home"
+    ],
+    "correctIndex": 3,
+    "explanation": "'**' 通配路径匹配任何先前未匹配的 URL，因此未知 URL 会重定向到 'home'。按惯例它放在最后。",
+    "docUrl": "https://angular.dev/guide/routing",
+    "topics": [
+      "routing"
+    ]
+  },
+  {
+    "id": 363,
+    "type": "practical",
+    "question": "给定以下守卫设置：\n\n```\n{ path: 'admin', canActivateChild: [isAdmin], children: [{ path: 'settings', component: SettingsComponent }] }\n```\n\n已登录的非管理员导航到 /admin/settings。会发生什么？",
+    "options": [
+      "admin 外壳显示，但 settings 被空白页替换",
+      "导航成功，因为 canActivateChild 只在父级运行",
+      "导航到 settings 被守卫阻止",
+      "路由器抛错，因为 canActivateChild 还需要 canActivate"
+    ],
+    "correctIndex": 2,
+    "explanation": "canActivateChild 守护父路由下每个子级的激活。返回 false 会为非管理员取消到 settings 的导航。",
+    "docUrl": "https://angular.dev/guide/routing/route-guards",
+    "topics": [
+      "guards",
+      "routing"
+    ]
+  },
+  {
+    "id": 364,
+    "type": "practical",
+    "question": "给定带 resolver 的以下路由：\n\n```\nconst userResolver: ResolveFn<User> = (route) => inject(UserService).getById(route.paramMap.get('id')!);\n{ path: 'user/:id', component: UserComponent, resolve: { user: userResolver } }\n```\n\nUserComponent 何时变为活动状态？",
+    "options": [
+      "resolver 发出其 User 值之后",
+      "立即，在 HTTP 请求开始之前",
+      "仅在用户点击模板中的某物之后",
+      "当路由守卫返回 true 时，与 resolver 无关"
+    ],
+    "correctIndex": 0,
+    "explanation": "resolve 的值在激活完成前被等待，之后可通过 ActivatedRoute.data 得到。在 resolver 发出之前不会激活组件。",
+    "docUrl": "https://angular.dev/guide/routing",
+    "topics": [
+      "routing",
+      "guards",
+      "http-client"
+    ]
+  },
+  {
+    "id": 365,
+    "type": "practical",
+    "question": "给定以下代码：\n\n```\nlet headers = new HttpHeaders({ 'X-Old': '1' });\nheaders = headers.append('X-New', '2');\n```\n\n结果对象上有哪些请求头？",
+    "options": [
+      "仅 X-New: 2，因为 append 替换了对象",
+      "X-Old: 1 和 X-New: 2",
+      "X-Old: 1，值为 '12'",
+      "两者都没有，因为 HttpHeaders 创建后只读"
+    ],
+    "correctIndex": 1,
+    "explanation": "HttpHeaders 不可变：append 返回包含先前条目加上追加条目的新 HttpHeaders，因此重新赋值保留了两个请求头。中间值不变。",
+    "docUrl": "https://angular.dev/guide/http",
+    "topics": [
+      "http-client",
+      "interceptors"
+    ]
+  },
+  {
+    "id": 366,
+    "type": "practical",
+    "question": "给定以下代码：\n\n```\nthis.http.get('/api/report', { responseType: 'text' }).subscribe(text => console.log(typeof text));\n```\n\n服务器返回纯文本。会记录什么？",
+    "options": [
+      "'object'",
+      "解析后的 JSON 对象",
+      "'string'",
+      "'undefined'，因为 HttpClient 总是返回 JSON"
+    ],
+    "correctIndex": 2,
+    "explanation": "responseType: 'text' 告诉 HttpClient 不要把响应体解析为 JSON，而是发出原始字符串。不设置时默认 responseType 为 'json'。",
+    "docUrl": "https://angular.dev/guide/http",
+    "topics": [
+      "http-client",
+      "observables"
+    ]
+  },
+  {
+    "id": 367,
+    "type": "practical",
+    "question": "给定以下拦截器：\n\n```\nexport const errorInterceptor: HttpInterceptorFn = (req, next) =>\n  next(req).pipe(catchError(err => { console.log('failed'); throw err; }));\n```\n\n请求以状态 500 失败。会记录什么，订阅者收到什么？",
+    "options": [
+      "'failed'，然后是成功的空值",
+      "什么都不记录，因为 catchError 吞掉了错误",
+      "请求对象，然后是错误",
+      "'failed'，然后是原始错误"
+    ],
+    "correctIndex": 3,
+    "explanation": "catchError 为失败的请求运行处理函数；用 throw err 重新抛出可保持错误流动，订阅者的错误回调会收到它。要吞掉错误需返回替代 Observable。",
+    "docUrl": "https://angular.dev/guide/http/interceptors",
+    "topics": [
+      "interceptors",
+      "http-client",
+      "rxjs"
+    ]
+  },
+  {
+    "id": 368,
+    "type": "practical",
+    "question": "给定按 withInterceptors([first, second]) 注册的以下拦截器，请求成功且 tap 操作符在 next(req) 前后记录 'first-in'/'first-out'：\n会记录什么顺序？",
+    "options": [
+      "first-in, second-in, second-out, first-out",
+      "second-in, first-in, first-out, second-out",
+      "first-in, second-in, first-out, second-out",
+      "first-out, second-out, first-in, second-in"
+    ],
+    "correctIndex": 0,
+    "explanation": "拦截器形成链：先注册的先看到请求，最后看到响应，就像围绕 next 的嵌套包装。第二个拦截器运行在第一个内部。",
+    "docUrl": "https://angular.dev/guide/http/interceptors",
+    "topics": [
+      "interceptors",
+      "http-client"
+    ]
+  },
+  {
+    "id": 369,
+    "type": "practical",
+    "question": "给定以下路由：\n\n```\n{ path: 'report', loadComponent: () => import('./report.component').then(m => m.ReportCmp) }\n```\n\n但 report.component.ts 导出的是 ReportComponent 而非 ReportCmp。用户导航到 /report 时会发生什么？",
+    "options": [
+      "路由仍渲染 ReportComponent",
+      "路由器回退为整页重载",
+      "Angular 静默使用默认导出",
+      "导航失败，因为命名导出 ReportCmp 为 undefined"
+    ],
+    "correctIndex": 3,
+    "explanation": "loadComponent 解析导入的命名导出；缺失的导出为 undefined，导航无法激活组件，因而报错。 .then 映射必须命名一个存在的导出。",
+    "docUrl": "https://angular.dev/guide/lazy-loading",
+    "topics": [
+      "lazy-loading",
+      "routing",
+      "standalone"
+    ]
+  },
+  {
+    "id": 370,
+    "type": "practical",
+    "question": "给定以下独立组件：\n\n```\n@Component({ standalone: true, imports: [DatePipe], template: '{{ today | date }}' })\n```\n\n模板要编译必须满足什么？",
+    "options": [
+      "DatePipe 必须导入到组件的 imports 数组中",
+      "DatePipe 必须在 NgModule 中声明",
+      "模板必须改用 *ngIf",
+      "today 必须是 signal"
+    ],
+    "correctIndex": 0,
+    "explanation": "独立组件仅通过其 imports 数组暴露指令和管道。DatePipe 已导入于此，因此该模板中可用 date 管道。",
+    "docUrl": "https://angular.dev/guide/standalone",
+    "topics": [
+      "standalone",
+      "pipes",
+      "components"
+    ]
+  },
+  {
+    "id": 371,
+    "type": "practical",
+    "question": "给定以下声明：\n\n```\nconst routes: Routes = [{ path: '', component: AppComponent }];\nbootstrapApplication(AppComponent, { providers: [provideRouter(routes)] });\n```\n\n提供 provideRouter 配置了什么？",
+    "options": [
+      "声明 AppComponent 的 NgModule",
+      "应用的服务器端渲染",
+      "应用的 HTTP 拦截器",
+      "应用的 Router 服务和路由器状态，无需 NgModule"
+    ],
+    "correctIndex": 3,
+    "explanation": "provideRouter 将路由器提供者（Router、ActivatedRoute 及相关令牌）直接注册到应用环境提供者中。它是 RouterModule.forRoot 的函数式替代。",
+    "docUrl": "https://angular.dev/guide/routing",
+    "topics": [
+      "standalone",
+      "routing",
+      "modules"
+    ]
+  },
+  {
+    "id": 372,
+    "type": "practical",
+    "question": "你运行：ng generate service data/cache\nAngular CLI 在现代项目中默认创建什么？",
+    "options": [
+      "带模板和样式的组件",
+      "名为 DataModule 的 NgModule",
+      "带 @Injectable 类、providedIn 'root' 的 cache.service.ts 文件",
+      "app.routes.ts 中的路由条目"
+    ],
+    "correctIndex": 2,
+    "explanation": "ng generate service 在 <name>.service.ts 文件中脚手架出一个服务类，默认用 @Injectable({ providedIn: 'root' }) 装饰。它不创建组件、模块或路由。",
+    "docUrl": "https://angular.dev/tools/cli",
+    "topics": [
+      "angular-cli",
+      "services"
+    ]
+  },
+  {
+    "id": 373,
+    "type": "practical",
+    "question": "你运行：ng build --configuration production\nproduction 配置的主要作用是什么？",
+    "options": [
+      "以监视模式启动开发服务器",
+      "构建优化包（提前编译、压缩），供部署使用",
+      "运行单元测试",
+      "生成新的应用脚手架"
+    ],
+    "correctIndex": 1,
+    "explanation": "production 配置应用构建优化，如 AOT 编译和压缩，并将可部署的输出写入 dist。开发服务由 ng serve 负责。",
+    "docUrl": "https://angular.dev/tools/cli",
+    "topics": [
+      "angular-cli"
+    ]
+  },
+  {
+    "id": 374,
+    "type": "practical",
+    "question": "给定以下使用 fakeAsync 的测试：\n\n```\nfixture.detectChanges();\nconst button = fixture.nativeElement.querySelector('button');\nbutton.click();\ntick(1000);\nexpect(component.message).toBe('Saved');\n为什么断言前需要 tick(1000)？\n```",
+    "options": [
+      "tick 第二次点击了按钮",
+      "detectChanges 已运行了该定时器",
+      "点击处理函数使用了 setTimeout，只有虚拟时间推进时才触发",
+      "expect 需要真实时间过去一整秒"
+    ],
+    "correctIndex": 2,
+    "explanation": "fakeAsync 用虚拟时钟替换真实定时器。tick(1000) 推进时钟，使 1000 毫秒的 setTimeout 回调在断言前同步运行。",
+    "docUrl": "https://angular.dev/guide/testing",
+    "topics": [
+      "testing"
+    ]
+  },
+  {
+    "id": 375,
+    "type": "practical",
+    "question": "给定以下测试设置：\n\n```\nconst fixture = TestBed.createComponent(CounterComponent);\nconst el = fixture.debugElement.query(By.css('.count'));\n```\n\ncount 为 3 时 detectChanges 后 el.nativeElement 包含什么？",
+    "options": [
+      "CounterComponent 实例",
+      "字符串 '.count'",
+      "类为 count 的 DOM 元素，渲染了 3",
+      "所有 button 元素的 QueryList"
+    ],
+    "correctIndex": 2,
+    "explanation": "By.css('.count') 是匹配带 count 类元素的 DebugElement 谓词。其 nativeElement 是渲染的 DOM 节点，文本显示插值后的值 3。",
+    "docUrl": "https://angular.dev/guide/testing",
+    "topics": [
+      "testing",
+      "components"
+    ]
+  },
+  {
+    "id": 376,
+    "type": "practical",
+    "question": "给定以下代码：\n\n```\nconst a = signal(1);\nconst b = signal(10);\nconst total = computed(() => a() + untracked(() => b()));\nconsole.log(total());\nb.set(20);\nconsole.log(total());\n会记录什么？\n```",
+    "options": [
+      "11 然后 11",
+      "11 然后 21",
+      "21 然后 21",
+      "11 然后报错"
+    ],
+    "correctIndex": 0,
+    "explanation": "untracked 读取 b 时不创建依赖，因此仅改变 b 不会使 computed 值失效。即使 b.set(20)，total 仍为 1 + 10 = 11，直到 a 改变。",
+    "docUrl": "https://angular.dev/guide/signals/computed",
+    "topics": [
+      "computed-signals",
+      "signals",
+      "effects"
+    ]
+  },
+  {
+    "id": 377,
+    "type": "practical",
+    "question": "给定以下组件状态：\n\n```\nitems = signal([{ id: 1, done: false }]);\nitems.update(list => list.map(item => item.id === 1 ? { ...item, done: true } : item));\nitems()[0].done 变为什么，是否为新数组？\n```",
+    "options": [
+      "true，在原地变异的同一数组中",
+      "true，在新数组中",
+      "false，因为 update 不能改变嵌套对象",
+      "报错，因为 update 只能用于数字"
+    ],
+    "correctIndex": 1,
+    "explanation": "update 用返回数组替换 signal 值。map 为被切换的条目创建新数组和新对象，因此 items()[0].done 为 true，且数组引用不同。",
+    "docUrl": "https://angular.dev/guide/signals",
+    "topics": [
+      "signals",
+      "state-management"
+    ]
+  },
+  {
+    "id": 378,
+    "type": "practical",
+    "question": "给定带输入的组件中的互操作代码：\n\n```\nconst source = signal('server');\nconst draft = linkedSignal(() => source());\ndraft.set('typed');\nsource.set('server-2');\n之后 draft() 是什么？\n```",
+    "options": [
+      "'typed'",
+      "'server'",
+      "'server-2'",
+      "报错，因为 linkedSignal 只读"
+    ],
+    "correctIndex": 2,
+    "explanation": "linkedSignal 可在本地写入，但源变化时它根据源表达式重新计算。因此本地编辑后改变 source 会将 draft 重置为 'server-2'。",
+    "docUrl": "https://angular.dev/guide/signals",
+    "topics": [
+      "signals",
+      "inputs-outputs"
+    ]
+  },
+  {
+    "id": 379,
+    "type": "practical",
+    "question": "给定以下互操作代码：\n\n```\nconst clicks$ = new Subject<number>();\nconst last = toSignal(clicks$, { initialValue: 0 });\nconsole.log(last());\nclicks$.next(7);\nconsole.log(last());\n会记录什么？\n```",
+    "options": [
+      "undefined 然后 7",
+      "0 然后 7",
+      "7 然后 7",
+      "0 然后 undefined，因为不支持 Subject"
+    ],
+    "correctIndex": 1,
+    "explanation": "toSignal 将 Observable 转换为 signal；initialValue 提供首次发出前的值。初始读取为 0，Subject 发出后为 7。",
+    "docUrl": "https://angular.dev/guide/signals",
+    "topics": [
+      "signals",
+      "observables",
+      "rxjs"
+    ]
+  },
+  {
+    "id": 380,
+    "type": "practical",
+    "question": "给定以下代码：\n\n```\nconst count = signal(1);\nconst count$ = toObservable(count);\ncount$.subscribe(v => console.log(v));\ncount.set(2);\ncount.set(2);\n会记录什么？\n```",
+    "options": [
+      "1 然后 2",
+      "1、2，然后再次 2",
+      "仅 2",
+      "在模板读取 count 之前什么都不记录"
+    ],
+    "correctIndex": 0,
+    "explanation": "toObservable 在订阅时发出当前值，signal 变为不同值时再次发出。两次设置相同值 2 不产生第二次通知（默认 Object.is 相等）。",
+    "docUrl": "https://angular.dev/guide/signals",
+    "topics": [
+      "signals",
+      "observables"
+    ]
+  },
+  {
+    "id": 381,
+    "type": "practical",
+    "question": "给定组件内的以下 effect：\n\n```\nconst value = signal('initial');\nconst log: string[] = [];\neffect(() => { log.push('run ' + value()); });\nvalue.set('a');\nvalue.set('b');\n```\n\n假定每次 set 后 effect 都刷新，log 中有什么？",
+    "options": [
+      "['run b']",
+      "['run a', 'run b']",
+      "[]，因为 effect 从不同步运行",
+      "['run initial', 'run a', 'run b']"
+    ],
+    "correctIndex": 3,
+    "explanation": "effect 创建时运行一次，其读取的被追踪 signal 每次变化时重新运行。每次 set 后都刷新时，初始值和两次更新按顺序记录。",
+    "docUrl": "https://angular.dev/guide/effects",
+    "topics": [
+      "effects",
+      "signals"
+    ]
+  },
+  {
+    "id": 382,
+    "type": "practical",
+    "question": "给定以下组件代码：\n\n```\nprivate destroyRef = inject(DestroyRef);\ninterval(1000).pipe(takeUntilDestroyed(this.destroyRef)).subscribe(() => this.ticks++);\n```\n\n组件被销毁。ticks 会怎样？",
+    "options": [
+      "停止增长，因为订阅完成",
+      "一直增长",
+      "以两倍速度增长",
+      "自动重置为零"
+    ],
+    "correctIndex": 0,
+    "explanation": "takeUntilDestroyed 在 DestroyRef 上下文被销毁时完成流，取消 interval 的订阅。之后不再有发出到达 ticks 的递增。",
+    "docUrl": "https://angular.dev/guide/lifecycle-hooks",
+    "topics": [
+      "lifecycle-hooks",
+      "rxjs",
+      "observables"
+    ]
+  },
+  {
+    "id": 383,
+    "type": "practical",
+    "question": "给定以下模板和初始 items ['a', 'b', 'c']：\n\n```\n@for (item of items; track $index) { <span>{{ item }}</span> }\n```\n\n之后 items 变为 ['a', 'c']。渲染什么，哪些视图被复用？",
+    "options": [
+      "a、c——视图跟随每个条目的身份",
+      "a、b——保留中间视图",
+      "a、c——原先第二个视图按位置复用为 c",
+      "什么都没有，因为移除后 $index 跟踪无效"
+    ],
+    "correctIndex": 2,
+    "explanation": "按 $index 跟踪将视图绑定到位置而非条目身份。第二个槽位的视图被复用并改为显示 c，因此每个视图的本地状态留在位置上，而非随条目移动。",
+    "docUrl": "https://angular.dev/guide/templates/control-flow",
+    "topics": [
+      "control-flow",
+      "templates"
+    ]
+  },
+  {
+    "id": 384,
+    "type": "practical",
+    "question": "给定以下模板：\n\n```\n@defer (on viewport) { <app-heavy /> }\n<button>Top</button>\n```\n\napp-heavy 何时加载？",
+    "options": [
+      "当延迟块的占位符滚动进入视口时",
+      "首次渲染时立即",
+      "滚动与否，1000 毫秒后",
+      "仅当按钮被点击时"
+    ],
+    "correctIndex": 0,
+    "explanation": "@defer (on viewport) 将块的加载延迟到其占位符进入视口时。此前仅显示占位符（或不显示）。",
+    "docUrl": "https://angular.dev/guide/templates/control-flow",
+    "topics": [
+      "control-flow",
+      "lazy-loading"
+    ]
+  },
+  {
+    "id": 385,
+    "type": "practical",
+    "question": "给定 status = 'loading' 的以下模板：\n\n```\n@switch (status) {\n  @case ('ready') { <p>Done</p> }\n  @case ('loading') { <p>Wait</p> }\n  @default { <p>Unknown</p> }\n}\n渲染什么？\n```",
+    "options": [
+      "<p>Wait</p>",
+      "<p>Done</p>",
+      "<p>Unknown</p>",
+      "三个段落全部"
+    ],
+    "correctIndex": 0,
+    "explanation": "@switch 用严格相等（===）将表达式与每个 @case 比较，渲染第一个匹配的块。'loading' 匹配第二个 case，因此仅渲染 <p>Wait</p>。",
+    "docUrl": "https://angular.dev/guide/templates/control-flow",
+    "topics": [
+      "control-flow",
+      "templates"
+    ]
+  },
+  {
+    "id": 386,
+    "type": "practical",
+    "question": "给定 isActive = true、level = 'hot'：\n\n```\n<div [ngClass]=\"['base', isActive ? 'on' : 'off', level]\"></div>\n```\n\ndiv 获得哪些类？",
+    "options": [
+      "base, off, hot",
+      "仅 base",
+      "base, on, hot",
+      "base, on, isActive"
+    ],
+    "correctIndex": 2,
+    "explanation": "ngClass 接受类名字符串数组；三元表达式只贡献选中的字符串。结果是 base、on 和 hot。",
+    "docUrl": "https://angular.dev/guide/attribute-directives",
+    "topics": [
+      "attribute-directives",
+      "templates",
+      "directives"
+    ]
+  },
+  {
+    "id": 387,
+    "type": "practical",
+    "question": "给定 width = 42：\n\n```\n<div [ngStyle]=\"{ width: width + 'px', opacity: 0.5 }\"></div>\n应用哪些内联样式？\n```",
+    "options": [
+      "width: 42 和 opacity: '0.5px'",
+      "width: 42px 和 opacity: 0.5",
+      "仅 width: '42px'，opacity 被忽略",
+      "width: 42px, opacity: 0.5px"
+    ],
+    "correctIndex": 1,
+    "explanation": "ngStyle 将每个对象条目作为内联样式应用。width 已带 px 后缀字符串 '42px'，opacity 取无单位数字 0.5。",
+    "docUrl": "https://angular.dev/guide/attribute-directives",
+    "topics": [
+      "attribute-directives",
+      "data-binding"
+    ]
+  },
+  {
+    "id": 388,
+    "type": "practical",
+    "question": "给定用作 <button appConfirm>Save</button> 的以下指令：\n\n```\n@Directive({ selector: '[appConfirm]', standalone: true })\nexport class ConfirmDirective {\n  @HostListener('click')\n  onClick() { this.confirmed = true; }\n}\n```\n\n点击按钮会发生什么？",
+    "options": [
+      "onClick 运行，confirmed 变为 true",
+      "DOM 中创建新按钮",
+      "指令从元素上移除",
+      "Angular 抛错，因为 HostListener 需要 ngModel"
+    ],
+    "correctIndex": 0,
+    "explanation": "@HostListener('click') 在宿主元素（按钮）上注册监听器。点击它会调用 onClick 将 confirmed 设为 true。",
+    "docUrl": "https://angular.dev/guide/directives",
+    "topics": [
+      "directives",
+      "host-binding"
+    ]
+  },
+  {
+    "id": 389,
+    "type": "practical",
+    "question": "给定以下卡片组件模板：\n\n```\n<section><header><ng-content select=\"[title]\"></ng-content></header><ng-content></ng-content></section>\n和用法：\n<app-card><h1 title>Hi</h1><p>Body</p></app-card>\n```\n\nheader 中渲染什么？",
+    "options": [
+      "<p>Body</p>",
+      "h1 和 p 两者",
+      "空 header，因为 select 需要 ng-container",
+      "<h1 title>Hi</h1>"
+    ],
+    "correctIndex": 3,
+    "explanation": "select=\"[title]\" 的 ng-content 只将匹配 [title] 的浅层 DOM 节点投影到 header。其余 <p> 进入无选择的 ng-content 插槽。",
+    "docUrl": "https://angular.dev/guide/components/content-projection",
+    "topics": [
+      "content-projection",
+      "templates",
+      "components"
+    ]
+  },
+  {
+    "id": 390,
+    "type": "practical",
+    "question": "给定以下组件：\n\n```\n@Component({ template: '<p #msg>Hi</p>' })\nexport class DemoComponent {\n  msg = viewChild.required<ElementRef>('msg');\n  ngAfterViewInit() { console.log(this.msg().nativeElement.textContent); }\n}\n会记录什么？\n```",
+    "options": [
+      "'Hi'",
+      "undefined，因为 required 查询永不解析",
+      "报错，因为 viewChild 不能在 ngAfterViewInit 中用",
+      "DemoComponent 实例"
+    ],
+    "correctIndex": 0,
+    "explanation": "viewChild.required 在视图存在后解析为 #msg 元素，因此在 ngAfterViewInit 中其 nativeElement 文本为 'Hi'。若该点缺少元素，required 查询会抛错。",
+    "docUrl": "https://angular.dev/guide/components/viewchild",
+    "topics": [
+      "viewchild",
+      "lifecycle-hooks"
+    ]
+  },
+  {
+    "id": 391,
+    "type": "practical",
+    "question": "给定以下子组件：\n\n```\n@Component({ selector: 'app-user', template: '{{ id() }}' })\nexport class UserComponent { id = input.required<number>(); }\n和父模板：<app-user></app-user>\n构建时发生什么？\n```",
+    "options": [
+      "子组件以 id undefined 渲染",
+      "子组件以默认 0 渲染",
+      "仅调用 id() 时运行时报错",
+      "编译错误，因为未提供必填输入 id"
+    ],
+    "correctIndex": 3,
+    "explanation": "input.required 使输入必填；模板实例化组件时未绑定该输入，编译器会报错，而不是留为 undefined。",
+    "docUrl": "https://angular.dev/tutorials/learn-angular/7-inputs-and-outputs",
+    "topics": [
+      "inputs-outputs",
+      "components",
+      "templates"
+    ]
+  },
+  {
+    "id": 392,
+    "type": "practical",
+    "question": "给定以下父组件和子组件：\n\n```\n@Component({ selector: 'app-meter', template: '<button (click)=\"changed.emit(5)\">Set</button>' })\nexport class MeterComponent { changed = output<number>(); }\n父组件：<app-meter (changed)=\"level = $event\"></app-meter>\n```\n\nlevel 初始为 0。点击一次后 level 是什么？",
+    "options": [
+      "0，因为 output() 只读",
+      "MeterComponent 实例",
+      "报错，因为 output 需要 EventEmitter",
+      "5"
+    ],
+    "correctIndex": 3,
+    "explanation": "子组件从其 changed 输出发出数字 5；父绑定将 $event（5）赋给 level。output() 创建一个 OutputEmitterRef，其 emit() 将值发送给监听者。",
+    "docUrl": "https://angular.dev/tutorials/learn-angular/7-inputs-and-outputs",
+    "topics": [
+      "inputs-outputs",
+      "components"
+    ]
+  },
+  {
+    "id": 393,
+    "type": "practical",
+    "question": "给定带 @Input() user 的 OnPush 子组件和父代码：\n\n```\nthis.user.name = 'Grace';\nthis.cdr.markForCheck();\n```\n\n下一次检查会发生什么？",
+    "options": [
+      "OnPush 忽略 markForCheck，什么都不渲染",
+      "子组件渲染 Grace，因为尽管引用相同，markForCheck 也安排了检查",
+      "引用变化前子组件渲染旧名称",
+      "Angular 抛错，因为输入必须是 signal"
+    ],
+    "correctIndex": 1,
+    "explanation": "markForCheck 将 OnPush 子树标记为脏，使其在下一次检查时被检查，即使输入引用未变。变异后的名称 Grace 随即渲染。",
+    "docUrl": "https://angular.dev/guide/change-detection",
+    "topics": [
+      "change-detection",
+      "inputs-outputs"
+    ]
+  },
+  {
+    "id": 394,
+    "type": "practical",
+    "question": "给定按钮处理函数运行在 setTimeout 内的 OnPush 组件：\n\n```\nsetTimeout(() => { this.message = 'Done'; this.cdr.markForCheck(); }, 500);\n```\n\n超时触发后渲染什么？",
+    "options": [
+      "Done，因为 markForCheck 安排了检查",
+      "旧消息，因为定时器永不触发检查",
+      "报错，因为 OnPush 禁止 setTimeout",
+      "仅当改用 detectChanges 时才渲染 Done"
+    ],
+    "correctIndex": 0,
+    "explanation": "在 zone/异步管道之外，仅改变属性不会为 OnPush 安排检查。markForCheck 标记组件，使下一次变更检测渲染 'Done'。",
+    "docUrl": "https://angular.dev/guide/change-detection",
+    "topics": [
+      "change-detection",
+      "components"
+    ]
+  },
+  {
+    "id": 395,
+    "type": "practical",
+    "question": "```\n给定无 Zone 应用（provideZonelessChangeDetection）和点击时对模板中显示的 signal 调用 count.update(v => v + 1) 的按钮处理函数：\n```\n\n点击后什么更新了视图？",
+    "options": [
+      "Zone.js 修补了点击事件以触发检测",
+      "处理函数必须手动调用 detectChanges",
+      "路由导航发生前什么都不更新",
+      "signal 变化通知 Angular 并安排组件检查"
+    ],
+    "correctIndex": 3,
+    "explanation": "无 Zone 应用中，signal 写入直接通知调度器。因此更新 count signal 会将消费者标记为脏，无需 Zone.js 重新渲染新值。",
+    "docUrl": "https://angular.dev/guide/change-detection",
+    "topics": [
+      "zone-js",
+      "signals",
+      "change-detection"
+    ]
+  },
+  {
+    "id": 396,
+    "type": "practical",
+    "question": "给定以下服务器渲染组件代码：\n\n```\nconstructor() { this.isBrowser = isPlatformBrowser(inject(PLATFORM_ID)); }\n模板：@if (isBrowser) { <span>client</span> } @else { <span>server</span> }\n```\n\n服务器端渲染期间渲染什么？",
+    "options": [
+      "<span>client</span>",
+      "<span>server</span>",
+      "两个 span",
+      "注水错误，因为服务器不支持 @if"
+    ],
+    "correctIndex": 1,
+    "explanation": "SSR 期间 PLATFORM_ID 为 'server'，故 isPlatformBrowser 返回 false，渲染 @else 分支。同一组件在浏览器渲染客户端分支。",
+    "docUrl": "https://angular.dev/guide/ssr",
+    "topics": [
+      "ssr",
+      "control-flow"
+    ]
+  },
+  {
+    "id": 397,
+    "type": "practical",
+    "question": "测试调用 TestBed.createComponent 后，在 fixture.detectChanges() 之前读取 fixture.componentInstance.title：\n模板为 '<h1>{{ title }}</h1>'，title = 'Hello'。\n该点 fixture.nativeElement.textContent 包含什么？",
+    "options": [
+      "'Hello'，因为 createComponent 立即渲染",
+      "'{{ title }}' 字面文本",
+      "报错，因为 detectChanges 前 componentInstance 不可用",
+      "''（空），因为模板尚未渲染"
+    ],
+    "correctIndex": 3,
+    "explanation": "createComponent 实例化组件，但不渲染其模板。调用 detectChanges() 运行变更检测后 h1 显示 'Hello'。",
+    "docUrl": "https://angular.dev/guide/testing",
+    "topics": [
+      "testing",
+      "components",
+      "change-detection"
+    ]
+  },
+  {
+    "id": 398,
+    "type": "practical",
+    "question": "在已安装 Angular DevTools 的浏览器控制台中：\n\n```\nconst el = document.querySelector('[appHighlight]');\nng.getDirective(el);\n这返回什么？\n```",
+    "options": [
+      "根组件实例",
+      "所有路由列表",
+      "NgZone 实例",
+      "附加在该元素上的 HighlightDirective 实例"
+    ],
+    "correctIndex": 3,
+    "explanation": "ng.getDirective 返回在给定元素上创建的指令实例，若无匹配则为 null。它是用于检查指令状态的 DevTools 调试助手。",
+    "docUrl": "https://angular.dev/tools/devtools",
+    "topics": [
+      "devtools",
+      "directives"
+    ]
+  },
+  {
+    "id": 399,
+    "type": "practical",
+    "question": "给定以下动画：\n\n```\ntrigger('shrink', [\n  state('small', style({ transform: 'scale(1)' })),\n  state('big', style({ transform: 'scale(2)' })),\n  transition('small <=> big', animate('200ms'))\n])\n```\n\n绑定状态从 'small' 变为 'big'。会发生什么？",
+    "options": [
+      "元素从 DOM 中移除",
+      "状态名被添加为 CSS 类",
+      "报错，因为状态不能共享过渡",
+      "元素在 200ms 内将 transform 从 scale(1) 动画到 scale(2)"
+    ],
+    "correctIndex": 3,
+    "explanation": "'<=>' 过渡匹配 small 与 big 之间任一方向的变化。将绑定值改为 'big' 后，元素在 200ms 内在两种声明样式之间动画 transform。",
+    "docUrl": "https://angular.dev/guide/animations",
+    "topics": [
+      "animations",
+      "templates"
+    ]
+  },
+  {
+    "id": 400,
+    "type": "practical",
+    "question": "给定以下 NgRx 代码：\n\n```\nexport const addTodo = createAction('[Todos] Add', props<{ text: string }>());\nconst reducer = createReducer(initialState, on(addTodo, (state, { text }) => ({ todos: [...state.todos, text] })));\nstore.dispatch(addTodo({ text: 'milk' }));\n```\n\n新状态的 todos 是什么？",
+    "options": [
+      "先前的 todos 加上追加的 'milk'",
+      "['milk']，与先前状态无关",
+      "不变，因为 reducer 不能读取 action props",
+      "报错，因为 createAction 需要 reducer"
+    ],
+    "correctIndex": 0,
+    "explanation": "dispatch 发送带有 text prop 的 addTodo action；reducer 中匹配的 on() 处理函数返回新状态，其 todos 展开旧数组并加上 'milk'。",
+    "docUrl": "https://angular.dev/guide/state-management",
+    "topics": [
+      "ngrx",
+      "state-management"
+    ]
+  },
+  {
+    "id": 401,
+    "type": "theoretical",
+    "question": "若 standalone: false 的组件在从未被任何地方导入的 NgModule 中声明，会怎样？",
+    "options": [
+      "它仅在模板中不可用，因为声明本身不会把它暴露给其他模块",
+      "Angular 自动将其引导为根组件",
+      "它隐式成为独立组件",
+      "它被自动加入路由器的路由表"
+    ],
+    "correctIndex": 0,
+    "explanation": "在 NgModule 中声明组件使其可用于引导或该模块的模板。除非模块导出它且另一模块导入它，否则消费模板无法使用其选择器。",
+    "docUrl": "https://angular.dev/guide/modules",
+    "topics": [
+      "modules",
+      "standalone",
+      "components"
+    ]
+  },
+  {
+    "id": 402,
+    "type": "theoretical",
+    "question": "类库 NgModule 上的 forRoot() 模式用途是什么？",
+    "options": [
+      "存储类库的路由定义",
+      "将模块标记为懒加载",
+      "在根模块或环境提供者中一次性注册类库提供者，使服务在整个应用范围内配置",
+      "一次声明类库中的每个组件"
+    ],
+    "correctIndex": 2,
+    "explanation": "forRoot() 返回带有供根注入器使用的提供者的模块元数据。RouterModule 等类库正是用它在整个应用中恰好配置一次单例服务。",
+    "docUrl": "https://angular.dev/guide/modules",
+    "topics": [
+      "modules",
+      "dependency-injection",
+      "services"
+    ]
+  },
+  {
+    "id": 403,
+    "type": "theoretical",
+    "question": "为什么共享组件必须列入 NgModule 的 exports，另一模块才能使用？",
+    "options": [
+      "exports 是模块的公共 API；仅 imports 不会让其声明对导入方可见",
+      "因为未导出的组件会在构建时被删除",
+      "因为 imports 只注册路由",
+      "因为 Angular 要求 exports 按字母排序"
+    ],
+    "correctIndex": 0,
+    "explanation": "模块的声明默认私有。只有导出的声明才对导入该模块的模块可见，从而让模块边界明确。",
+    "docUrl": "https://angular.dev/guide/modules",
+    "topics": [
+      "modules",
+      "components"
+    ]
+  },
+  {
+    "id": 404,
+    "type": "theoretical",
+    "question": "懒加载 NgModule 如何影响它所提供服务的作用域？",
+    "options": [
+      "其所有提供者被强制放入根注入器",
+      "其服务在任何地方都不能注入",
+      "它创建子环境注入器，因此其提供者可以与根提供者为不同实例",
+      "它为整个应用禁用依赖注入"
+    ],
+    "correctIndex": 2,
+    "explanation": "懒加载按需加载特性的注入器。在那里注册的提供者限定在该注入器作用域，这就是懒加载特性可获得 providedIn: 'any' 服务自有实例的原因。",
+    "docUrl": "https://angular.dev/guide/modules",
+    "topics": [
+      "modules",
+      "lazy-loading",
+      "dependency-injection"
+    ]
+  },
+  {
+    "id": 405,
+    "type": "theoretical",
+    "question": "provideRouter 或 provideHttpClient 返回的 EnvironmentProviders 对象是什么？",
+    "options": [
+      "组件选择器列表",
+      "在应用环境层（而非组件树内）注册的一组提供者",
+      "服务器端渲染配置",
+      "引导前运行的路由守卫"
+    ],
+    "correctIndex": 1,
+    "explanation": "EnvironmentProviders 是 EnvironmentInjector 作用域（应用根或懒加载特性）的提供者，而非 ElementInjector（组件）作用域。函数式 provide* API 都返回它。",
+    "docUrl": "https://angular.dev/guide/di",
+    "topics": [
+      "dependency-injection",
+      "standalone",
+      "modules"
+    ]
+  },
+  {
+    "id": 406,
+    "type": "theoretical",
+    "question": "ViewEncapsulation.None 对组件样式做什么？",
+    "options": [
+      "将样式放入 shadow DOM",
+      "完全禁用组件样式",
+      "让样式保持全局，在选择器匹配处应用于整个文档",
+      "像默认那样用生成的属性限定样式作用域"
+    ],
+    "correctIndex": 2,
+    "explanation": "封装为 None 时，组件 CSS 不被重写也不限定作用域，行为如同全局 CSS。它适合刻意的全局样式，但有泄漏到其他组件的风险。",
+    "docUrl": "https://angular.dev/guide/components",
+    "topics": [
+      "components",
+      "templates"
+    ]
+  },
+  {
+    "id": 407,
+    "type": "theoretical",
+    "question": "通过 @Component 或 @Directive 元数据中的 hostDirectives 声明的主机指令是什么？",
+    "options": [
+      "只在服务器上运行的指令",
+      "没有自有模板、必须包裹子元素的指令",
+      "合成到宿主上的现有指令，使宿主组件或指令获得其行为和输入或输出",
+      "写在 CSS 中的宿主元素绑定"
+    ],
+    "correctIndex": 2,
+    "explanation": "hostDirectives 将其他指令合成到同一宿主元素，并可通过宿主暴露选定的输入和输出。它复用了指令行为，无需子类化。",
+    "docUrl": "https://angular.dev/guide/directives",
+    "topics": [
+      "directives",
+      "host-binding",
+      "components"
+    ]
+  },
+  {
+    "id": 408,
+    "type": "theoretical",
+    "question": "指令能否像组件一样用 input() 声明 signal 输入？",
+    "options": [
+      "不能，指令只能使用 @Input 装饰器",
+      "能，指令类中支持相同的基于 signal 的 input() 和 output() API",
+      "能，但只能在 ngOnInit 内",
+      "不能，输入只是组件特性"
+    ],
+    "correctIndex": 1,
+    "explanation": "独立指令和组件共享 signal 输入/输出 API。指令类可以声明 input() signal 并像组件一样响应式地读取它们。",
+    "docUrl": "https://angular.dev/guide/directives",
+    "topics": [
+      "directives",
+      "inputs-outputs",
+      "signals"
+    ]
+  },
+  {
+    "id": 409,
+    "type": "theoretical",
+    "question": "内容投影中 <ng-content>fallback</ng-content> 内的后备内容做什么？",
+    "options": [
+      "始终渲染，位于投影内容之上",
+      "将内容投影到嵌套子组件",
+      "仅当父组件未向该插槽投影任何节点时渲染",
+      "删除未通过 select 查询的投影内容"
+    ],
+    "correctIndex": 2,
+    "explanation": "ng-content 标签之间的内容是默认（后备）内容，在没有浅层 DOM 节点分配给该插槽时显示。节点一被投影，后备内容即被替换。",
+    "docUrl": "https://angular.dev/guide/components/content-projection",
+    "topics": [
+      "content-projection",
+      "components",
+      "templates"
+    ]
+  },
+  {
+    "id": 410,
+    "type": "theoretical",
+    "question": "现代 Angular 中如何在模板之外以编程方式创建组件实例？",
+    "options": [
+      "通过 Injector/ViewContainerRef 注入 createComponent 等 ComponentFactoryResolver 替代物，或用 ApplicationRef 引导助手进行动态渲染",
+      "将其添加到 routes 数组",
+      "在 index.html 中声明它",
+      "调用 new MyComponent()，Angular 会接纳它"
+    ],
+    "correctIndex": 0,
+    "explanation": "动态组件通过注入器支持的 API 创建（如 ViewContainerRef.createComponent），使 Angular 连接输入、变更检测和销毁。直接 new 组件类会绕过框架生命周期。",
+    "docUrl": "https://angular.dev/guide/components",
+    "topics": [
+      "components",
+      "dependency-injection"
+    ]
+  },
+  {
+    "id": 411,
+    "type": "theoretical",
+    "question": "指令 @Directive 元数据中的 exportAs 使什么成为可能？",
+    "options": [
+      "模板引用变量可通过该导出名引用指令实例，如 #menu=\"matMenu\"",
+      "将指令从 NgModule 导出",
+      "使指令成为独立组件",
+      "重命名指令的选择器"
+    ],
+    "correctIndex": 0,
+    "explanation": "exportAs 为模板引用变量命名其在元素携带该指令时应接收的值。不设置时，该变量就是 DOM 元素。",
+    "docUrl": "https://angular.dev/guide/directives",
+    "topics": [
+      "directives",
+      "templates",
+      "decorators"
+    ]
+  },
+  {
+    "id": 412,
+    "type": "theoretical",
+    "question": "插值 {{ user?.address?.city }} 中安全导航操作符 ?. 在 user 为 null 时做什么？",
+    "options": [
+      "渲染空文本，并短路链的其余部分而不抛错",
+      "像普通属性访问那样抛 TypeError",
+      "渲染字符串 'null'",
+      "停止该模板的变更检测"
+    ],
+    "correctIndex": 0,
+    "explanation": "?. 操作符在左侧为空值时返回整条链的 null/undefined，插值将其渲染为空文本。该链中其余属性访问被跳过。",
+    "docUrl": "https://angular.dev/guide/templates",
+    "topics": [
+      "templates",
+      "data-binding"
+    ]
+  },
+  {
+    "id": 413,
+    "type": "theoretical",
+    "question": "模板表达式中管道操作符相对于三元表达式的绑定优先级如何？",
+    "options": [
+      "管道绑定最紧，总是应用于整个三元表达式",
+      "三元表达式在任何情况下都比管道绑定紧",
+      "管道应用于其前的整个表达式，因此 a ? b : c | pipe 仅管道 c 分支，除非使用括号",
+      "管道不能与三元表达式邻近使用"
+    ],
+    "correctIndex": 2,
+    "explanation": "模板管道优先级低：value | pipe 在求值 value 之后应用。要管道三元结果，需加括号：(a ? b : c) | pipe。",
+    "docUrl": "https://angular.dev/guide/templates",
+    "topics": [
+      "templates",
+      "pipes"
+    ]
+  },
+  {
+    "id": 414,
+    "type": "theoretical",
+    "question": "底层 Observable 发出时，async 管道与 OnPush 组件如何交互？",
+    "options": [
+      "AsyncPipe 在发出时将视图标记为检查，OnPush 模板使用它即可更新",
+      "AsyncPipe 对 OnPush 无作用；必须手动 detectChanges",
+      "OnPush 组件不能使用 async 管道",
+      "Observable 必须是 Subject，async 管道才能工作"
+    ],
+    "correctIndex": 0,
+    "explanation": "async 管道收到新值时会对其宿主视图调用 markForCheck。这就是 {{ value$ | async }} 在 OnPush 组件中正确更新的原因。",
+    "docUrl": "https://angular.dev/guide/pipes",
+    "topics": [
+      "pipes",
+      "observables",
+      "change-detection"
+    ]
+  },
+  {
+    "id": 415,
+    "type": "theoretical",
+    "question": "currency 管道的 display 参数控制什么？",
+    "options": [
+      "输出显示货币代码、其符号，还是自定义字符串（如 'EUR '）",
+      "小数位数",
+      "格式化的区域设置",
+      "值是否四舍五入"
+    ],
+    "correctIndex": 0,
+    "explanation": "currency 接受代码和 display 参数（'code'、'symbol'、'narrowSymbol' 或自定义字符串）。digitsInfo 单独控制整数和小数位数。",
+    "docUrl": "https://angular.dev/guide/pipes",
+    "topics": [
+      "pipes",
+      "templates"
+    ]
+  },
+  {
+    "id": 416,
+    "type": "theoretical",
+    "question": "date 管道的 timezone 参数对时间戳值做什么？",
+    "options": [
+      "改变日历系统",
+      "格式化前将该时刻转换为该时区，如 'UTC' 或 'America/New_York'",
+      "以数字添加固定小时偏移",
+      "使管道变为非纯"
+    ],
+    "correctIndex": 1,
+    "explanation": "date 管道第三个参数是时区标识（或偏移）。提供 'UTC' 会按 UTC 格式化该时刻；不提供则使用运行时的本地时区。",
+    "docUrl": "https://angular.dev/guide/pipes",
+    "topics": [
+      "pipes",
+      "templates"
+    ]
+  },
+  {
+    "id": 417,
+    "type": "theoretical",
+    "question": "i18nPlural（复数管道）对数值和映射对象做什么？",
+    "options": [
+      "将数字转换为英语复数单词形式",
+      "将文本重复值次",
+      "选择键与值匹配的模板字符串，回退为 'other'",
+      "验证数字是否大于一"
+    ],
+    "correctIndex": 2,
+    "explanation": "i18nPlural 接受计数和映射（如 { zero: 'none', one: 'one item', other: '# items' }）。'#' 占位符被数字替换，且必须提供 'other' 作为回退。",
+    "docUrl": "https://angular.dev/guide/pipes",
+    "topics": [
+      "pipes",
+      "templates"
+    ]
+  },
+  {
+    "id": 418,
+    "type": "theoretical",
+    "question": "独立管道未导入前为什么不能在组件模板中工作？",
+    "options": [
+      "管道必须总在 NgModule 中声明",
+      "Angular 只允许模板中使用内置管道",
+      "管道需列入 providers",
+      "独立管道仅通过组件的 imports 数组暴露给其模板"
+    ],
+    "correctIndex": 3,
+    "explanation": "与独立指令相同，独立管道仅当组件导入它时才在其模板中可用。独立组件没有全局管道注册表。",
+    "docUrl": "https://angular.dev/guide/pipes",
+    "topics": [
+      "pipes",
+      "standalone",
+      "decorators"
+    ]
+  },
+  {
+    "id": 419,
+    "type": "theoretical",
+    "question": "可注入服务的 providedIn: 'platform' 意味着什么？",
+    "options": [
+      "它仅在服务器端渲染期间可用",
+      "它每组件创建一个",
+      "它不能注入到服务中",
+      "该服务在平台注入器中提供，同一平台上引导的应用共享"
+    ],
+    "correctIndex": 3,
+    "explanation": "平台作用域提供者是应用根注入器之上的单例。它们少见，主要供 Angular 自身的平台服务使用。",
+    "docUrl": "https://angular.dev/guide/di",
+    "topics": [
+      "dependency-injection",
+      "services"
+    ]
+  },
+  {
+    "id": 420,
+    "type": "theoretical",
+    "question": "APP_INITIALIZER 用于什么？",
+    "options": [
+      "根路由的路由守卫",
+      "注册在应用引导前运行的多提供者函数，通常用于加载配置",
+      "最先运行的 HTTP 拦截器",
+      "替代 ngOnInit 的生命周期钩子"
+    ],
+    "correctIndex": 1,
+    "explanation": "APP_INITIALIZER 接受返回 void、Promise 或 Observable 的函数；引导会等待它们（包括异步初始化器）后再渲染根组件。依赖可注入工厂函数。",
+    "docUrl": "https://angular.dev/guide/di",
+    "topics": [
+      "dependency-injection",
+      "services"
+    ]
+  },
+  {
+    "id": 421,
+    "type": "theoretical",
+    "question": "构造函数依赖声明中的 @SkipSelf 做什么？",
+    "options": [
+      "完全跳过该依赖，注入 undefined",
+      "在根注入器中注册该服务",
+      "使注入器从父注入器开始查找依赖，而不是当前注入器",
+      "使该依赖可选"
+    ],
+    "correctIndex": 2,
+    "explanation": "@SkipSelf（或 inject() 中的 { skipSelf: true }）绕过本地注入器的提供者，从祖先解析。它用于触达同令牌的父级作用域提供者。",
+    "docUrl": "https://angular.dev/guide/di",
+    "topics": [
+      "dependency-injection",
+      "decorators"
+    ]
+  },
+  {
+    "id": 422,
+    "type": "theoretical",
+    "question": "ElementInjector 与 EnvironmentInjector 有什么区别？",
+    "options": [
+      "ElementInjector 只用于测试",
+      "ElementInjector 将提供者限定在组件树节点及其后代；EnvironmentInjector 将提供者限定在应用或懒加载特性环境",
+      "EnvironmentInjector 只用于 SSR",
+      "它们是同一注入器的两个名称"
+    ],
+    "correctIndex": 1,
+    "explanation": "组件和指令提供者位于绑定到组件树的元素注入器中，而环境提供者（provideRouter、根服务）位于环境注入器中。可见性由环境向元素注入器流动，反之不然。",
+    "docUrl": "https://angular.dev/guide/di",
+    "topics": [
+      "dependency-injection",
+      "components"
+    ]
+  },
+  {
+    "id": 423,
+    "type": "theoretical",
+    "question": "什么时候需要 @Inject(token) 构造函数装饰器，而不是普通类型参数？",
+    "options": [
+      "每当服务 providedIn root 时",
+      "仅用于指令使用的服务",
+      "仅在测试中",
+      "当依赖令牌不是参数的类类型时，例如 InjectionToken、字符串令牌或抽象类"
+    ],
+    "correctIndex": 3,
+    "explanation": "TypeScript 为普通参数发出类类型作为令牌。@Inject 覆盖该令牌，InjectionToken 值、接口（没有运行时类）和抽象令牌都需要它。",
+    "docUrl": "https://angular.dev/guide/di",
+    "topics": [
+      "dependency-injection",
+      "decorators",
+      "services"
+    ]
+  },
+  {
+    "id": 424,
+    "type": "theoretical",
+    "question": "路由的 pathMatch: 'prefix'（默认值）对匹配意味着什么？",
+    "options": [
+      "路由仅匹配完整 URL 恰好相等时",
+      "URL 以其路径开头时匹配，剩余段可由子路由消费",
+      "任一段包含路径文本时匹配",
+      "前缀路由不能有子路由"
+    ],
+    "correctIndex": 1,
+    "explanation": "前缀匹配时，/admin/settings 匹配路径 'admin' 并把 'settings' 留给子级。因此空路径路由通常需要 pathMatch: 'full'，以免吞掉每个 URL。",
+    "docUrl": "https://angular.dev/guide/routing",
+    "topics": [
+      "routing"
+    ]
+  },
+  {
+    "id": 425,
+    "type": "theoretical",
+    "question": "/user/:id 这样 URL 中的 Angular 路由参数运行时变成什么？",
+    "options": [
+      "组件上类型为 Number 的属性",
+      "合并到路径中的查询参数",
+      "仅成为路由 data 对象的一部分",
+      "ActivatedRoute 快照的 paramMap 和 paramMap Observable 中的条目（字符串）"
+    ],
+    "correctIndex": 3,
+    "explanation": "路径参数按段名捕获，并通过 ActivatedRoute.paramMap（和 snapshot.paramMap）以字符串暴露。它们与 queryParamMap 和静态路由数据有区别。",
+    "docUrl": "https://angular.dev/guide/routing",
+    "topics": [
+      "routing",
+      "observables"
+    ]
+  },
+  {
+    "id": 426,
+    "type": "theoretical",
+    "question": "CanDeactivate 守卫保护什么？",
+    "options": [
+      "进入懒加载模块",
+      "路由段的匹配",
+      "基于检查（如未保存的表单更改）离开路由或组件",
+      "HTTP 响应"
+    ],
+    "correctIndex": 2,
+    "explanation": "在路由器离开当前组件前会咨询 CanDeactivate；返回 false 会取消导航离开。它通常询问组件是否可以丢弃其状态。",
+    "docUrl": "https://angular.dev/guide/routing/route-guards",
+    "topics": [
+      "guards",
+      "routing"
+    ]
+  },
+  {
+    "id": 427,
+    "type": "theoretical",
+    "question": "函数式守卫为何无需类式守卫就能直接调用 inject()？",
+    "options": [
+      "守卫在 DI 初始化前运行，因此 inject 是模拟的",
+      "inject() 无上下文到处可用",
+      "函数式守卫在路由器提供的注入上下文中执行",
+      "仅类式守卫可使用 DI"
+    ],
+    "correctIndex": 2,
+    "explanation": "CanActivateFn 等由路由器在注入上下文中调用，因此其中的 inject(AuthService) 可正常解析。这以普通函数替代了样板类式守卫。",
+    "docUrl": "https://angular.dev/guide/routing/route-guards",
+    "topics": [
+      "guards",
+      "dependency-injection"
+    ]
+  },
+  {
+    "id": 428,
+    "type": "theoretical",
+    "question": "自定义路由复用策略（RouteReuseStrategy）控制什么？",
+    "options": [
+      "预加载哪些懒加载块",
+      "路由守卫的顺序",
+      "HTTP 缓存头",
+      "导航离开时分离并在返回时重新附加路由组件视图，而非销毁重建"
+    ],
+    "correctIndex": 3,
+    "explanation": "RouteReuseStrategy 决定路由的组件子树在离开时是否被分离（缓存）、返回时重新附加，从而保留其状态。默认策略总是销毁并重建。",
+    "docUrl": "https://angular.dev/guide/routing",
+    "topics": [
+      "routing",
+      "standalone"
+    ]
+  },
+  {
+    "id": 429,
+    "type": "theoretical",
+    "question": "HttpClient 的 observe: 'response' 选项改变什么？",
+    "options": [
+      "使请求同步",
+      "为该请求禁用拦截器",
+      "返回 Promise 而非 Observable",
+      "Observable 发出带状态、请求头和响应体的完整 HttpResponse，而非仅响应体"
+    ],
+    "correctIndex": 3,
+    "explanation": "默认 HttpClient 只发出解析后的响应体。observe: 'response' 发出完整的 HttpResponse 对象；observe: 'events' 还发出 HttpEvent 进度事件。",
+    "docUrl": "https://angular.dev/guide/http",
+    "topics": [
+      "http-client",
+      "observables"
+    ]
+  },
+  {
+    "id": 430,
+    "type": "theoretical",
+    "question": "拦截器修改请求头前为何必须克隆请求？",
+    "options": [
+      "克隆可让请求在服务器端渲染",
+      "HttpRequest 对象被浏览器冻结",
+      "HttpRequest 不可变，修改需用 req.clone({...}) 返回新请求",
+      "拦截器收不到原始请求"
+    ],
+    "correctIndex": 2,
+    "explanation": "HttpRequest 将其字段（包括请求头和参数）视为不可变。clone() 创建修改后的副本传给 next.handle()；变异原始请求不会产生效果。",
+    "docUrl": "https://angular.dev/guide/http/interceptors",
+    "topics": [
+      "interceptors",
+      "http-client"
+    ]
+  },
+  {
+    "id": 431,
+    "type": "theoretical",
+    "question": "provideHttpClient(withFetch()) 改变 HttpClient 的什么后端？",
+    "options": [
+      "用浏览器的 fetch API 代替默认 XMLHttpRequest 后端",
+      "禁用拦截器",
+      "使请求返回 Promise",
+      "仅在 SSR 期间工作"
+    ],
+    "correctIndex": 0,
+    "explanation": "withFetch() 将 XHR 后端换成用 fetch 实现的 HttpBackend。拦截器和 Observable API 行为相同。",
+    "docUrl": "https://angular.dev/guide/http",
+    "topics": [
+      "http-client",
+      "standalone"
+    ]
+  },
+  {
+    "id": 432,
+    "type": "theoretical",
+    "question": "订阅被取消订阅时，进行中的 HttpClient 请求会怎样？",
+    "options": [
+      "请求被取消，该订阅者不再收到任何值",
+      "请求继续，其响应被自动缓存",
+      "Angular 重试三次",
+      "向组件抛错"
+    ],
+    "correctIndex": 0,
+    "explanation": "HttpClient Observable 是冷的并绑定订阅。取消订阅会中止底层 XHR/fetch 并完成流，这就是 takeUntilDestroyed 能防止销毁后 stray 回调的原因。",
+    "docUrl": "https://angular.dev/guide/http",
+    "topics": [
+      "http-client",
+      "rxjs",
+      "observables"
+    ]
+  },
+  {
+    "id": 433,
+    "type": "theoretical",
+    "question": "运行 generate 命令时，Angular CLI schematic 系统做什么？",
+    "options": [
+      "运行 schematic：按模板和选项创建或修改项目文件的程序",
+      "为生产编译应用",
+      "启动开发服务器",
+      "从组件生成路由表"
+    ],
+    "correctIndex": 0,
+    "explanation": "Schematics 是可复用的文件转换程序。ng generate component 运行组件 schematic，应用模板和 CLI 选项脚手架文件。",
+    "docUrl": "https://angular.dev/tools/cli",
+    "topics": [
+      "angular-cli"
+    ]
+  },
+  {
+    "id": 434,
+    "type": "theoretical",
+    "question": "ng generate module feature --route feature 与普通 ng generate module feature 有何不同？",
+    "options": [
+      "自动使模块成为独立组件",
+      "还为该特性创建路由模块，并在应用路由中注册懒加载路由",
+      "生成名为 FeatureComponent 的组件",
+      "将模块加入 index.html"
+    ],
+    "correctIndex": 1,
+    "explanation": "传入 --route 会脚手架特性路由模块，并在应用路由中接入懒加载 loadChildren 条目。不加标志时仅创建普通 NgModule 外壳。",
+    "docUrl": "https://angular.dev/tools/cli",
+    "topics": [
+      "angular-cli",
+      "lazy-loading",
+      "routing"
+    ]
+  },
+  {
+    "id": 435,
+    "type": "theoretical",
+    "question": "Angular 工作区配置中，angular.json 的 projects 和 targets 部分描述什么？",
+    "options": [
+      "仅 UI 主题颜色",
+      "已安装 npm 包列表",
+      "HTTP 代理路由",
+      "projects 是工作区中的应用/类库；targets 是带构建器和选项的命令（build、serve、test）"
+    ],
+    "correctIndex": 3,
+    "explanation": "angular.json 声明每个项目及其 build、serve 等架构目标，每个目标指向构建器及选项和 production 等配置。",
+    "docUrl": "https://angular.dev/tools/cli",
+    "topics": [
+      "angular-cli",
+      "standalone"
+    ]
+  },
+  {
+    "id": 436,
+    "type": "theoretical",
+    "question": "在 TestBed 测试中启用 autoDetectChanges 做什么？",
+    "options": [
+      "使 TestBed 在异步工作稳定后自动运行变更检测，而非手动 detectChanges() 调用",
+      "无需 TestBed 配置即可渲染组件",
+      "替代断言的需要",
+      "在测试中启用 SSR"
+    ],
+    "correctIndex": 0,
+    "explanation": "启用 autoDetectChanges 后，TestBed 在 zone 任务稳定后触发变更检测，测试不必每步都显式调用 fixture.detectChanges()。手动调用仍有效。",
+    "docUrl": "https://angular.dev/guide/testing",
+    "topics": [
+      "testing",
+      "change-detection"
+    ]
+  },
+  {
+    "id": 437,
+    "type": "theoretical",
+    "question": "fakeAsync（虚拟时间）与在测试中等真实异步完成的主要区别是什么？",
+    "options": [
+      "fakeAsync 用虚拟时钟替换定时器和微任务，tick() 同步推进它",
+      "fakeAsync 在服务器上运行代码",
+      "真实异步测试不能用 HttpClient",
+      "fakeAsync 禁用变更检测"
+    ],
+    "correctIndex": 0,
+    "explanation": "fakeAsync 将 setTimeout 和 interval 修补为模拟调度器；tick(ms) 立即运行到期回调，无需真实等待。防抖定时器测试通常需要这种控制。",
+    "docUrl": "https://angular.dev/guide/testing",
+    "topics": [
+      "testing",
+      "rxjs"
+    ]
+  },
+  {
+    "id": 438,
+    "type": "theoretical",
+    "question": "HttpTestingController.verify() 在测试结束时断言什么？",
+    "options": [
+      "没有测试未预期或未 flush 的 HTTP 请求发生",
+      "每个预期请求都用了特定请求头",
+      "服务返回了 Observable",
+      "TestBed 已用 imports 配置"
+    ],
+    "correctIndex": 0,
+    "explanation": "若有从未用 expectOne、expectNone 或 match 匹配的未决模拟请求，verify() 会使测试失败。它能捕捉泄漏到 spec 结束之后的请求。",
+    "docUrl": "https://angular.dev/guide/testing",
+    "topics": [
+      "testing",
+      "http-client"
+    ]
+  },
+  {
+    "id": 439,
+    "type": "theoretical",
+    "question": "NgRx action 为何应携带普通可序列化载荷？",
+    "options": [
+      "因为 reducer 只能接收基本类型",
+      "DevTools 会记录和回放 action；函数或类实例会破坏时间旅行和序列化",
+      "因为 createAction 需要 JSON",
+      "因为 effect 不能处理对象"
+    ],
+    "correctIndex": 1,
+    "explanation": "NgRx 将 action 视为 store 历史中的可序列化事件。让载荷保持普通数据可启用 Redux DevTools 时间旅行，并避免对可变对象的陈旧引用。",
+    "docUrl": "https://angular.dev/guide/state-management",
+    "topics": [
+      "ngrx",
+      "state-management"
+    ]
+  },
+  {
+    "id": 440,
+    "type": "theoretical",
+    "question": "NgRx 记忆化选择器（createSelector）保证什么？",
+    "options": [
+      "将 action 缓存在 localStorage",
+      "其投影函数仅在其输入选择器结果之一变化时重新运行",
+      "对每个 action 运行 reducer",
+      "代你订阅 store"
+    ],
+    "correctIndex": 1,
+    "explanation": "createSelector 按输入记忆：如果所选切片按引用不变，则不重新运行投影函数而返回先前结果。这让派生数据便宜且引用稳定。",
+    "docUrl": "https://angular.dev/guide/state-management",
+    "topics": [
+      "ngrx",
+      "state-management",
+      "computed-signals"
+    ]
+  },
+  {
+    "id": 441,
+    "type": "theoretical",
+    "question": "模板元素上 [@trigger] 绑定值的作用是什么？",
+    "options": [
+      "禁用该元素的动画",
+      "添加带触发器名的 CSS 类",
+      "将表单控件绑定到动画",
+      "命名元素过渡所匹配的动画触发器状态"
+    ],
+    "correctIndex": 3,
+    "explanation": "写 [@fade]=\"state\" 将元素连接到 fade 触发器；表达式值决定应用哪些 state() 和 transition() 定义。",
+    "docUrl": "https://angular.dev/guide/animations",
+    "topics": [
+      "animations",
+      "templates"
+    ]
+  },
+  {
+    "id": 442,
+    "type": "theoretical",
+    "question": "Angular 动画中的 query() 和 stagger() 控制什么？",
+    "options": [
+      "query() 为关键帧选择子元素，stagger() 顺序偏移其动画延迟",
+      "预加载懒加载组件",
+      "路由守卫顺序",
+      "批量 HTTP 请求"
+    ],
+    "correctIndex": 0,
+    "explanation": "query(':enter') 收集进入的子元素并对其应用后续步骤；用 stagger('50ms', ...) 包裹会使每个后续元素的动画延迟 50ms。",
+    "docUrl": "https://angular.dev/guide/animations",
+    "topics": [
+      "animations",
+      "templates"
+    ]
+  },
+  {
+    "id": 443,
+    "type": "theoretical",
+    "question": "SSR 的注水不匹配风险是什么，开发者通常如何避免？",
+    "options": [
+      "因 SSR 禁用变更检测，不可能不匹配",
+      "若服务器渲染的 DOM 与客户端初始渲染不同，注水可能失败；用 isPlatformBrowser 检查守护仅浏览器代码",
+      "开发者必须手动渲染两次",
+      "注水只不匹配路由，不匹配模板"
+    ],
+    "correctIndex": 1,
+    "explanation": "注水复用服务器 DOM，并期望客户端首次渲染产生相同结构。对仅浏览器 API 使用 PLATFORM_ID 和 isPlatformBrowser 可使客户端初始渲染与服务器 HTML 对齐。",
+    "docUrl": "https://angular.dev/guide/ssr",
+    "topics": [
+      "ssr",
+      "components"
+    ]
+  },
+  {
+    "id": 444,
+    "type": "theoretical",
+    "question": "TransferState 在服务器渲染的 Angular 应用中做什么？",
+    "options": [
+      "在服务器与客户端路由器之间转移路由",
+      "将服务器获取的数据（如 HTTP 响应）带到客户端，使注水期间不重复获取",
+      "将表单状态存入 cookie",
+      "同步 WebSocket 消息"
+    ],
+    "correctIndex": 1,
+    "explanation": "SSR 期间 HttpClient 可将符合条件的响应存入 TransferState；客户端对相同请求从该缓存提供服务，而非在注水期间再次请求网络。",
+    "docUrl": "https://angular.dev/guide/ssr",
+    "topics": [
+      "ssr",
+      "http-client",
+      "state-management"
+    ]
+  },
+  {
+    "id": 445,
+    "type": "theoretical",
+    "question": "Angular DevTools 分析器记录什么？",
+    "options": [
+      "仅 HTTP 请求耗时",
+      "路由器的导航历史",
+      "每组件的变更检测运行：每个组件被检查的频率及帧耗时",
+      "编译后模板大小"
+    ],
+    "correctIndex": 2,
+    "explanation": "分析器在一段录制会话中捕获变更检测执行，突出被频繁或昂贵地检查的组件，有助于发现 OnPush 遗漏和不必要检查。",
+    "docUrl": "https://angular.dev/tools/devtools",
+    "topics": [
+      "devtools",
+      "change-detection"
+    ]
+  },
+  {
+    "id": 446,
+    "type": "theoretical",
+    "question": "指令似乎未生效时，Angular DevTools 如何提供帮助？",
+    "options": [
+      "自动将指令添加到元素",
+      "其指令检查器显示选中元素上存在的指令、输入和状态",
+      "在浏览器中编译模板",
+      "列出应用中所有 CSS 类"
+    ],
+    "correctIndex": 1,
+    "explanation": "在 DevTools 中选中元素会列出 Angular 为其创建的组件和指令，并带可展开的属性。若你的指令不在该列表中，则选择器或导入连接有误。",
+    "docUrl": "https://angular.dev/tools/devtools",
+    "topics": [
+      "devtools",
+      "directives"
+    ]
+  },
+  {
+    "id": 447,
+    "type": "theoretical",
+    "question": "模板驱动表单中，NgModel 控件何时变为 touched 或 dirty？",
+    "options": [
+      "用户使字段失焦或被标记时 touched；用户编辑值时 dirty",
+      "仅提交时 touched",
+      "组件属性从代码改变时 dirty",
+      "表单重置时两者都设置"
+    ],
+    "correctIndex": 0,
+    "explanation": "模板驱动控件与响应式控件一样追踪交互：用户输入设置 dirty，离开字段设置 touched。以编程方式改变后备属性会更新值但不设置 dirty。",
+    "docUrl": "https://angular.dev/guide/forms",
+    "topics": [
+      "template-driven-forms",
+      "forms"
+    ]
+  },
+  {
+    "id": 448,
+    "type": "theoretical",
+    "question": "不可为空（non-nullable）FormControl 对响应式表单值类型改变什么？",
+    "options": [
+      "强制所有验证器同步运行",
+      "其值类型排除 null，reset() 需要或复用初始值而非接受 null",
+      "使每个控件必填",
+      "禁用组上的 patchValue"
+    ],
+    "correctIndex": 1,
+    "explanation": "不可为空的 FormControl<T> 报告 value: T 而非 T | null，表达式得到精确类型。reset() 因此需要一个值（或回退到初始值），而非接受 null。",
+    "docUrl": "https://angular.dev/guide/reactive-forms",
+    "topics": [
+      "reactive-forms",
+      "forms"
+    ]
+  },
+  {
+    "id": 449,
+    "type": "theoretical",
+    "question": "Validators.compose([v1, v2]) 产生什么？",
+    "options": [
+      "任一子验证器通过即通过的验证器",
+      "单个验证器，运行两者并合并其错误对象，两者都通过时返回 null",
+      "异步验证器",
+      "包含两个控件的 FormGroup"
+    ],
+    "correctIndex": 1,
+    "explanation": "compose 将验证器函数合成一个；所有失败验证器的错误被合并为单个 ValidationErrors 对象。",
+    "docUrl": "https://angular.dev/guide/forms/validation",
+    "topics": [
+      "validators",
+      "reactive-forms"
+    ]
+  },
+  {
+    "id": 450,
+    "type": "theoretical",
+    "question": "FormControl 上的异步验证器相对于同步验证器何时执行？",
+    "options": [
+      "异步验证器总是先运行",
+      "仅在同步验证通过后执行；同步验证已失败时跳过异步验证器",
+      "异步验证器仅在提交时运行",
+      "以随机顺序并行运行"
+    ],
+    "correctIndex": 1,
+    "explanation": "Angular 先运行同步验证器；它们产生错误时控件为 INVALID，异步验证器不运行。同步通过时运行异步验证器，状态变为 PENDING 直到它们解析。",
+    "docUrl": "https://angular.dev/guide/forms/validation",
+    "topics": [
+      "validators",
+      "reactive-forms",
+      "forms"
+    ]
+  },
+  {
+    "id": 451,
+    "type": "practical",
+    "question": "给定 items = [{ id: 2, name: 'b' }, { id: 1, name: 'a' }] 和以下模板：\n\n```\n@for (item of items; track item.id) { <span>{{ item.name }}</span> }\n渲染什么？\n```",
+    "options": [
+      "a 然后 b",
+      "报错，因为 id 必须排序",
+      "b 然后 a",
+      "1 然后 2"
+    ],
+    "correctIndex": 2,
+    "explanation": "@for 按数组顺序迭代，仅用 track item.id 在更新时做身份匹配视图。渲染顺序跟随数组：先 b 后 a。",
+    "docUrl": "https://angular.dev/guide/templates/control-flow",
+    "topics": [
+      "control-flow",
+      "templates"
+    ]
+  },
+  {
+    "id": 452,
+    "type": "practical",
+    "question": "给定 user = { name: 'Ada' } 和以下模板：\n\n```\n@let displayName = user.name.toUpperCase();\n<p>{{ displayName }}</p><p>{{ displayName }}</p>\n```\n\n两个段落中渲染什么？",
+    "options": [
+      "第一个 Ada，第二个 ADA",
+      "报错，因为 @let 必须包裹元素",
+      "字面文本 displayName",
+      "ADA"
+    ],
+    "correctIndex": 3,
+    "explanation": "@let 为表达式声明模板本地别名，在当前视图中求值。displayName 在该作用域引用处处为 'ADA'。",
+    "docUrl": "https://angular.dev/guide/templates/control-flow",
+    "topics": [
+      "templates",
+      "control-flow"
+    ]
+  },
+  {
+    "id": 453,
+    "type": "practical",
+    "question": "给定 message = 'Hello World' 和以下模板：\n\n```\n{{ message | lowercase | slice:0:5 }}\n渲染什么？\n```",
+    "options": [
+      "Hello",
+      " hello",
+      "HELLO",
+      "hello"
+    ],
+    "correctIndex": 3,
+    "explanation": "管道从左到右链式：lowercase 产生 'hello world'，然后 slice:0:5 保留前五个字符 'hello'。",
+    "docUrl": "https://angular.dev/guide/pipes",
+    "topics": [
+      "pipes",
+      "templates"
+    ]
+  },
+  {
+    "id": 454,
+    "type": "practical",
+    "question": "给定在 en-US 区域设置下渲染的以下模板：\n\n```\n{{ '2026-06-15T23:30:00Z' | date:'yyyy-MM-dd HH:mm':'UTC' }}\n显示什么文本？\n```",
+    "options": [
+      "2026-06-15 19:30",
+      "2026-06-16 23:30",
+      "2026-06-15 23:30",
+      "报错，因为 date 需要 Date 对象"
+    ],
+    "correctIndex": 2,
+    "explanation": "date 管道接受 ISO 字符串，并先将该时刻转换为给定 UTC 时区，再用模式格式化。6 月 15 日 23:30 UTC 按所示格式化。",
+    "docUrl": "https://angular.dev/guide/pipes",
+    "topics": [
+      "pipes",
+      "templates"
+    ]
+  },
+  {
+    "id": 455,
+    "type": "practical",
+    "question": "给定 amount = 7.5 和以下模板：\n\n```\n{{ amount | currency:'USD':'symbol':'1.0-0' }}\n```\n\n在 en-US 中渲染什么？",
+    "options": [
+      "$8",
+      "$7.50",
+      "USD7",
+      "$7"
+    ],
+    "correctIndex": 0,
+    "explanation": "digitsInfo '1.0-0' 表示至少一位整数位、零位小数。7.5 四舍五入为 8，带 $ 符号且无小数。",
+    "docUrl": "https://angular.dev/guide/pipes",
+    "topics": [
+      "pipes",
+      "templates"
+    ]
+  },
+  {
+    "id": 456,
+    "type": "practical",
+    "question": "给定以下代码和模板：\n\n```\nconst status$ = new Subject<string>();\n模板：{{ status$ | async }}\nstatus$.next('Ready');\n```\n\n发出后模板显示什么？",
+    "options": [
+      "Ready",
+      "Subject 完成前什么都不显示",
+      "文本 'undefined'",
+      "报错，因为 async 需要 BehaviorSubject"
+    ],
+    "correctIndex": 0,
+    "explanation": "async 管道订阅并渲染每个发出；Subject 发出 'Ready' 时即显示。无需 BehaviorSubject，也不需完成。",
+    "docUrl": "https://angular.dev/guide/pipes",
+    "topics": [
+      "pipes",
+      "observables"
+    ]
+  },
+  {
+    "id": 457,
+    "type": "practical",
+    "question": "给定 grade = 'B' 和以下模板：\n\n```\n<div [ngSwitch]=\"grade\">\n  <span *ngSwitchCase=\"'A'\">Excellent</span>\n  <span *ngSwitchCase=\"'B'\">Good</span>\n  <span *ngSwitchDefault>Other</span>\n</div>\n渲染什么？\n```",
+    "options": [
+      "Excellent",
+      "Other",
+      "三个 span 全部",
+      "Good"
+    ],
+    "correctIndex": 3,
+    "explanation": "ngSwitch 渲染值与 switch 表达式严格相等的 *ngSwitchCase。'B' 匹配第二个 case，因此仅出现 Good。",
+    "docUrl": "https://angular.dev/guide/structural-directives",
+    "topics": [
+      "structural-directives",
+      "templates",
+      "control-flow"
+    ]
+  },
+  {
+    "id": 458,
+    "type": "practical",
+    "question": "给定以下模板：\n\n```\n<ng-template #row let-value=\"val\">{{ value }}</ng-template>\n<ng-container *ngTemplateOutlet=\"row; context: { val: 'loaded' }\"></ng-container>\n渲染什么？\n```",
+    "options": [
+      "空 outlet，因为 context 需要宿主上有 let-",
+      "loaded",
+      "字面文本 val",
+      "报错，因为 ngTemplateOutlet 不能传字符串"
+    ],
+    "correctIndex": 1,
+    "explanation": "ngTemplateOutlet 用给定上下文对象实例化 #row。模板的 let-value=\"val\" 绑定上下文的 val 条目，因此渲染 'loaded'。",
+    "docUrl": "https://angular.dev/guide/structural-directives",
+    "topics": [
+      "structural-directives",
+      "templates"
+    ]
+  },
+  {
+    "id": 459,
+    "type": "practical",
+    "question": "给定以下自定义结构型指令宿主：\n\n```\n<ng-template appRepeat [appRepeatTimes]=\"2\"><li>Item</li></ng-template>\n指令在 ngOnChanges 首次设置时两次调用 viewContainer.createEmbeddedView(templateRef)。会出现多少个 <li> 元素？\n```",
+    "options": [
+      "1，因为嵌入视图共享一份副本",
+      "2",
+      "0，因为 createEmbeddedView 需要 ng-content",
+      "报错，因为结构型指令不能重复模板"
+    ],
+    "correctIndex": 1,
+    "explanation": "同一 TemplateRef 的每次 createEmbeddedView 调用都创建一个独立嵌入视图。两次调用渲染两份 <li>。",
+    "docUrl": "https://angular.dev/guide/structural-directives",
+    "topics": [
+      "structural-directives",
+      "directives"
+    ]
+  },
+  {
+    "id": 460,
+    "type": "practical",
+    "question": "给定以下模板：\n\n```\n<ng-container *ngIf=\"isLoading; else readyTemplate\">Loading</ng-container>\n<ng-template #readyTemplate>Ready</ng-template>\nisLoading = false 时渲染什么？\n```",
+    "options": [
+      "Loading（ng-container 文本本身不渲染）",
+      "Loading 和 Ready 两者",
+      "报错，因为 else 需要真实元素上的 *ngIf",
+      "Ready"
+    ],
+    "correctIndex": 3,
+    "explanation": "ng-container 自身不渲染 DOM 元素；其内容仅在条件为 true 时显示。为 false 时实例化 else 模板 #readyTemplate 并显示 Ready。",
+    "docUrl": "https://angular.dev/guide/templates",
+    "topics": [
+      "templates",
+      "structural-directives"
+    ]
+  },
+  {
+    "id": 461,
+    "type": "practical",
+    "question": "给定以下 FormBuilder 设置：\n\n```\nconst form = fb.group({ email: fb.control('', [Validators.required]), age: fb.control(0) });\n```\n\nform.valid 初始是什么？",
+    "options": [
+      "true，因为 fb.control 默认有效",
+      "抛异常，因为 fb.control 需要 nonNullable",
+      "false，因为 required 的 email 控件为空",
+      "email 被触摸前一直为 true"
+    ],
+    "correctIndex": 2,
+    "explanation": "required 的 email 控件初始为空，故无效，组也无效。构建器助手不改变验证器语义。",
+    "docUrl": "https://angular.dev/guide/reactive-forms",
+    "topics": [
+      "reactive-forms",
+      "forms"
+    ]
+  },
+  {
+    "id": 462,
+    "type": "practical",
+    "question": "给定未触摸且无效的 required 控件和以下模板逻辑：\n\n```\n@if (control.touched && control.invalid) { <p>Required</p> }\n```\n\n任何交互前渲染什么？",
+    "options": [
+      "什么都不渲染",
+      "Required",
+      "控件的值",
+      "报错，因为 touched 只读"
+    ],
+    "correctIndex": 0,
+    "explanation": "@if 条件要求 touched 为 true。因此未触摸的无效控件此时不显示错误消息。",
+    "docUrl": "https://angular.dev/guide/reactive-forms",
+    "topics": [
+      "reactive-forms",
+      "validators",
+      "forms"
+    ]
+  },
+  {
+    "id": 463,
+    "type": "practical",
+    "question": "给定以下嵌套数组设置：\n\n```\nconst order = new FormGroup({ lines: new FormArray([new FormControl('pen')]) });\n(order.get('lines') as FormArray).push(new FormControl('book'));\n```\n\norder.value 是什么？",
+    "options": [
+      "{ lines: ['pen'] }",
+      "['pen', 'book']",
+      "{ lines: ['pen', 'book'] }",
+      "{ lines: 'penbook' }"
+    ],
+    "correctIndex": 2,
+    "explanation": "将控件 push 到 lines FormArray 会将其追加到嵌套组值。组的值是 lines 数组为 ['pen', 'book'] 的对象。",
+    "docUrl": "https://angular.dev/guide/reactive-forms",
+    "topics": [
+      "reactive-forms",
+      "forms"
+    ]
+  },
+  {
+    "id": 464,
+    "type": "practical",
+    "question": "给定以下模板驱动输入：\n\n```\n<input name=\"query\" [(ngModel)]=\"query\" (ngModelChange)=\"query = $event.trim()\">\n```\n\n用户输入 '  hi  '（带空格）。之后 query 是什么？",
+    "options": [
+      "'hi'",
+      "不变的 '  hi  '",
+      "undefined，因为 ngModelChange 只读",
+      "报错，因为两个处理函数不能共享 ngModel"
+    ],
+    "correctIndex": 0,
+    "explanation": "ngModelChange 在每次击键级更新时发出，处理函数将发出的字符串 trim 后放入 query。双向 ngModel 加显式 ngModelChange 处理函数是受支持的组合。",
+    "docUrl": "https://angular.dev/guide/forms",
+    "topics": [
+      "template-driven-forms",
+      "forms",
+      "data-binding"
+    ]
+  },
+  {
+    "id": 465,
+    "type": "practical",
+    "question": "给定以下模板：\n\n```\n<a [routerLink]=\"['/search']\" [queryParams]=\"{ q: term, page: 1 }\">Go</a>\nterm = 'angular' 时链接产生什么 href？\n```",
+    "options": [
+      "/search/angular?page=1",
+      "/search（queryParams 被忽略）",
+      "angular*q=1",
+      "/search?q=angular&page=1"
+    ],
+    "correctIndex": 3,
+    "explanation": "routerLink 从数组构建路径，queryParams 追加编码后的查询参数。结果 URL 是 /search?q=angular&page=1。",
+    "docUrl": "https://angular.dev/guide/routing",
+    "topics": [
+      "routing",
+      "templates"
+    ]
+  },
+  {
+    "id": 466,
+    "type": "practical",
+    "question": "给定在 /product/9 激活的组件和 ngOnInit 中的以下代码：\n\n```\nconst id = this.route.snapshot.paramMap.get('id');\nid 是什么？\n```",
+    "options": [
+      "9（数字）",
+      "'9'（字符串）",
+      "paramMap 发出前 undefined",
+      "整个快照"
+    ],
+    "correctIndex": 1,
+    "explanation": "snapshot.paramMap 同步以字符串给出当前路由参数。它是时点读取，不同于后续导航时发出的 paramMap Observable。",
+    "docUrl": "https://angular.dev/guide/routing",
+    "topics": [
+      "routing",
+      "observables"
+    ]
+  },
+  {
+    "id": 467,
+    "type": "practical",
+    "question": "给定以下守卫：\n\n```\nexport const checkoutGuard: CanActivateFn = () => inject(AuthService).user$.pipe(map(user => user ? true : inject(Router).parseUrl('/login')));\n未登录用户会怎样？\n```",
+    "options": [
+      "导航被阻止，无重定向",
+      "认证流发出 null 用户时重定向到 /login",
+      "流完成后导航成功",
+      "守卫函数抛出注入错误"
+    ],
+    "correctIndex": 1,
+    "explanation": "守卫返回 UrlTree 会重定向而非取消。此处 map 将 null 用户转为 parseUrl('/login')，路由器随之导航到那里；已登录用户得到 true 并继续激活。",
+    "docUrl": "https://angular.dev/guide/routing/route-guards",
+    "topics": [
+      "guards",
+      "routing",
+      "rxjs"
+    ]
+  },
+  {
+    "id": 468,
+    "type": "practical",
+    "question": "给定以下代码：\n\n```\nthis.http.post<{ id: number }>('/api/users', { name: 'Ada' }).subscribe(res => console.log(res.id));\n服务器以状态 201 返回 JSON 体 { \"id\": 5 }。会记录什么，发送了什么请求体？\n```",
+    "options": [
+      "201，无请求体发送",
+      "打印对象 { id: 5 }，查询串为 name=Ada",
+      "报错，因为 post 需要 HttpHeaders",
+      "5，请求体为 JSON 的 { name: 'Ada' }"
+    ],
+    "correctIndex": 3,
+    "explanation": "post 默认将对象序列化为 JSON 发送，并发出解析后的响应体。因此 res.id 为 5。",
+    "docUrl": "https://angular.dev/guide/http",
+    "topics": [
+      "http-client",
+      "observables"
+    ]
+  },
+  {
+    "id": 469,
+    "type": "practical",
+    "question": "给定以下拦截器：\n\n```\nexport const tenantInterceptor: HttpInterceptorFn = (req, next) =>\n  next(req.clone({ url: req.url + '?tenant=acme' }));\n服务调用 http.get('/api/items')。请求什么 URL？\n```",
+    "options": [
+      "/api/items?tenant=acme&tenant=acme",
+      "/api/items（url 只读）",
+      "报错，因为 clone 不能改变 url",
+      "/api/items?tenant=acme"
+    ],
+    "correctIndex": 3,
+    "explanation": "clone() 可替换 url（或用 HttpParams 添加参数）。带追加租户查询的克隆请求才会到达后端。",
+    "docUrl": "https://angular.dev/guide/http/interceptors",
+    "topics": [
+      "interceptors",
+      "http-client"
+    ]
+  },
+  {
+    "id": 470,
+    "type": "practical",
+    "question": "给定以下代码：\n\n```\nthis.http.get('/api/flaky').pipe(retry(2)).subscribe({ next: v => console.log('ok'), error: () => console.log('failed') });\n```\n\n服务器以 500 失败两次，然后成功。会记录什么？",
+    "options": [
+      "ok",
+      "failed",
+      "ok, ok",
+      "什么都不记录，因为 retry 需要先用 catchError"
+    ],
+    "correctIndex": 0,
+    "explanation": "retry(2) 在出错后最多再重新订阅冷的 HttpClient Observable 两次。第三次尝试成功，故 next 记录一次 'ok'，无错误到达订阅者。",
+    "docUrl": "https://angular.dev/guide/http",
+    "topics": [
+      "http-client",
+      "rxjs",
+      "observables"
+    ]
+  },
+  {
+    "id": 471,
+    "type": "practical",
+    "question": "给定根提供的 CounterService 和以下父组件：\n\n```\n@Component({ standalone: true, providers: [CounterService], template: '<app-child></app-child><app-child></app-child>' })\n```\n\n两个子组件都注入 CounterService。它们共享多少个实例？",
+    "options": [
+      "一个限定在该父组件的实例（两子共享）",
+      "两个实例，每子一个",
+      "零个，因为 providers 完全遮盖根",
+      "一个全局根实例，全应用共享"
+    ],
+    "correctIndex": 0,
+    "explanation": "列在组件上的提供者会在该组件的注入器作用域中创建实例。后代子组件共享该作用域实例，不同于他处使用的根单例。",
+    "docUrl": "https://angular.dev/guide/di",
+    "topics": [
+      "dependency-injection",
+      "services",
+      "components"
+    ]
+  },
+  {
+    "id": 472,
+    "type": "practical",
+    "question": "给定以下子输入：\n\n```\nwidth = input(0, { transform: numberAttribute });\n父模板：<app-box width=\"42px\"></app-box>\n子组件内 width() 是什么？\n```",
+    "options": [
+      "42",
+      "'42px'",
+      "报错，因为 numberAttribute 需要绑定",
+      "NaN"
+    ],
+    "correctIndex": 3,
+    "explanation": "numberAttribute 用 Number(value) 转换传入值。Number('42px') 为 NaN，因为整字符串必须为数字，故 width() 为 NaN；普通 width=\"42\" 则得 42。",
+    "docUrl": "https://angular.dev/tutorials/learn-angular/7-inputs-and-outputs",
+    "topics": [
+      "inputs-outputs",
+      "decorators",
+      "signals"
+    ]
+  },
+  {
+    "id": 473,
+    "type": "practical",
+    "question": "给定以下子组件：\n\n```\nprice = input.required<number>();\ntotal = computed(() => this.price() * 2);\n父组件绑定 [price]=\"10\"，之后改为 15。变化后 total() 返回什么？\n```",
+    "options": [
+      "20，因为 computed 只运行一次",
+      "undefined，因为输入不能喂给 computed",
+      "10",
+      "30"
+    ],
+    "correctIndex": 3,
+    "explanation": "Computed signal 追踪其读取的输入 signal。price 变为 15 时，total 重新计算并返回 30。",
+    "docUrl": "https://angular.dev/guide/signals/computed",
+    "topics": [
+      "computed-signals",
+      "signals",
+      "inputs-outputs"
+    ]
+  },
+  {
+    "id": 474,
+    "type": "practical",
+    "question": "给定以下代码：\n\n```\nconst theme = signal('light');\nconst log: string[] = [];\neffect(() => { log.push(theme()); untracked(() => log.push('seen')); });\n假定初始刷新，然后 theme.set('dark') 并再次刷新，log 是什么？\n```",
+    "options": [
+      "['light', 'seen']",
+      "['light', 'seen', 'dark', 'seen']",
+      "['dark', 'seen']",
+      "['light', 'dark']"
+    ],
+    "correctIndex": 1,
+    "explanation": "读取 theme() 会追踪它，effect 初始运行，set('dark') 后再次运行。untracked 的 push 不添加依赖但每次运行仍执行，故每次运行两条。",
+    "docUrl": "https://angular.dev/guide/effects",
+    "topics": [
+      "effects",
+      "signals"
+    ]
+  },
+  {
+    "id": 475,
+    "type": "practical",
+    "question": "给定带投影徽章的子组件：\n父组件：<app-card><span #badge>New</span></app-card>\n\n```\n子组件：badge = contentChild<ElementRef>('badge');\n在 ngAfterContentInit 中 console.log(this.badge()?.nativeElement.textContent)；\n会记录什么？\n```",
+    "options": [
+      "undefined，因为投影内容不可查询",
+      "'New'",
+      "元素 HTML 标签名 'span'",
+      "报错，因为 contentChild 需要 @ContentChild"
+    ],
+    "correctIndex": 1,
+    "explanation": "contentChild 查询投影的浅层 DOM 内容，并在 ngAfterContentInit 前解析。#badge span 被父组件投影，故记录其 textContent 'New'。",
+    "docUrl": "https://angular.dev/guide/components/viewchild",
+    "topics": [
+      "viewchild",
+      "content-projection",
+      "lifecycle-hooks"
+    ]
+  },
+  {
+    "id": 476,
+    "type": "practical",
+    "question": "给定在构造函数和 ngOnChanges、ngOnInit、ngDoCheck 中记录日志的组件类，由父组件首次渲染绑定 [title] 而创建：\n首次渲染记录什么顺序？",
+    "options": [
+      "ngOnInit、constructor、ngDoCheck、ngOnChanges",
+      "ngDoCheck、ngOnInit、constructor、ngOnChanges",
+      "constructor、ngOnChanges、ngOnInit、ngDoCheck",
+      "constructor、ngOnInit、ngDoCheck、ngOnChanges"
+    ],
+    "correctIndex": 2,
+    "explanation": "实例先构造，然后初始输入绑定触发 ngOnChanges，再运行一次 ngOnInit，ngDoCheck 在同一次首次检查通过中运行。",
+    "docUrl": "https://angular.dev/guide/lifecycle-hooks",
+    "topics": [
+      "lifecycle-hooks",
+      "inputs-outputs"
+    ]
+  },
+  {
+    "id": 477,
+    "type": "practical",
+    "question": "给定组件中的以下代码：\n\n```\nngAfterViewChecked() { this.label = 'changed during check'; }\n模板：{{ label }}\n```\n\n开发模式下可能发生什么？",
+    "options": [
+      "什么都不发生，因为 ngAfterViewChecked 在渲染后安全运行",
+      "视图每帧静默更新",
+      "ExpressionChangedAfterItHasBeenCheckedError，因为绑定在检查后改变",
+      "ngOnInit 再次运行重置 label"
+    ],
+    "correctIndex": 2,
+    "explanation": "在 ngAfterViewChecked 中写入绑定属性会使渲染值与刚完成的检查所见不同。Angular 开发模式检查检测到这一点并抛出 ExpressionChangedAfterItHasBeenCheckedError。",
+    "docUrl": "https://angular.dev/guide/lifecycle-hooks",
+    "topics": [
+      "lifecycle-hooks",
+      "change-detection"
+    ]
+  },
+  {
+    "id": 478,
+    "type": "practical",
+    "question": "给定以下代码：\n\n```\nconst subject = new ReplaySubject<number>(2);\nsubject.next(1); subject.next(2); subject.next(3);\nsubject.subscribe(v => console.log(v));\n会记录什么？\n```",
+    "options": [
+      "1、2，然后 3",
+      "2 然后 3",
+      "仅 3",
+      "什么都不记录，因为 ReplaySubject 需先完成"
+    ],
+    "correctIndex": 1,
+    "explanation": "ReplaySubject(2) 缓冲最后两次发出。迟到订阅者立即按顺序收到缓冲的 2 和 3。",
+    "docUrl": "https://angular.dev/guide/rx-library",
+    "topics": [
+      "subjects",
+      "rxjs",
+      "observables"
+    ]
+  },
+  {
+    "id": 479,
+    "type": "practical",
+    "question": "给定以下代码：\n\n```\nconst subject = new AsyncSubject<string>();\nsubject.subscribe(v => console.log('got', v));\nsubject.next('draft');\nsubject.next('final');\nconsole.log('before complete');\nsubject.complete();\n会按什么顺序记录？\n```",
+    "options": [
+      "got draft、got final",
+      "before complete，然后 got final",
+      "仅 before complete",
+      "got final、before complete"
+    ],
+    "correctIndex": 1,
+    "explanation": "AsyncSubject 在 complete() 前不发出任何值，之后只发出最后一个值。因此同步的 'before complete' 先记录，其后是 'got final'。",
+    "docUrl": "https://angular.dev/guide/rx-library",
+    "topics": [
+      "subjects",
+      "rxjs"
+    ]
+  },
+  {
+    "id": 480,
+    "type": "practical",
+    "question": "给定以下流：\n\n```\nconst searches$ = new Subject<string>();\nsearches$.pipe(switchMap(q => of('results for ' + q))).subscribe(v => console.log(v));\nsearches$.next('a');\nsearches$.next('ab');\n会记录什么？\n```",
+    "options": [
+      "仅 results for ab",
+      "results for a、results for ab、results for a",
+      "什么都不记录，因为 of() 在 switchMap 中同步",
+      "results for a，然后 results for ab"
+    ],
+    "correctIndex": 3,
+    "explanation": "内层 Observable 同步时，每次 switchMap 订阅在下一个外层值到达前完成，故两条结果都记录。内层异步时第一条会被取消。",
+    "docUrl": "https://angular.dev/guide/rx-library",
+    "topics": [
+      "rxjs",
+      "observables"
+    ]
+  },
+  {
+    "id": 481,
+    "type": "practical",
+    "question": "给定 combineLatest 源 a$ 先发出 1 再发出 2，b$ 先发出 'x' 再发出 'y'，在任何发出前订阅：\n两者都至少发出一次后会发出哪些组合？",
+    "options": [
+      "仅在最后两者完成时发出一个数组",
+      "每个值形成扁平合并流",
+      "两者完成前什么都不发，之后发一个数组",
+      "任一源的每次新发出都会以最新值配对重新发出：[1,'x']，然后依顺序 [2,'x'] 或 [1,'y']（外加最终一对最新值）"
+    ],
+    "correctIndex": 3,
+    "explanation": "combineLatest 等待每个源发出一次，然后任一源发出时以新数组发出，与其余源的最新值配对。",
+    "docUrl": "https://angular.dev/guide/rx-library",
+    "topics": [
+      "rxjs",
+      "observables"
+    ]
+  },
+  {
+    "id": 482,
+    "type": "practical",
+    "question": "给定以下代码：\n\n```\nforkJoin([of(1), of(2), of(3)]).subscribe(vals => console.log(vals));\n会记录什么？\n```",
+    "options": [
+      "1、2、3 作为三个单独发出",
+      "[1, 2, 3] 作为单个数组",
+      "报错，因为 forkJoin 需要 HttpClient",
+      "42（总和）"
+    ],
+    "correctIndex": 1,
+    "explanation": "forkJoin 在所有源完成时发出包含其最后值的一个数组。对于 of(1)、of(2)、of(3)，单个发出为 [1, 2, 3]。",
+    "docUrl": "https://angular.dev/guide/rx-library",
+    "topics": [
+      "rxjs",
+      "observables"
+    ]
+  },
+  {
+    "id": 483,
+    "type": "practical",
+    "question": "给定以下方式连接的搜索输入：\n\n```\nthis.search.valueChanges.pipe(debounceTime(300), distinctUntilChanged()).subscribe(q => this.load(q));\n```\n\n用户快速输入 'a'、'an'、'ang'，停顿，删去一字符，再停顿后重打。load 何时运行？",
+    "options": [
+      "每次击键立即运行",
+      "仅表单提交后",
+      "永不运行，因为 valueChanges 需要按钮",
+      "输入停顿后对 'ang' 运行一次，后续若去抖后的不同值变化则再次运行"
+    ],
+    "correctIndex": 3,
+    "explanation": "debounceTime 将快速击键在 300 毫秒安静后塌缩为一次发出，distinctUntilChanged 则抑制与先前去抖值相等的后续发出。",
+    "docUrl": "https://angular.dev/guide/rx-library",
+    "topics": [
+      "rxjs",
+      "forms",
+      "reactive-forms"
+    ]
+  },
+  {
+    "id": 484,
+    "type": "practical",
+    "question": "给定以下纯管道和模板：\n\n```\n@Pipe({ name: 'summary', standalone: true })\nexport class SummaryPipe { transform(items: string[]) { return items.join(','); } }\n模板：{{ items | summary }}\nitems.push('c') 不重新赋值，然后再次运行变更检测。模板显示什么？\n```",
+    "options": [
+      "包含 c 的新连接字符串",
+      "报错，因为管道默认非纯",
+      "空字符串，因为 push 变异了管道输入",
+      "旧连接字符串，因为纯管道不会为同一数组引用重新运行"
+    ],
+    "correctIndex": 3,
+    "explanation": "纯管道仅在输入引用变化时重新运行。向同一数组 push 保持引用，故先前计算的字符串仍留在屏幕；items = [...items, 'c'] 才会刷新。",
+    "docUrl": "https://angular.dev/guide/pipes",
+    "topics": [
+      "pipes",
+      "change-detection"
+    ]
+  },
+  {
+    "id": 485,
+    "type": "practical",
+    "question": "给定模板中显示 message = 'before' 的 OnPush 组件字段及以下代码：\n\n```\nthis.cdr.detach();\nthis.message = 'after';\nthis.cdr.detectChanges();\n模板显示什么？\n```",
+    "options": [
+      "after，因为 detectChanges 手动运行已分离子树",
+      "before，因为 detach 禁用所有渲染",
+      "报错，因为 detectChanges 需先 reattach",
+      "什么都不显示，因为 detach 从 DOM 移除组件"
+    ],
+    "correctIndex": 0,
+    "explanation": "detach() 将子树从自动变更检测遍历中移除，但手动 detectChanges() 仍同步检查它。因此更新后的消息渲染。",
+    "docUrl": "https://angular.dev/guide/change-detection",
+    "topics": [
+      "change-detection",
+      "components"
+    ]
+  },
+  {
+    "id": 486,
+    "type": "practical",
+    "question": "给定启用 Zone 的应用中的以下代码：\n\n```\nthis.ngZone.runOutsideAngular(() => {\n  setInterval(() => { this.outsideTicks++; }, 1000);\n});\n```\n\noutsideTicks 显示在模板中但从未标记。显示值会怎样？",
+    "options": [
+      "每秒自动更新",
+      "Angular 抛错，因为 runOutsideAngular 禁止定时器",
+      "保持陈旧，因为 zone 外的工作不触发变更检测",
+      "一秒后组件被销毁"
+    ],
+    "correctIndex": 2,
+    "explanation": "runOutsideAngular 阻止定时器安排 zone 回调，故不触发检查。变异 outsideTicks 只改字段，视图在某物标记检查前不刷新。",
+    "docUrl": "https://angular.dev/guide/zone",
+    "topics": [
+      "zone-js",
+      "change-detection"
+    ]
+  },
+  {
+    "id": 487,
+    "type": "practical",
+    "question": "给定启用 HttpClient 传输缓存的 SSR，服务在服务器和客户端都 GET /api/config：\n注水期间客户端对该 GET 做什么？",
+    "options": [
+      "总是重新获取并替换服务器值",
+      "从 TransferState 收到服务器缓存的响应，无第二次网络请求",
+      "显示错误，因为 HTTP 仅客户端",
+      "将缓存响应用 POST 回服务器"
+    ],
+    "correctIndex": 1,
+    "explanation": "符合条件的 GET 响应在服务器渲染期间被序列化到 TransferState。客户端在注水期间从该缓存应答同一 URL，而非重复请求。",
+    "docUrl": "https://angular.dev/guide/ssr",
+    "topics": [
+      "ssr",
+      "http-client"
+    ]
+  },
+  {
+    "id": 488,
+    "type": "practical",
+    "question": "给定列表内的以下动画：\n\n```\ntransition('* => *', [\n  query(':enter', style({ opacity: 0 }), { optional: true }),\n  stagger(80, [animate('300ms', style({ opacity: 1 }))])\n])\n```\n\n三个条目同时进入。视觉上发生什么？",
+    "options": [
+      "所有条目一起动画，无交错",
+      "进入条目依次淡入，每项延迟 80ms",
+      "列表被移除并重新进入",
+      "报错，因为 query 需要触发器名"
+    ],
+    "correctIndex": 1,
+    "explanation": "query(':enter') 选择进入的元素，stagger 使每个子元素的动画偏移 80ms，形成级联淡入。",
+    "docUrl": "https://angular.dev/guide/animations",
+    "topics": [
+      "animations",
+      "templates"
+    ]
+  },
+  {
+    "id": 489,
+    "type": "practical",
+    "question": "给定以下 NgRx effect：\n\n```\nload$ = createEffect(() =>\n  this.actions$.pipe(\n    ofType('[Users] Load'),\n    switchMap(() => this.userService.getAll().pipe(map(users => ({ type: '[Users] Load Success', users })), catchError(() => of({ type: '[Users] Load Fail' }))))\n  ));\ndispatch('[Users] Load') 会导致什么？\n```",
+    "options": [
+      "仅控制台记录，因为 effect 不能 dispatch",
+      "调用 getAll()，其后 dispatch 回 Success 或 Fail action 到 store",
+      "reducer 同步用 users 运行",
+      "reducer 发起 HTTP 请求"
+    ],
+    "correctIndex": 1,
+    "explanation": "effect 监听 Load action，切换到 HTTP Observable，并将结果映射为新 action。默认 dispatch: true 将 Success/Fail action 发回 store。",
+    "docUrl": "https://angular.dev/guide/state-management",
+    "topics": [
+      "ngrx",
+      "state-management",
+      "rxjs"
+    ]
+  },
+  {
+    "id": 490,
+    "type": "practical",
+    "question": "你运行：ng generate pipe pipes/percent\n现代独立项目中 CLI 创建什么文件？",
+    "options": [
+      "带模板的 percent.component.ts",
+      "名为 'percent' 的独立 @Pipe 类的 percent.pipe.ts",
+      "/percent 的路由",
+      "在 declarations 中声明 PercentPipe 的 NgModule"
+    ],
+    "correctIndex": 1,
+    "explanation": "ng generate pipe 在 <name>.pipe.ts 文件中脚手架 PipeTransform 类，当前 CLI 版本默认为独立，可直接导入组件使用。",
+    "docUrl": "https://angular.dev/tools/cli",
+    "topics": [
+      "angular-cli",
+      "pipes",
+      "decorators"
+    ]
+  },
+  {
+    "id": 491,
+    "type": "practical",
+    "question": "给定以下测试：\n\n```\nconst service = TestBed.inject(DataService);\nconst spy = vi.spyOn(service, 'load').mockReturnValue(of('mocked'));\ncomponent.ngOnInit();\nexpect(spy).toHaveBeenCalled();\n```\n\n该 spy 断言验证什么？",
+    "options": [
+      "ngOnInit 调用了 DataService.load（在注入单例上）",
+      "HTTP 后端收到请求",
+      "load 是纯函数",
+      "TestBed 创建了两个服务实例"
+    ],
+    "correctIndex": 0,
+    "explanation": "TestBed.inject 返回来自测试环境注入器的实例——即组件所收到的同一单例。监视它可拦截组件调用，断言确认 ngOnInit 调用了它。",
+    "docUrl": "https://angular.dev/guide/testing",
+    "topics": [
+      "testing",
+      "services",
+      "dependency-injection"
+    ]
+  },
+  {
+    "id": 492,
+    "type": "practical",
+    "question": "给定以下独立组件：\n\n```\n@Component({ standalone: true, imports: [CommonModule], template: '<p *ngIf=\"ready\">Ready</p>' })\nready = true 时渲染什么？\n```",
+    "options": [
+      "编译错误，因为独立组件禁用 *ngIf",
+      "Ready",
+      "什么都不渲染，因为 CommonModule 过时",
+      "字面文本 *ngIf"
+    ],
+    "correctIndex": 1,
+    "explanation": "独立组件可以导入 CommonModule 等 NgModule 类以获得其指令。CommonModule 的 *ngIf 可在此模板工作，ready = true 显示 Ready。",
+    "docUrl": "https://angular.dev/guide/standalone",
+    "topics": [
+      "standalone",
+      "modules",
+      "structural-directives"
+    ]
+  },
+  {
+    "id": 493,
+    "type": "practical",
+    "question": "给定以下组件：\n\n```\n@Component({ selector: 'app-editor', template: '<p>Editing</p>', host: { '(keydown.enter)': 'save()' } })\nexport class EditorComponent { save() { this.saved = true; } }\n```\n\n用户在组件宿主内任意位置聚焦时按 Enter。会发生什么？",
+    "options": [
+      "Enter 被输入段落文本",
+      "组件被销毁",
+      "报错，因为宿主事件只能用 @HostListener",
+      "save() 运行，saved 变为 true"
+    ],
+    "correctIndex": 3,
+    "explanation": "宿主元数据键 '(keydown.enter)' 在宿主元素上注册带 Enter 键过滤的事件绑定。按 Enter 会冒泡到宿主并调用 save()。",
+    "docUrl": "https://angular.dev/guide/components/host-elements",
+    "topics": [
+      "host-binding",
+      "components",
+      "directives"
+    ]
+  },
+  {
+    "id": 494,
+    "type": "practical",
+    "question": "给定以下服务：\n\n```\n@Injectable({ providedIn: 'root' })\nexport class PollerService {\n  private intervalId = setInterval(() => this.tick(), 1000);\n  private destroyRef = inject(DestroyRef);\n  constructor() { this.destroyRef.onDestroy(() => clearInterval(this.intervalId)); }\n}\n```\n\n根注入器被销毁。会发生什么？",
+    "options": [
+      "服务被自动重建",
+      "区间回调在销毁时清除",
+      "区间在 SSR 期间最后运行一次",
+      "报错，因为 DestroyRef 仅组件可用"
+    ],
+    "correctIndex": 1,
+    "explanation": "DestroyRef.onDestroy 为服务的注入器作用域注册清理。该作用域销毁时回调清除区间，tick() 停止。",
+    "docUrl": "https://angular.dev/guide/lifecycle-hooks",
+    "topics": [
+      "lifecycle-hooks",
+      "services",
+      "dependency-injection"
+    ]
+  },
+  {
+    "id": 495,
+    "type": "practical",
+    "question": "给定以下代码：\n\n```\nconst threshold = signal(10, { equal: (a, b) => Math.abs(a - b) < 2 });\nconst seen: number[] = [];\neffect(() => seen.push(threshold()));\n假定 effect 刷新，threshold.set(11) 运行，然后 threshold.set(20)。seen 是什么？\n```",
+    "options": [
+      "[10, 11, 20]",
+      "[10, 20]",
+      "[10]",
+      "[11, 20]"
+    ],
+    "correctIndex": 1,
+    "explanation": "自定义 equal 函数将 11 视为与 10 相等（差 < 2），故不通知消费者，effect 不重新运行。设置 20 不同，更新 signal 并重新运行 effect。",
+    "docUrl": "https://angular.dev/guide/signals",
+    "topics": [
+      "signals",
+      "computed-signals"
+    ]
+  },
+  {
+    "id": 496,
+    "type": "practical",
+    "question": "给定以下父子对：\n\n```\n子：value = model<string>('');\n父模板：<app-editor [(value)]=\"draft\"></app-editor>，draft = 'start'\n子组件内 value.set('typed') 运行。之后父组件中 draft 是什么？\n```",
+    "options": [
+      "'start'，因为父组件不能被子组件写入",
+      "model signal 对象本身",
+      "'typed'",
+      "undefined，因为 model 需要 @Output"
+    ],
+    "correctIndex": 2,
+    "explanation": "model() 输入可写且在内部设置时自动发出 valueChange 输出。双向绑定 [(value)] 将发出的 'typed' 赋回父组件的 draft。",
+    "docUrl": "https://angular.dev/guide/signals",
+    "topics": [
+      "signals",
+      "inputs-outputs"
+    ]
+  },
+  {
+    "id": 497,
+    "type": "practical",
+    "question": "给定以下代码：\n\n```\nconst control = new FormControl('');\nconst values: string[] = [];\ncontrol.valueChanges.subscribe(v => values.push(v));\ncontrol.setValue('a');\ncontrol.setValue('a');\ncontrol.setValue('b');\n```\n\nvalues 是什么？",
+    "options": [
+      "['a', 'b']",
+      "['a', 'a', 'b']",
+      "['a', 'b', 'b']",
+      "[]，因为 valueChanges 需要 markAsDirty"
+    ],
+    "correctIndex": 1,
+    "explanation": "默认 emitEvent: true 时，valueChanges 在每次 setValue 调用发出，即使新基本值与当前相等。要抑制如第二个 'a' 的重复，需用 distinctUntilChanged() 等操作符。",
+    "docUrl": "https://angular.dev/guide/reactive-forms",
+    "topics": [
+      "reactive-forms",
+      "forms",
+      "observables"
+    ]
+  },
+  {
+    "id": 498,
+    "type": "practical",
+    "question": "给定以下模板：\n\n```\n@for (user of users; track user.id) {\n  <app-row [user]=\"user\" />\n}\n```\n\nusers 被相同 id 逆序的新数组替换，每个 app-row 为 OnPush。行组件会怎样？",
+    "options": [
+      "每行被销毁并重建",
+      "首次渲染后 track 被忽略，行保持旧位置",
+      "现有行实例被复用并重排以匹配新顺序",
+      "Angular 抛重复键错误"
+    ],
+    "correctIndex": 2,
+    "explanation": "按 user.id 跟踪按身份键控嵌入视图。逆转数组会重排现有行视图（其 OnPush 输入收到相同对象引用），而非重建它们。",
+    "docUrl": "https://angular.dev/guide/templates/control-flow",
+    "topics": [
+      "control-flow",
+      "components",
+      "change-detection"
+    ]
+  },
+  {
+    "id": 499,
+    "type": "practical",
+    "question": "给定以下独立组件：\n\n```\n@Component({ standalone: true, imports: [UpperCasePipe], template: '{{ name | uppercase }}' })\n且 name = 'ada'。渲染什么，从 imports 移除 UpperCasePipe 会怎样？\n```",
+    "options": [
+      "现在什么都不渲染，因为管道需 NgModule 声明",
+      "移除导入仅记录警告",
+      "无管道时 ada 原样渲染",
+      "现在渲染 ADA；移除导入使模板编译失败"
+    ],
+    "correctIndex": 3,
+    "explanation": "导入独立 UpperCasePipe 使 uppercase 管道在该模板中可用，'ada' 渲染为 'ADA'。没有导入，未知管道是编译时错误。",
+    "docUrl": "https://angular.dev/guide/standalone",
+    "topics": [
+      "standalone",
+      "pipes",
+      "components"
+    ]
+  },
+  {
+    "id": 500,
+    "type": "practical",
+    "question": "给定用 provideHttpClient(withInterceptors([authInterceptor, loggingInterceptor])) 引导的应用，组件调用 http.get('/api/me') 但不订阅：\n实际发生什么？",
+    "options": [
+      "无人订阅前什么都不发送，因为 HttpClient 返回冷 Observable",
+      "请求在引导期间立即发送",
+      "authInterceptor 在启动时运行一次",
+      "GET 被缓存并回放给未来订阅者"
+    ],
+    "correctIndex": 0,
+    "explanation": "HttpClient 请求是冷的：创建 Observable 什么都不做。拦截器和后端仅在 subscribe()（或 async 管道/toSignal）激活流时运行。",
+    "docUrl": "https://angular.dev/guide/http",
+    "topics": [
+      "http-client",
+      "interceptors",
+      "observables"
     ]
   }
 ];
